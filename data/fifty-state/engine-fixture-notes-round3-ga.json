@@ -1,0 +1,6 @@
+{
+  "Georgia": {
+    "corrected": {"s1": 1250.43, "s2": 2423.36},
+    "why": "No tier-50 row. Settled on the statute worksheet filled by hand, saved as data/fifty-state/official-calc/ga-worksheet-S1-S2-2026-11-29.txt (the online calculator needs an account). O.C.G.A. 19-6-15(b)(4)-(6), (g)(2)(B), (o): combined gross $19,220 a month, BCSO row 19,200 for 3 children $3,366, payor share 87.1488% = $2,933.4; Schedule C adjustment = -BCSO x NCPdays^2.5/(NCPdays^2.5+CPdays^2.5) (equal time 0.5; 122 v 243 days 0.151511). The sign was checked against the Commission's own worked example, data/fifty-state/official-calc/ga-csc-using-parenting-time-adj-2026-11-29.pdf (BCSO $1,777, shares $1,107.43/$669.57, NCP 120 days, line 6 = -$255.46, line 8 = $414.11), which the formula reproduces to the cent. No premium or child care entered."
+  }
+}

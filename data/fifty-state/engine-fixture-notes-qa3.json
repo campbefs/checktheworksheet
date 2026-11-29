@@ -1,0 +1,6 @@
+{
+  "District of Columbia": {
+    "corrected": {"s1": 2244.61, "s2": 3461.72},
+    "why": "The official CSSD Guideline Calculator (csgc.oag.dc.gov) rounds each parent's percentage share of combined adjusted gross income to a whole percent and runs every later line on the rounded share (Pair A runs saved at data/fifty-state/official-calc/dc-pairA-182-2026-11-29.txt and dc-pairA-122-2026-11-29.txt: 150,000 / 60,000 gives 71% / 29%, order 1,188 and 2,618, where the unrounded 71.43% gives 1,212.53 and 2,634.74). At the fixture facts (201,000 / 29,640: 87.14% rounds to 87%, premiums 2,236 / 1,716 a year, 3 children, $240,000 row not reached) the calculator would not leave Step 5 (Calc003.aspx returned to itself on four attempts, dc-fixtureS1-2026-11-29.png), so the figures here are the Appendix I worksheet worked by hand on the rounded 87% / 13% share, not an official result. The old record used the unrounded share (2,253.73 and 3,467.96)."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "California": {
+    "record_reading_both": {
+      "payor_net_monthly": 10919.0,
+      "recip_net_monthly": 3019.0
+    },
+    "corrected": {
+      "s1": 2459.0,
+      "s2": 3467.0
+    },
+    "why": "Official California Guideline Calculator (gc.cse.ca.gov/ChildSupport/cse/guidelineCalculator, run 2026-11-29, tax year 2025, 3 dependents, Parent 1 = payor single 1 exemption $16,750/mo wages and $186/mo health premium, Parent 2 = recipient head of household 4 exemptions $2,470/mo and $143/mo premium, time with Parent 1 50% and 33.42%): total monthly support $2,459 (equal time) and $3,467 (122 nights); saved as data/fifty-state/official-calc/ca-S1-2026-11-29.txt and ca-S2-2026-11-29.txt. The calculator rounds to whole dollars. Its own monthly net disposable incomes are $10,919 and $3,019 (same files); the test re-runs the module on those two nets, so it checks the Fam. Code 4055 formula against the official figure. After round 3 the module's OWN taxes give $2,454.30 / $3,461.63 (before: $2,427.87 / $3,439.88), $4.70 and $5.37 below official, because the official payor net is higher than the module's above about $190,000 a year of wages by an amount (2.5 to 3.7 percent of the wages above $186,000) that probes at $192,000 to $240,000 could not attribute to a rule; below $186,000 the module's payor net matches the official one to the dollar after the SDI fix (1.2 percent, 2025)."
+  },
+  "_official_Georgia": {
+    "status": "UNSETTLED",
+    "why": "The official calculator (csconlinecalc.georgiacourts.gov, Georgia Child Support Commission, Version 2.1) requires creating an account; this run may not create accounts. Module figures from the literal statute: see the round 3 report."
+  },
+  "_official_New Jersey": {
+    "source": "NJ Child Support QuickCalc, quickcalc.njchildsupport.gov, run 2026-11-29: 3 children, 4 persons in the PPR household, CP head of household $570/wk, NCP single $3,865.4/wk (the field takes 6 characters)",
+    "shared_weekly": {
+      "s1": 480.0,
+      "s2": 547.0
+    },
+    "sole_weekly": {
+      "s1": 529.0,
+      "s2": 579.0,
+      "parenting_time_0pct": 678.0
+    },
+    "shared_monthly": {
+      "s1": 2080.0,
+      "s2": 2370.33
+    },
+    "note": "QuickCalc ignores the household-size input (2, 4, 6 and 8 persons give the same shared amount) and so does not apply App. IX-A para 14(d)(1) / IX-D Line 36, which the module applies and which sends both scenarios to the sole worksheet with no parenting-time credit. QuickCalc sole at 0 percent parenting time is $678/wk against the module's $675.19 (no premiums): the net-income basis agrees to 0.4 percent. QuickCalc shared is $480 / $547 against the module with the para 14(d) test switched off $475.80 / $541.90. Files: data/fifty-state/official-calc/nj-quickcalc-*-2026-11-29.txt."
+  },
+  "_official_Virginia": {
+    "source": "Form DC-640 Child Support Guidelines Worksheet - Shared Custody (courts.state.va.us), hand-filled 2026-11-29 with the Code 20-108.2(B) schedule row at combined $19,220 a month (3 children: 3,416 + 20/50 x 7 = 3,419 after the form's whole-dollar rounding), line 16 = 4,787",
+    "s1_182_nights": 1885.59,
+    "s1_183_nights": 1872.59,
+    "s1_midpoint": 1879.09,
+    "s2": 2672.59,
+    "note": "The form has whole days only, so the equal-time convention (182.5 days each, midpoint of the two) cannot be settled by the form; the module's 1,878.74 is within $1 of the midpoint 1,879.09. S2 2,672.59 is within $1 of the module's 2,672.09 (the form rounds every line to whole dollars)."
+  },
+  "_official_Montana": {
+    "source": "No official calculator exists (CSSD publishes worksheets WS-A to WS-E and policy CS 404.1). Route 2: CS 404.1 line 2e/2f/2g taxes from the 2026 withholding tables: federal IRS Pub. 15-T 2026 annual percentage method, state Montana Dept. of Revenue 2026 withholding table (data/fifty-state/official-calc/mt-withholding-2026.txt). Module production figures after the fix: S1 1524.62, S2 3127.72 (before: 1524.59 / 3110.49). The golden fixtures (record reading, payor Line 3 solved from s2) are unchanged and still pass."
+  }
+}

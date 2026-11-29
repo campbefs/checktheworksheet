@@ -1,0 +1,14 @@
+{
+  "California": {
+    "record_reading_both": {"payor_net_monthly": 10863.876667, "recip_net_monthly": 3076.10},
+    "why": "The record's attack_corrected row (attack-on-repaired-2026-09-04.json, California: s1 2424.32, s2 3436.04; tier-50 copies it) takes the repaired nets (repaired-rows-2026-09-04.json: Parent B net $10,863.876667/mo from TY2026 federal constants; Parent A $3,100.7733/mo with federal EITC $7,020.06) and replaces Parent A's federal EITC with the IRS Pub. 596 2025 EIC Table value (the attack's 'verified federal EITC error'). That table value is not in the repo; the recipient net that reproduces both fixtures is $3,076.10/mo (EITC about $6,724), solved from the two fixtures and consistent with the formula EITC 8,046 - 21.06% x (29,640 - 23,350) = $6,721. The module's own production figure (TY2025 federal taxes for both parents) is 2427.87 / 3439.88, about $3.5 above, because the record kept the payor on TY2026 federal tax."
+  },
+  "Arkansas": {
+    "corrected": {"s1": 2118.0, "s2": 2349.0},
+    "why": "AO 10 (data/extracted/fifty-state/Arkansas/Arkansas_AO10_2022Ark185_amend.pdf.txt line 706): 'Child-support obligations shall be rounded down to the nearest whole dollar.' The record's tier-50 s1 2118.68 and s2 2349.64 carry cents and are therefore not the presumptive order; rounded down they are 2118 and 2349. The module's remaining $1 (2117, 2348) is the chart lookup: combined income $19,220 sits between the $50 rows 19,200 (basic $2,579) and 19,250 ($2,583); the text is silent between rows (the chart footnote does not address it), the module reads the row at or below, the record interpolated linearly ($2,580.6). Not tuned."
+  },
+  "Virginia": {
+    "corrected": {"s1": 1878.74},
+    "why": "tier-50 s1 1872.18 (VERIFIED-data.json, Virginia s1) is reproduced exactly only by giving the payor 183 nights and the recipient 182 (183/365 = 50.14%). Engine convention (states.is_equal) fixes equal time at exactly 50%, and DC-640 / 20-108.2(G)(3) divide each parent's days by 365 with no rule for an odd night: with 182.5 / 182.5 the same formula gives 1878.74, the midpoint of the 182- and 183-night results (1885.29 and 1872.18). The record's figure is one of two arbitrary one-night assignments, not text-proven wrong; recorded as a convention correction for the orchestrator to confirm."
+  }
+}

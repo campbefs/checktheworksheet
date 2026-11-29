@@ -1,0 +1,20 @@
+{
+ "New Jersey": {
+  "corrected": {"s1": 3015.02, "s2": 3015.02},
+  "why": "The record's single amount at both 182 and 122 nights is the SOLE-parenting amount, and that is right: App. IX-A para 14(d)(1) and IX-D Line 36 bar a shared-parenting award when the PPR household's net plus the shared award is under 2 x poverty for the household (New_Jersey_App9A_considerations.pdf, 'Shared-Parenting Primary Household Net Income Thresholds', 4 persons = $1,237/wk). Recipient net $518 + shared award about $496 = about $1,014 < $1,237 at both overnight counts, so para 14(e) sends the case to IX-C, where the Line 20 parenting-time credit is not presumptive (IX-A para 13(b)(3)). The module now does this and gives 3,015.02 at both. The remaining $12.71 (0.4%) is the net-income basis: the record's nets are not saved (its share implies payor:recipient net of 5:1 against 5.12:1 from IX-H), and IX-H, which the worksheet's Comments line 5 names as the tax source, is what the module uses."
+ },
+ "South Dakota": {
+  "corrected": {"s1": 1782.0, "s2": 2879.5},
+  "why": "s2: the record's 2,623.12 is the standard amount 2,879.50 less an SDCL 25-7-6.14 abatement capped at a hypothetical 25-7-6.27 cross credit at 122/243 nights. 6.14 (sdlegislature.gov/api/Statutes/25-7-6.14.html) makes the abatement discretionary ('the court may, if deemed appropriate'), burden on the obligor, and 'No abatement may exceed the child support cross credit allowed under 25-7-6.27'; 6.27 allows a cross credit only with a plan of at least 180 nights in EACH home, so at 122 none is allowed and the cap is zero. Presumptive amount = standard worksheet = 2,879.50. s1: the shared-parenting worksheet's line 10 cross-multiplication with exactly equal time (0.5 each, engine convention) is 1,782.00; the record used 183/365 and 182/365 (1,788.96); the 1.5 formula, schedule row 3,383 and nets are unchanged."
+ },
+ "Montana": {
+  "record_reading_both": {
+   "payor_net_monthly": 11452.5,
+   "recip_net_monthly": 3157.8333333333335,
+   "payor_premium_wk": 0.0,
+   "recip_premium_wk": 0.0
+  },
+  "corrected": {"s1": 1447.61},
+  "why": "Record = data/fifty-state/repaired-rows-2026-09-04.json (Montana): premiums read as the parents' own (not on Line 12b), recipient's EITC/CTC credited, recipient Line 7 stated as $17,146 so Line 3 = 17,146 + 20,748 (Table 1) = 37,894/yr = 3,157.83/mo. Payor Line 3 = 137,430/yr (11,452.50/mo) is the one value not stated in the record; it is solved from s2 and the SAME value then reproduces s1 (1,461.04 vs 1,461.00) and s2 (3,073.41 vs 3,073.50) at 182/183 days, so the worksheet lines 4-27 and WS-B are transcribed correctly. s1 corrected: at exactly equal time the module uses 182.5 days each (ARM 37.62.124(3): disputed days 'totaled and divided equally'; engine convention), which gives 1,447.61 on the record's reading; the record's 182/183 split moves WS-B by $13."
+ }
+}

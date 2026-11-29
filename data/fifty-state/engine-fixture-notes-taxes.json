@@ -1,0 +1,7 @@
+{
+  "Wyoming": {
+    "record_reading_both": {"payor_net_monthly": 12471.9583, "recip_net_monthly": 2281.045},
+    "corrected": {"s1": 1893.34},
+    "why": "The record states these nets explicitly: rerun-from-docs-2026-09-04-full.json, Wyoming repair_method/blind_method (payor TY2026 single, no premium deducted, $12,471.96/mo; recipient head of household, child tax credit floors income tax at 0, FICA only, $2,281.0450/mo; combined $14,753.0033). With these nets s2 reproduces exactly. The record's s1 (1900.85) used 182/365 of the nights as the time share; the engine convention is exactly 50% at 182/183 nights, which gives 1893.34 on the same nets, so s1 is corrected for the convention only."
+  }
+}

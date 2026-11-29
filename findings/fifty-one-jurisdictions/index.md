@@ -584,6 +584,11 @@ the children the great majority of the time.</p>
   <li><strong><a href="/the-data/">The data</a></strong></li>
   <li><strong><a href="/data/fifty-state/engine-51-2026-11-29.json"><code>engine-51-2026-11-29.json</code></a></strong>
     The fifty-one monthly orders on this page.</li>
+  <li><strong><code>model/states/</code></strong>
+    The engine that computes them: one module per jurisdiction, each citing the guideline text it
+    implements (Massachusetts: <a href="/model/states/ma.py"><code>ma.py</code></a>; every state is
+    <code>/model/states/&lt;two-letter code&gt;.py</code>).
+    <a href="/model/compare.py"><code>model/compare.py</code></a> reruns the ranking at any incomes.</li>
   <li><strong><a href="/data/fifty-state/tier-50-2026-09-05.json"><code>tier-50-2026-09-05.json</code></a></strong>
     The earlier fifty-jurisdiction record, kept for reference.</li>
   <li><strong><a href="/data/fifty-state/credit-at-122-2026-09-05.json"><code>credit-at-122-2026-09-05.json</code></a></strong></li>

@@ -1,0 +1,39 @@
+# Wyoming: W.S. 20-2-304(a) presumptive child support tables (marginal percentage). Rows: children, threshold of combined net monthly income, base support at the threshold, marginal percentage over the threshold.
+# Source: data/extracted/fifty-state/Wyoming/Wyoming_worksheet_CSMP-11_net-income-calc_2025.pdf.txt pages 1-2 (form revised May 2025, "effective July 1, 2023"); same tables in data/extracted/fifty-state/Wyoming/Wyoming_statutes_title20_2026.pdf.txt 20-2-304(a).
+# The 5-children row set applies to five or more children.
+children,threshold,base,marginal_pct
+1,1000,230,23.0
+1,2000,461,23.0
+1,3200,737,20.1
+1,4000,898,13.4
+1,4500,965,11.8
+1,8000,1379,11.1
+1,15000,2157,10.3
+2,1000,351,35.1
+2,2000,702,33.9
+2,3200,1108,31.0
+2,4000,1356,19.6
+2,4500,1454,17.0
+2,8000,2048,16.0
+2,15000,3171,15.3
+3,1000,424,42.4
+3,2000,848,40.4
+3,3200,1334,36.5
+3,4000,1626,22.8
+3,4500,1740,19.2
+3,8000,2412,18.4
+3,15000,3698,18.1
+4,1000,474,47.4
+4,2000,948,45.2
+4,3200,1490,40.8
+4,4000,1816,25.5
+4,4500,1943,21.5
+4,8000,2694,20.5
+4,15000,4130,20.2
+5,1000,521,52.1
+5,2000,1042,49.7
+5,3200,1639,44.8
+5,4000,1997,28.0
+5,4500,2137,23.6
+5,8000,2964,22.6
+5,15000,4543,22.2

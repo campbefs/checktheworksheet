@@ -1,0 +1,10 @@
+{
+  "North Dakota": {
+    "corrected": {"s1": 2950.0, "s2": 3217.0},
+    "why": "North Dakota's own Guidelines Calculator (guidelinescalculator.xlsm, 'updated January 1, 2026', saved at data/fifty-state/official-calc/nd-guidelinescalculator-2026-11-29.xlsm), its worksheet formulas recalculated in LibreOffice with the fixture facts (payor 201,000, recipient 29,640, 3 children, premiums 2,236 / 1,716 a year covering the children only, Schedule 2 section 2): equal residential responsibility, payor net 11,959 and recipient 2,006 a month, preliminary 3,615 and 665, net payment 2,950; extended parenting time 122 overnights, Schedule D amount 3,217. Results saved in data/fifty-state/official-calc/nd-calc-results-2026-11-29.txt. The calculator uses the 2025 IRS tax tables (standard deduction 15,750, Social Security base 176,100, midpoint of the IRS table row) where the old record gave 2,939 / 3,219."
+  },
+  "Wisconsin": {
+    "corrected": {"s1": 3105.90},
+    "why": "DCF's Shared-Placement Worksheet (data/extracted/fifty-state/Wisconsin/Wisconsin_worksheet_shared_placement.pdf.txt), filled by hand at the fixture: Line 1 payor 16,750 and recipient 2,470 a month; Line 2 29%; Line 5 x 150% = 7,286.25 and 1,074.45; Line 6 equal placement = 50% each (the worksheet takes the order's placement; an equal order is exactly 50%, engine convention, not 182/365); Line 7 3,643.13 and 537.23; Line 10 = 3,105.90 a month. The old record's 3,117.35 used 182 of 365 nights. s2 (122 nights) is unchanged. There is no official online calculator; DCF publishes only these worksheets."
+  }
+}
