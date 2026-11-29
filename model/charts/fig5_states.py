@@ -27,7 +27,7 @@ TILES = {"AK": (0, 0), "ME": (0, 10), "VT": (1, 9), "NH": (1, 10),
 assert len(TILES) == 51 and set(TILES) == set(ABBR.values())
 
 
-def strip(rows, key, title, name, custody, xmax=None, subtitle="Monthly order at one set of incomes. Georgia held out.", notes_extra=""):
+def strip(rows, key, title, name, custody, xmax=None, subtitle="Monthly order at one set of incomes.", notes_extra=""):
     rows = sorted(rows, key=lambda r: r[key])
     fig, ax = theme.figure(9, 10)
     fig.subplots_adjust(bottom=0.05, top=0.90)
@@ -44,9 +44,9 @@ def strip(rows, key, title, name, custody, xmax=None, subtitle="Monthly order at
                  subtitle=subtitle,
                  comma=False,
                  pairs=facts(custody, 3, "None (base support)", "\\$201,000 / \\$29,640"),
-                 notes="Each state's amount comes from its own guidelines, worked out twice and checked. Own premiums "
+                 notes="Each state's amount comes from its own guidelines, computed by a module checked against that state's official calculator or worksheet. Own premiums "
                        "(\\$43/\\$33) as each state treats them. One set of incomes only." + notes_extra,
-                 source="data/fifty-state/tier-50-2026-09-05.json")
+                 source="data/fifty-state/engine-51-2026-11-29.json")
     theme.save(fig, out(name))
 
 
@@ -79,14 +79,14 @@ def top_ten(tier, name):
                  subtitle="Monthly order, the same family in every state. The ten highest, and the median of the rest.",
                  comma=False,
                  pairs=facts(1, 3, "None (base support)", "\\$201,000 / \\$29,640"),
-                 notes="Each state's amount comes from its own guidelines, worked out twice and checked. Georgia held out. "
+                 notes="Each state's amount comes from its own guidelines, computed by a module checked against that state's official calculator or worksheet. "
                        "One set of incomes only; the full ranking is E11.",
-                 source="data/fifty-state/tier-50-2026-09-05.json")
+                 source="data/fifty-state/engine-51-2026-11-29.json")
     theme.save(fig, out(name))
 
 
 def main():
-    tier = json.load(open(os.path.join(D, "tier-50-2026-09-05.json")))
+    tier = json.load(open(os.path.join(D, "engine-51-2026-11-29.json")))  # 2026-11-29: the engine
     ma = next(r for r in tier if r["state"] == "Massachusetts")
     top_ten(tier, "fig5d_states_S1_top10.png")
     # Shared with fig10_ma_shared_vs_primary.py (E17): same formula, so the lead pair E12/E17

@@ -27,7 +27,10 @@ no disagreement over one dollar** ([`model/test_guidelines.py`](/model/test_guid
 All three use the same fixed worked example (disclosed on [about](/about/)): payor $201,000/yr, other
 parent $570/wk, three children, no child care. Not a general claim.
 
-- [`tier-50-2026-09-05.json`](/data/fifty-state/tier-50-2026-09-05.json): the monthly order in 50
+- [`engine-51-2026-11-29.json`](/data/fifty-state/engine-51-2026-11-29.json): the monthly order in all 51
+  jurisdictions, equal time (`s1`), one-third time (`s2`, 122 nights with the payor) and primary custody
+  (`s0`), each state computed by a module checked against that state's official calculator or worksheet. Massachusetts: $4,388.48 / $4,714.22.
+- [`tier-50-2026-09-05.json`](/data/fifty-state/tier-50-2026-09-05.json): the earlier record, the monthly order in 50
   jurisdictions, equal time (`s1`) and primary custody (`s2`). Massachusetts: $4,388.48 /
   $4,714.22. Each state worked out twice and checked for errors. Massachusetts was also worked out a second time from scratch, without looking at the first result, and the two matched.
   Georgia excluded (its formula gives a lower order under primary custody than equal time).

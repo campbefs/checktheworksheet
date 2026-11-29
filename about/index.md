@@ -26,7 +26,7 @@ Commonwealth to correct that and states the fix on the
 [federal law page](/findings/federal-law/).
 
 Massachusetts also has the highest child support in the nation for joint custody, and joint custody
-here costs more than primary custody in 47 states.
+here costs more than primary custody in 48 states.
 
 I believe that the Massachusetts guidelines, especially in joint custody situations, work more as a transfer of wealth from one parent to the other than as actual support for the children. The laws are set to maximize the value extracted from the payer, with little question of what's best for the child, ability to pay, or what the incentive structures are. They reward inflated claims and incentivize litigation.
 

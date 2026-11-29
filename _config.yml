@@ -61,6 +61,7 @@ exclude:
                                    # index.html is the real homepage and would collide with this at
                                    # build time besides, so it must never be served on its own
   - CLAUDE.md                     # agent instructions; already gitignored, listed for local-build parity
+  - TODO.md                       # session-hook ledger (2026-11-29); gitignored too, never served
   - CONVENTIONS.md                # internal doc for the agents/maintainers building this site
   - context/                      # session memory; already gitignored, listed for local-build parity
   - figures/exhibits/README.md    # was going live at /figures/exhibits/ via jekyll-readme-index

@@ -56,7 +56,7 @@ gap alone.</p>
   <span class="numeral-arrow" aria-hidden="true" style="align-self:flex-start;margin-top:2.2rem">vs</span>
   <div class="numeral">
     <span class="numeral-value">55%</span>
-    <p class="numeral-caption">What it takes off in Utah at the same incomes. Montana 52%, Hawaii 52%, Minnesota 48%</p>
+    <p class="numeral-caption">What it takes off in Utah at the same incomes. Montana 51%, Hawaii 51%, Minnesota 48%</p>
   </div>
 </div>
 

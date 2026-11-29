@@ -31,7 +31,7 @@ check("MA at equal time orders more than five of the six do at primary custody",
 check("the highest costlier equal-time order is New York's, below MA",
       f["highest_costlier_equal"] == c.state("New York", "equal") < f["ma_equal"])
 check("every row has a cost of living and both orders", all(r["rpp"] and r["equal"] and r["primary"] for r in c.rows()))
-check("forty-nine or fifty jurisdictions joined (Georgia held out)", len(c.rows()) >= 49)
+check("fifty or fifty-one jurisdictions joined", len(c.rows()) >= 50)
 # The cost-of-living figures the page quotes, rounded as printed.
 for st, v in [("California", 110.7), ("Hawaii", 110.0), ("District of Columbia", 109.9), ("New Jersey", 108.8),
               ("New York", 107.9), ("Washington", 107.0), ("Maryland", 105.0), ("New Hampshire", 104.2),
@@ -40,7 +40,7 @@ for st, v in [("California", 110.7), ("Hawaii", 110.0), ("District of Columbia",
 # The parenting-time page's "9 of 50": states whose equal-time order equals their one-third-time order.
 import json  # noqa: E402
 tier = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
-                                   "data", "fifty-state", "tier-50-2026-09-05.json")))
+                                   "data", "fifty-state", "engine-51-2026-11-29.json")))
 same = sorted(r["state"] for r in tier if abs(r["s1"] - r["s2"]) < 1 and r["state"] != "Massachusetts")
 check("nine states order the same at equal time as at one-third",
       same == sorted(["Connecticut", "Maine", "Missouri", "New Hampshire", "New Jersey", "New York",

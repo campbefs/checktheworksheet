@@ -23,7 +23,7 @@ drawn from them. Everything a reader needs to check a number is here.
    the time to half lowers the order 75 percent when the parents earn about the same, and 7 percent
    when one parent earns 88 percent of the total.
    [E08](figures/exhibits/E08-credit-shrinks-as-gap-widens-3-children.png)
-4. **Massachusetts charges more for joint custody than 47 states charge when the recipient has
+4. **Massachusetts charges more for joint custody than 48 states charge when the recipient has
    primary custody.** Only Hawaii and Wisconsin charge more. One family.
    [E17](figures/exhibits/E17-ma-equal-time-vs-others-primary-custody.png)
 5. **Five reviews have taken up gross versus net. None changed it.** Two are task force decisions in
@@ -59,16 +59,13 @@ executes it and diffs it against the model on six scenarios (`model/runs/officia
 |---|---|
 | `model/` | `worksheet.py` (CJ-D 304), `guidelines.py` (Tables A and B), `net_position.py` (TY2026 federal + MA tax), `box1_fix.py`, `childcare_post_transfer.py`, `marginal_retention.py`, tests, the XFA harness |
 | `model/runs/` | Printed output of each script on the date named |
-| `data/fifty-state/` | The fifty-one-jurisdiction rows (`tier-50`), the credit-at-122-overnights tally, the schedule ceilings |
+| `data/fifty-state/` | The fifty-one-jurisdiction rows (`engine-51`, and the earlier `tier-50` record), the credit-at-122-overnights tally, the schedule ceilings |
 | `figures/exhibits/` | One chart per file, E01 to E27 (no gaps in the numbering are meaningful; a few numbers were retired as multi-panel and split), each with its CSV beside the working figure in `figures/working/` |
 | `paper/` | The figures appendix (Attachment E), and the comments to the Trial Court as prepared for submission |
 
 ## Method for the fifty-one jurisdictions
 
-Each jurisdiction was profiled from its own primary documents, computed twice independently, reconciled
-on disagreement, and subjected to an adversarial review; Massachusetts was run blind as a control.
-Fifty of fifty-one survived every stage; Georgia is held out because its enacted formula produces a
-lower order under primary custody than under equal time. The full verification record (about 300
+Each state's amount comes from its own guidelines: one module per state computes it, and every module was checked against that state's official calculator or, where the calculator is not open to the public, a worksheet filled in by hand from the state's own statute. All fifty-one pass. Georgia's online calculator needs an account, so Georgia was checked on its statutory worksheet. The full verification record (about 300
 primary documents and the per-state analyst notes) is available from the author on request.
 
 ## Author

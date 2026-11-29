@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 from _common import ROOT, write_csv, out, theme
 
 theme.apply("light"); P = theme.P
-DATA = os.path.join(ROOT, "data", "fifty-state", "tier-50-2026-09-05.json")
+DATA = os.path.join(ROOT, "data", "fifty-state", "engine-51-2026-11-29.json")  # 2026-11-29: the engine
 
 
 def main():
@@ -48,9 +48,9 @@ def main():
                  comma=False,
                  pairs=[("Custody", "MA equal time (Box 1) vs others primary"), ("Children", "3"),
                         ("Child care", "None (base support)"), ("Incomes", "\\$201,000 / \\$29,640")],
-                 notes="Scaled to match E12 so the two can be read side by side. Georgia held out; "
+                 notes="Scaled to match E12 so the two can be read side by side; "
                        "one set of incomes only.",
-                 source="data/fifty-state/tier-50-2026-09-05.json")
+                 source="data/fifty-state/engine-51-2026-11-29.json")
     theme.save(fig, out("fig10_ma_shared_vs_primary.png"))
     write_csv("fig10_ma_shared_vs_primary.csv", ["state", "custody", "monthly_order"],
               [(r["state"], r["custody"], r["value"]) for r in rows] + [("Massachusetts", "primary (reference)", ma["s2"])])

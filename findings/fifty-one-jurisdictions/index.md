@@ -1,10 +1,10 @@
 ---
 layout: finding
-title: Massachusetts orders the most of fifty jurisdictions at equal parenting time
+title: Massachusetts orders the most of fifty-one jurisdictions at equal parenting time
 permalink: /findings/fifty-one-jurisdictions/
 description: >-
-  One worked example, computed for all fifty states and the District of Columbia, worked out from each
-  state's own guidelines, twice, with the two results compared and checked for errors. It rests on a single worked example and generalizes to nothing beyond the one tested.
+  One worked example, computed for all fifty states and the District of Columbia from each state's
+  own guidelines, each state's result checked against its official calculator or worksheet. It rests on a single worked example and generalizes to nothing beyond the one tested.
 disclosure:
   - >-
     The worked example run through all fifty-one jurisdictions on this page is fixed: three
@@ -40,11 +40,11 @@ sections:
 <section class="hero" markdown="1">
 <p class="eyebrow">The fifty-state comparison</p>
 
-# Massachusetts orders the most of fifty jurisdictions at equal parenting time
+# Massachusetts orders the most of fifty-one jurisdictions at equal parenting time
 
 <p class="lede">At the one worked example tested, Massachusetts's equal-parenting order ranks
-first of fifty. Each state's amount was worked out from its own guidelines, twice, and the two
-results were compared and checked for errors.</p>
+first of fifty-one. Each state's amount comes from its own guidelines and was checked against that
+state's official calculator or worksheet.</p>
 
 <p class="lede">This is the weakest claim on this site. It rests on a single worked example and
 generalizes to nothing beyond it.</p>
@@ -52,7 +52,7 @@ generalizes to nothing beyond it.</p>
 
 <div class="numeral-pair numeral-pair--solo">
   <div class="numeral">
-    <span class="numeral-value">1 of 50</span>
+    <span class="numeral-value">1 of 51</span>
     <p class="numeral-caption">Massachusetts's rank on the equal-parenting-time order, one worked example: three children, $201,000 and $29,640 a year, no child care</p>
   </div>
 </div>
@@ -67,27 +67,26 @@ generalizes to nothing beyond it.</p>
 
 <section id="mechanism" markdown="1">
 
-## Fifty of fifty-one jurisdictions passed every check. Georgia did not, and carries no number here
+## Every jurisdiction's amount was checked against its own official calculator or worksheet
 
-Each of the fifty states and the District of Columbia was worked out from its own guidelines, twice and
-separately. Where the two results disagreed, the difference was traced and fixed, and every
-result was then checked again for errors. Fifty of fifty-one passed. Georgia is the one held
-out: its enacted formula and its own online calculator both produce a lower order at primary custody
-than at equal time, an inversion this analysis could not resolve into one trustworthy number, so
-Georgia is left off every ranking instead of assigned a number that could be wrong.
+Each state's amount comes from its own guidelines: one module per state computes it, and every module was checked against that state's official calculator or, where the calculator is not open to the public, a worksheet filled in by hand from the state's own statute. All fifty-one
+pass. Georgia's online calculator needs an account, so Georgia was checked on its statutory worksheet.
 
-That leaves fifty jurisdictions ranked, at one set of incomes. Change the income level, the custody
+New York is shown at its income cap: its schedule stops at $193,000 of combined income, and a New
+York court may order more above it.
+
+All fifty-one jurisdictions are ranked, at one set of incomes. Change the income level, the custody
 split, or the number of children, and every ranking below could move, in either direction.
 
 </section>
 
 <section id="equal" markdown="1">
 
-## At equal parenting time, Massachusetts's order is the highest of the fifty jurisdictions modeled
+## At equal parenting time, Massachusetts's order is the highest of the fifty-one jurisdictions
 
 <p class="stat-callout">
   <span class="stat-value">$4,388 a month</span>
-  <span class="stat-label">Massachusetts's Box 1 (equal parenting time) order at the worked example: $321 more than New York, the next-highest of the fifty jurisdictions modeled</span>
+  <span class="stat-label">Massachusetts's Box 1 (equal parenting time) order at the worked example: $220 more than New York, the next-highest of the fifty-one jurisdictions</span>
 </p>
 
 <figure class="exhibit" id="e11">
@@ -96,78 +95,79 @@ split, or the number of children, and every ranking below could move, in either 
      data-csv-href="/figures/working/fig5_states.csv" data-csv-label="Data (CSV)">
   <img src="/figures/exhibits/E11-fifty-states-equal-parenting-one-fact-pattern.png"
          width="1744" height="2189"
-         alt="Bar chart ranking fifty state jurisdictions' equal-parenting-time monthly child support orders at one set of incomes, three children, $201,000 and $29,640 in annual income, Massachusetts highlighted.">
+         alt="Bar chart ranking fifty-one jurisdictions' equal-parenting-time monthly child support orders at one set of incomes, three children, $201,000 and $29,640 in annual income, Massachusetts highlighted.">
   </a>
   <figcaption>
     <h3 class="exhibit-title">At equal parenting time, Massachusetts orders the most of the fifty states.</h3>
     <p class="exhibit-deck">Monthly order at one set of incomes, three children, $201,000 and $29,640, no child care.</p>
-    <p class="exhibit-notes">Georgia is held out; see method, above. One worked example; the ranking generalizes to nothing else.</p>
+    <p class="exhibit-notes">New York is shown at its income cap; see method, above. One worked example; the ranking generalizes to nothing else.</p>
     <p class="exhibit-source">Source: <code>model/charts/fig5_states.py</code> ·
-      <a href="/data/fifty-state/tier-50-2026-09-05.json">data (JSON)</a> ·
+      <a href="/data/fifty-state/engine-51-2026-11-29.json">data (JSON)</a> ·
       <a href="/figures/working/fig5_states.csv">data (CSV)</a></p>
   </figcaption>
 </figure>
 
 <details markdown="1">
-<summary>Method: the full fifty-jurisdiction ranking, equal parenting time</summary>
+<summary>Method: the full fifty-one-jurisdiction ranking, equal parenting time</summary>
 
 <div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable data table: Full ranking, equal parenting time">
 <table class="exhibit-table">
-  <caption>Equal-parenting-time monthly order, all fifty jurisdictions modeled: full data behind Exhibit E11</caption>
+  <caption>Equal-parenting-time monthly order, all fifty-one jurisdictions: full data behind Exhibit E11</caption>
   <thead>
     <tr><th scope="col">Rank</th><th scope="col">Jurisdiction</th><th scope="col">Monthly order</th></tr>
   </thead>
   <tbody>
     <tr class="is-reader-state"><td>1</td><td>Massachusetts<span class="visually-hidden">, this page&rsquo;s worked example</span></td><td class="numeric">$4,388.48</td></tr>
-    <tr><td>2</td><td>New York</td><td class="numeric">$4,067.61</td></tr>
-    <tr><td>3</td><td>New Hampshire</td><td class="numeric">$3,838.66</td></tr>
+    <tr><td>2</td><td>New York</td><td class="numeric">$4,168.48</td></tr>
+    <tr><td>3</td><td>New Hampshire</td><td class="numeric">$3,828.23</td></tr>
     <tr><td>4</td><td>Texas</td><td class="numeric">$3,510.00</td></tr>
     <tr><td>5</td><td>Missouri</td><td class="numeric">$3,139.00</td></tr>
-    <tr><td>6</td><td>Connecticut</td><td class="numeric">$3,138.20</td></tr>
-    <tr><td>7</td><td>Wisconsin</td><td class="numeric">$3,117.35</td></tr>
-    <tr><td>8</td><td>New Jersey</td><td class="numeric">$3,002.31</td></tr>
-    <tr><td>9</td><td>North Dakota</td><td class="numeric">$2,939.00</td></tr>
-    <tr><td>10</td><td>Maine</td><td class="numeric">$2,899.02</td></tr>
-    <tr><td>11</td><td>Washington</td><td class="numeric">$2,819.56</td></tr>
-    <tr><td>12</td><td>Hawaii</td><td class="numeric">$2,774.00</td></tr>
-    <tr><td>13</td><td>Rhode Island</td><td class="numeric">$2,684.45</td></tr>
-    <tr><td>14</td><td>Colorado</td><td class="numeric">$2,652.32</td></tr>
-    <tr><td>15</td><td>Iowa</td><td class="numeric">$2,630.25</td></tr>
-    <tr><td>16</td><td>Ohio</td><td class="numeric">$2,564.15</td></tr>
-    <tr><td>17</td><td>California</td><td class="numeric">$2,424.32</td></tr>
-    <tr><td>18</td><td>Pennsylvania</td><td class="numeric">$2,378.42</td></tr>
+    <tr><td>6</td><td>Connecticut</td><td class="numeric">$3,112.20</td></tr>
+    <tr><td>7</td><td>Wisconsin</td><td class="numeric">$3,105.90</td></tr>
+    <tr><td>8</td><td>New Jersey</td><td class="numeric">$3,015.02</td></tr>
+    <tr><td>9</td><td>North Dakota</td><td class="numeric">$2,950.00</td></tr>
+    <tr><td>10</td><td>Washington</td><td class="numeric">$2,941.38</td></tr>
+    <tr><td>11</td><td>Maine</td><td class="numeric">$2,899.02</td></tr>
+    <tr><td>12</td><td>Hawaii</td><td class="numeric">$2,865.00</td></tr>
+    <tr><td>13</td><td>Colorado</td><td class="numeric">$2,753.00</td></tr>
+    <tr><td>14</td><td>Rhode Island</td><td class="numeric">$2,684.45</td></tr>
+    <tr><td>15</td><td>Ohio</td><td class="numeric">$2,553.74</td></tr>
+    <tr><td>16</td><td>California</td><td class="numeric">$2,459.18</td></tr>
+    <tr><td>17</td><td>Pennsylvania</td><td class="numeric">$2,409.90</td></tr>
+    <tr><td>18</td><td>Kansas</td><td class="numeric">$2,397.31</td></tr>
     <tr><td>19</td><td>Alaska</td><td class="numeric">$2,367.95</td></tr>
     <tr><td>20</td><td>Maryland</td><td class="numeric">$2,309.54</td></tr>
-    <tr><td>21</td><td>Kansas</td><td class="numeric">$2,296.63</td></tr>
-    <tr><td>22</td><td>Indiana</td><td class="numeric">$2,283.25</td></tr>
-    <tr><td>23</td><td>Delaware</td><td class="numeric">$2,281.35</td></tr>
-    <tr><td>24</td><td>District of Columbia</td><td class="numeric">$2,253.73</td></tr>
-    <tr><td>25</td><td>Louisiana</td><td class="numeric">$2,227.23</td></tr>
-    <tr><td>26</td><td>Arkansas</td><td class="numeric">$2,118.68</td></tr>
-    <tr><td>27</td><td>Mississippi</td><td class="numeric">$2,097.44</td></tr>
-    <tr><td>28</td><td>Wyoming</td><td class="numeric">$1,900.85</td></tr>
-    <tr><td>29</td><td>North Carolina</td><td class="numeric">$1,883.12</td></tr>
-    <tr><td>30</td><td>Illinois</td><td class="numeric">$1,881.45</td></tr>
-    <tr><td>31</td><td>Virginia</td><td class="numeric">$1,872.18</td></tr>
-    <tr><td>32</td><td>Nevada</td><td class="numeric">$1,842.80</td></tr>
-    <tr><td>33</td><td>Tennessee</td><td class="numeric">$1,833.00</td></tr>
-    <tr><td>34</td><td>South Carolina</td><td class="numeric">$1,832.22</td></tr>
-    <tr><td>35</td><td>New Mexico</td><td class="numeric">$1,823.64</td></tr>
-    <tr><td>36</td><td>Idaho</td><td class="numeric">$1,794.22</td></tr>
-    <tr><td>37</td><td>South Dakota</td><td class="numeric">$1,788.96</td></tr>
-    <tr><td>38</td><td>Alabama</td><td class="numeric">$1,746.00</td></tr>
-    <tr><td>39</td><td>Florida</td><td class="numeric">$1,735.21</td></tr>
-    <tr><td>40</td><td>West Virginia</td><td class="numeric">$1,724.21</td></tr>
+    <tr><td>21</td><td>Indiana</td><td class="numeric">$2,283.25</td></tr>
+    <tr><td>22</td><td>Delaware</td><td class="numeric">$2,281.35</td></tr>
+    <tr><td>23</td><td>District of Columbia</td><td class="numeric">$2,244.61</td></tr>
+    <tr><td>24</td><td>Louisiana</td><td class="numeric">$2,126.55</td></tr>
+    <tr><td>25</td><td>Mississippi</td><td class="numeric">$2,110.76</td></tr>
+    <tr><td>26</td><td>Arkansas</td><td class="numeric">$2,016.00</td></tr>
+    <tr><td>27</td><td>North Carolina</td><td class="numeric">$1,983.80</td></tr>
+    <tr><td>28</td><td>Illinois</td><td class="numeric">$1,974.82</td></tr>
+    <tr><td>29</td><td>Wyoming</td><td class="numeric">$1,896.36</td></tr>
+    <tr><td>30</td><td>Virginia</td><td class="numeric">$1,878.74</td></tr>
+    <tr><td>31</td><td>Iowa</td><td class="numeric">$1,878.27</td></tr>
+    <tr><td>32</td><td>South Dakota</td><td class="numeric">$1,875.99</td></tr>
+    <tr><td>33</td><td>Alabama</td><td class="numeric">$1,846.00</td></tr>
+    <tr><td>34</td><td>Nevada</td><td class="numeric">$1,842.80</td></tr>
+    <tr><td>35</td><td>Tennessee</td><td class="numeric">$1,832.55</td></tr>
+    <tr><td>36</td><td>South Carolina</td><td class="numeric">$1,832.22</td></tr>
+    <tr><td>37</td><td>West Virginia</td><td class="numeric">$1,824.89</td></tr>
+    <tr><td>38</td><td>New Mexico</td><td class="numeric">$1,823.64</td></tr>
+    <tr><td>39</td><td>Idaho</td><td class="numeric">$1,794.22</td></tr>
+    <tr><td>40</td><td>Florida</td><td class="numeric">$1,774.03</td></tr>
     <tr><td>41</td><td>Vermont</td><td class="numeric">$1,686.42</td></tr>
-    <tr><td>42</td><td>Nebraska</td><td class="numeric">$1,475.23</td></tr>
-    <tr><td>43</td><td>Montana</td><td class="numeric">$1,461.00</td></tr>
-    <tr><td>44</td><td>Michigan</td><td class="numeric">$1,445.25</td></tr>
-    <tr><td>45</td><td>Arizona</td><td class="numeric">$1,309.36</td></tr>
-    <tr><td>46</td><td>Oklahoma</td><td class="numeric">$1,284.42</td></tr>
-    <tr><td>47</td><td>Minnesota</td><td class="numeric">$1,174.71</td></tr>
-    <tr><td>48</td><td>Kentucky</td><td class="numeric">$1,087.80</td></tr>
-    <tr><td>49</td><td>Oregon</td><td class="numeric">$1,072.00</td></tr>
-    <tr><td>50</td><td>Utah</td><td class="numeric">$1,058.31</td></tr>
+    <tr><td>42</td><td>Nebraska</td><td class="numeric">$1,553.49</td></tr>
+    <tr><td>43</td><td>Montana</td><td class="numeric">$1,524.62</td></tr>
+    <tr><td>44</td><td>Michigan</td><td class="numeric">$1,435.36</td></tr>
+    <tr><td>45</td><td>Arizona</td><td class="numeric">$1,410.03</td></tr>
+    <tr><td>46</td><td>Oklahoma</td><td class="numeric">$1,385.10</td></tr>
+    <tr><td>47</td><td>Georgia</td><td class="numeric">$1,351.11</td></tr>
+    <tr><td>48</td><td>Minnesota</td><td class="numeric">$1,174.51</td></tr>
+    <tr><td>49</td><td>Kentucky</td><td class="numeric">$1,087.79</td></tr>
+    <tr><td>50</td><td>Oregon</td><td class="numeric">$1,071.55</td></tr>
+    <tr><td>51</td><td>Utah</td><td class="numeric">$1,036.65</td></tr>
   </tbody>
 </table>
 </div>
@@ -187,78 +187,79 @@ split, or the number of children, and every ranking below could move, in either 
   <img src="/figures/exhibits/E12-fifty-states-lower-earner-primary-one-fact-pattern.png"
          width="1759" height="2230"
          loading="lazy"
-         alt="Bar chart ranking fifty state jurisdictions' monthly child support orders with the children primarily with the lower earner, same worked example as the equal-parenting ranking, Massachusetts highlighted.">
+         alt="Bar chart ranking fifty-one jurisdictions' monthly child support orders with the children primarily with the lower earner, same worked example as the equal-parenting ranking, Massachusetts highlighted.">
   </a>
   <figcaption>
     <h3 class="exhibit-title">With the lower earner primary, only Hawaii orders more than Massachusetts.</h3>
     <p class="exhibit-deck">The same family with the children primarily with the lower earner.</p>
     <p class="exhibit-notes">Hawaii's design is shared with Delaware and Montana; at this income gap it exhausts the self-support reserve (the income floor a worksheet protects for the payor) differently from an income-shares schedule (the combined-income method most states, including Massachusetts, use).</p>
     <p class="exhibit-source">Source: <code>model/charts/fig5_states.py</code> ·
-      <a href="/data/fifty-state/tier-50-2026-09-05.json">data (JSON)</a> ·
+      <a href="/data/fifty-state/engine-51-2026-11-29.json">data (JSON)</a> ·
       <a href="/figures/working/fig5_states.csv">data (CSV)</a></p>
   </figcaption>
 </figure>
 
 <details markdown="1">
-<summary>Method: the full fifty-jurisdiction ranking, lower earner primary</summary>
+<summary>Method: the full fifty-one-jurisdiction ranking, lower earner primary</summary>
 
 <div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable data table: Full ranking, lower-earner primary custody">
 <table class="exhibit-table">
-  <caption>Lower-earner-primary monthly order, all fifty jurisdictions modeled: full data behind Exhibit E12</caption>
+  <caption>Lower-earner-primary monthly order, all fifty-one jurisdictions: full data behind Exhibit E12</caption>
   <thead>
     <tr><th scope="col">Rank</th><th scope="col">Jurisdiction</th><th scope="col">Monthly order</th></tr>
   </thead>
   <tbody>
-    <tr><td>1</td><td>Hawaii</td><td class="numeric">$5,821.00</td></tr>
+    <tr><td>1</td><td>Hawaii</td><td class="numeric">$5,860.00</td></tr>
     <tr class="is-reader-state"><td>2</td><td>Massachusetts<span class="visually-hidden">, this page&rsquo;s worked example</span></td><td class="numeric">$4,714.22</td></tr>
     <tr><td>3</td><td>Wisconsin</td><td class="numeric">$4,491.71</td></tr>
-    <tr><td>4</td><td>New York</td><td class="numeric">$4,067.61</td></tr>
+    <tr><td>4</td><td>New York</td><td class="numeric">$4,168.48</td></tr>
     <tr><td>5</td><td>Delaware</td><td class="numeric">$3,990.73</td></tr>
-    <tr><td>6</td><td>New Hampshire</td><td class="numeric">$3,838.66</td></tr>
-    <tr><td>7</td><td>Kansas</td><td class="numeric">$3,838.03</td></tr>
-    <tr><td>8</td><td>Iowa</td><td class="numeric">$3,744.73</td></tr>
-    <tr><td>9</td><td>Texas</td><td class="numeric">$3,510.00</td></tr>
-    <tr><td>10</td><td>District of Columbia</td><td class="numeric">$3,467.96</td></tr>
-    <tr><td>11</td><td>Alaska</td><td class="numeric">$3,462.96</td></tr>
-    <tr><td>12</td><td>California</td><td class="numeric">$3,436.04</td></tr>
-    <tr><td>13</td><td>Maryland</td><td class="numeric">$3,295.11</td></tr>
-    <tr><td>14</td><td>Louisiana</td><td class="numeric">$3,269.06</td></tr>
-    <tr><td>15</td><td>North Dakota</td><td class="numeric">$3,219.00</td></tr>
+    <tr><td>6</td><td>Kansas</td><td class="numeric">$3,938.71</td></tr>
+    <tr><td>7</td><td>New Hampshire</td><td class="numeric">$3,828.23</td></tr>
+    <tr><td>8</td><td>Texas</td><td class="numeric">$3,510.00</td></tr>
+    <tr><td>9</td><td>California</td><td class="numeric">$3,466.95</td></tr>
+    <tr><td>10</td><td>Alaska</td><td class="numeric">$3,462.88</td></tr>
+    <tr><td>11</td><td>District of Columbia</td><td class="numeric">$3,461.72</td></tr>
+    <tr><td>12</td><td>Maryland</td><td class="numeric">$3,295.11</td></tr>
+    <tr><td>13</td><td>Louisiana</td><td class="numeric">$3,269.06</td></tr>
+    <tr><td>14</td><td>North Dakota</td><td class="numeric">$3,217.00</td></tr>
+    <tr><td>15</td><td>Colorado</td><td class="numeric">$3,190.97</td></tr>
     <tr><td>16</td><td>Missouri</td><td class="numeric">$3,139.00</td></tr>
-    <tr><td>17</td><td>Connecticut</td><td class="numeric">$3,138.20</td></tr>
-    <tr><td>18</td><td>Rhode Island</td><td class="numeric">$3,123.22</td></tr>
-    <tr><td>19</td><td>Colorado</td><td class="numeric">$3,090.30</td></tr>
-    <tr><td>20</td><td>Pennsylvania</td><td class="numeric">$3,086.76</td></tr>
-    <tr><td>21</td><td>Montana</td><td class="numeric">$3,073.50</td></tr>
-    <tr><td>22</td><td>Illinois</td><td class="numeric">$3,037.90</td></tr>
-    <tr><td>23</td><td>New Jersey</td><td class="numeric">$3,002.31</td></tr>
-    <tr><td>24</td><td>North Carolina</td><td class="numeric">$2,934.30</td></tr>
-    <tr><td>25</td><td>Maine</td><td class="numeric">$2,899.02</td></tr>
-    <tr><td>26</td><td>Washington</td><td class="numeric">$2,819.56</td></tr>
-    <tr><td>27</td><td>Michigan</td><td class="numeric">$2,808.44</td></tr>
-    <tr><td>28</td><td>Wyoming</td><td class="numeric">$2,801.97</td></tr>
-    <tr><td>29</td><td>New Mexico</td><td class="numeric">$2,795.32</td></tr>
-    <tr><td>30</td><td>Alabama</td><td class="numeric">$2,736.00</td></tr>
-    <tr><td>31</td><td>Virginia</td><td class="numeric">$2,672.09</td></tr>
-    <tr><td>32</td><td>South Carolina</td><td class="numeric">$2,669.21</td></tr>
-    <tr><td>33</td><td>South Dakota</td><td class="numeric">$2,623.12</td></tr>
-    <tr><td>34</td><td>Vermont</td><td class="numeric">$2,594.42</td></tr>
-    <tr><td>35</td><td>Mississippi</td><td class="numeric">$2,564.76</td></tr>
-    <tr><td>36</td><td>Ohio</td><td class="numeric">$2,564.15</td></tr>
-    <tr><td>37</td><td>Idaho</td><td class="numeric">$2,549.85</td></tr>
-    <tr><td>38</td><td>Indiana</td><td class="numeric">$2,548.03</td></tr>
-    <tr><td>39</td><td>West Virginia</td><td class="numeric">$2,518.77</td></tr>
-    <tr><td>40</td><td>Florida</td><td class="numeric">$2,512.99</td></tr>
-    <tr><td>41</td><td>Nevada</td><td class="numeric">$2,485.00</td></tr>
-    <tr><td>42</td><td>Nebraska</td><td class="numeric">$2,402.03</td></tr>
-    <tr><td>43</td><td>Arkansas</td><td class="numeric">$2,349.64</td></tr>
-    <tr><td>44</td><td>Utah</td><td class="numeric">$2,332.66</td></tr>
-    <tr><td>45</td><td>Arizona</td><td class="numeric">$2,290.06</td></tr>
-    <tr><td>46</td><td>Minnesota</td><td class="numeric">$2,271.30</td></tr>
-    <tr><td>47</td><td>Tennessee</td><td class="numeric">$2,031.00</td></tr>
-    <tr><td>48</td><td>Oklahoma</td><td class="numeric">$2,008.78</td></tr>
-    <tr><td>49</td><td>Kentucky</td><td class="numeric">$1,871.67</td></tr>
-    <tr><td>50</td><td>Oregon</td><td class="numeric">$1,772.00</td></tr>
+    <tr><td>17</td><td>Illinois</td><td class="numeric">$3,131.27</td></tr>
+    <tr><td>18</td><td>Pennsylvania</td><td class="numeric">$3,129.50</td></tr>
+    <tr><td>19</td><td>Montana</td><td class="numeric">$3,127.72</td></tr>
+    <tr><td>20</td><td>Rhode Island</td><td class="numeric">$3,123.22</td></tr>
+    <tr><td>21</td><td>Connecticut</td><td class="numeric">$3,112.20</td></tr>
+    <tr><td>22</td><td>North Carolina</td><td class="numeric">$3,034.98</td></tr>
+    <tr><td>23</td><td>Iowa</td><td class="numeric">$3,018.16</td></tr>
+    <tr><td>24</td><td>New Jersey</td><td class="numeric">$3,015.02</td></tr>
+    <tr><td>25</td><td>South Dakota</td><td class="numeric">$2,973.49</td></tr>
+    <tr><td>26</td><td>Washington</td><td class="numeric">$2,941.38</td></tr>
+    <tr><td>27</td><td>Maine</td><td class="numeric">$2,899.02</td></tr>
+    <tr><td>28</td><td>Alabama</td><td class="numeric">$2,836.00</td></tr>
+    <tr><td>29</td><td>Michigan</td><td class="numeric">$2,817.36</td></tr>
+    <tr><td>30</td><td>New Mexico</td><td class="numeric">$2,795.32</td></tr>
+    <tr><td>31</td><td>Wyoming</td><td class="numeric">$2,789.92</td></tr>
+    <tr><td>32</td><td>Virginia</td><td class="numeric">$2,672.09</td></tr>
+    <tr><td>33</td><td>South Carolina</td><td class="numeric">$2,669.21</td></tr>
+    <tr><td>34</td><td>West Virginia</td><td class="numeric">$2,619.45</td></tr>
+    <tr><td>35</td><td>Mississippi</td><td class="numeric">$2,609.85</td></tr>
+    <tr><td>36</td><td>Vermont</td><td class="numeric">$2,594.42</td></tr>
+    <tr><td>37</td><td>Florida</td><td class="numeric">$2,581.22</td></tr>
+    <tr><td>38</td><td>Ohio</td><td class="numeric">$2,553.74</td></tr>
+    <tr><td>39</td><td>Idaho</td><td class="numeric">$2,549.85</td></tr>
+    <tr><td>40</td><td>Indiana</td><td class="numeric">$2,548.03</td></tr>
+    <tr><td>41</td><td>Georgia</td><td class="numeric">$2,524.03</td></tr>
+    <tr><td>42</td><td>Nebraska</td><td class="numeric">$2,510.02</td></tr>
+    <tr><td>43</td><td>Nevada</td><td class="numeric">$2,485.00</td></tr>
+    <tr><td>44</td><td>Arizona</td><td class="numeric">$2,390.73</td></tr>
+    <tr><td>45</td><td>Arkansas</td><td class="numeric">$2,348.00</td></tr>
+    <tr><td>46</td><td>Utah</td><td class="numeric">$2,311.00</td></tr>
+    <tr><td>47</td><td>Minnesota</td><td class="numeric">$2,271.10</td></tr>
+    <tr><td>48</td><td>Oklahoma</td><td class="numeric">$2,109.46</td></tr>
+    <tr><td>49</td><td>Tennessee</td><td class="numeric">$2,031.17</td></tr>
+    <tr><td>50</td><td>Kentucky</td><td class="numeric">$1,871.67</td></tr>
+    <tr><td>51</td><td>Oregon</td><td class="numeric">$1,771.64</td></tr>
   </tbody>
 </table>
 </div>
@@ -412,10 +413,10 @@ Massachusetts appeared second.
 
 <section id="combined" markdown="1">
 
-## Massachusetts charges more for joint custody than 47 states charge when the recipient has primary custody
+## Massachusetts charges more for joint custody than 48 states charge when the recipient has primary custody
 
-<p class="caveat">Here and throughout the site, "47 states" counts the District of Columbia,
-which sets its own guidelines, as one of the 47.</p>
+<p class="caveat">Here and throughout the site, "48 states" counts the District of Columbia,
+which sets its own guidelines, as one of the 48.</p>
 
 The same worked example, recombined: Massachusetts under Box 1 (children half the time with each
 parent) is placed on the same scale as every other jurisdiction computed with the children primarily
@@ -450,7 +451,7 @@ at equal time and at primary custody.
   <img src="/figures/exhibits/E17-ma-equal-time-vs-others-primary-custody.png"
          width="1852" height="2264"
          loading="lazy"
-         alt="Bar chart of monthly child support orders in fifty jurisdictions, forty-nine computed with the children primarily with the lower earner and Massachusetts computed twice: once under equal parenting time and once under primary custody for scale.">
+         alt="Bar chart of monthly child support orders in fifty-one jurisdictions, fifty computed with the children primarily with the lower earner and Massachusetts computed twice: once under equal parenting time and once under primary custody for scale.">
   </a>
   <figcaption>
     <h3 class="exhibit-title">At primary custody, only Wisconsin and Hawaii order more than Massachusetts does at equal time.</h3>
@@ -471,57 +472,58 @@ at equal time and at primary custody.
     <tr><th scope="col">Rank</th><th scope="col">Jurisdiction</th><th scope="col">Custody basis</th><th scope="col">Monthly order</th></tr>
   </thead>
   <tbody>
-    <tr><td>1</td><td>Hawaii</td><td>primary</td><td class="numeric">$5,821.00</td></tr>
+    <tr><td>1</td><td>Hawaii</td><td>primary</td><td class="numeric">$5,860.00</td></tr>
     <tr class="is-reader-state"><td>&mdash;</td><td>Massachusetts<span class="visually-hidden">, this page&rsquo;s worked example</span></td><td>primary (for scale, not ranked)</td><td class="numeric">$4,714.22</td></tr>
     <tr><td>2</td><td>Wisconsin</td><td>primary</td><td class="numeric">$4,491.71</td></tr>
     <tr class="is-reader-state"><td>3</td><td>Massachusetts<span class="visually-hidden">, this page&rsquo;s worked example</span></td><td>equal</td><td class="numeric">$4,388.48</td></tr>
-    <tr><td>4</td><td>New York</td><td>primary</td><td class="numeric">$4,067.61</td></tr>
+    <tr><td>4</td><td>New York</td><td>primary</td><td class="numeric">$4,168.48</td></tr>
     <tr><td>5</td><td>Delaware</td><td>primary</td><td class="numeric">$3,990.73</td></tr>
-    <tr><td>6</td><td>New Hampshire</td><td>primary</td><td class="numeric">$3,838.66</td></tr>
-    <tr><td>7</td><td>Kansas</td><td>primary</td><td class="numeric">$3,838.03</td></tr>
-    <tr><td>8</td><td>Iowa</td><td>primary</td><td class="numeric">$3,744.73</td></tr>
-    <tr><td>9</td><td>Texas</td><td>primary</td><td class="numeric">$3,510.00</td></tr>
-    <tr><td>10</td><td>District of Columbia</td><td>primary</td><td class="numeric">$3,467.96</td></tr>
-    <tr><td>11</td><td>Alaska</td><td>primary</td><td class="numeric">$3,462.96</td></tr>
-    <tr><td>12</td><td>California</td><td>primary</td><td class="numeric">$3,436.04</td></tr>
-    <tr><td>13</td><td>Maryland</td><td>primary</td><td class="numeric">$3,295.11</td></tr>
-    <tr><td>14</td><td>Louisiana</td><td>primary</td><td class="numeric">$3,269.06</td></tr>
-    <tr><td>15</td><td>North Dakota</td><td>primary</td><td class="numeric">$3,219.00</td></tr>
+    <tr><td>6</td><td>Kansas</td><td>primary</td><td class="numeric">$3,938.71</td></tr>
+    <tr><td>7</td><td>New Hampshire</td><td>primary</td><td class="numeric">$3,828.23</td></tr>
+    <tr><td>8</td><td>Texas</td><td>primary</td><td class="numeric">$3,510.00</td></tr>
+    <tr><td>9</td><td>California</td><td>primary</td><td class="numeric">$3,466.95</td></tr>
+    <tr><td>10</td><td>Alaska</td><td>primary</td><td class="numeric">$3,462.88</td></tr>
+    <tr><td>11</td><td>District of Columbia</td><td>primary</td><td class="numeric">$3,461.72</td></tr>
+    <tr><td>12</td><td>Maryland</td><td>primary</td><td class="numeric">$3,295.11</td></tr>
+    <tr><td>13</td><td>Louisiana</td><td>primary</td><td class="numeric">$3,269.06</td></tr>
+    <tr><td>14</td><td>North Dakota</td><td>primary</td><td class="numeric">$3,217.00</td></tr>
+    <tr><td>15</td><td>Colorado</td><td>primary</td><td class="numeric">$3,190.97</td></tr>
     <tr><td>16</td><td>Missouri</td><td>primary</td><td class="numeric">$3,139.00</td></tr>
-    <tr><td>17</td><td>Connecticut</td><td>primary</td><td class="numeric">$3,138.20</td></tr>
-    <tr><td>18</td><td>Rhode Island</td><td>primary</td><td class="numeric">$3,123.22</td></tr>
-    <tr><td>19</td><td>Colorado</td><td>primary</td><td class="numeric">$3,090.30</td></tr>
-    <tr><td>20</td><td>Pennsylvania</td><td>primary</td><td class="numeric">$3,086.76</td></tr>
-    <tr><td>21</td><td>Montana</td><td>primary</td><td class="numeric">$3,073.50</td></tr>
-    <tr><td>22</td><td>Illinois</td><td>primary</td><td class="numeric">$3,037.90</td></tr>
-    <tr><td>23</td><td>New Jersey</td><td>primary</td><td class="numeric">$3,002.31</td></tr>
-    <tr><td>24</td><td>North Carolina</td><td>primary</td><td class="numeric">$2,934.30</td></tr>
-    <tr><td>25</td><td>Maine</td><td>primary</td><td class="numeric">$2,899.02</td></tr>
-    <tr><td>26</td><td>Washington</td><td>primary</td><td class="numeric">$2,819.56</td></tr>
-    <tr><td>27</td><td>Michigan</td><td>primary</td><td class="numeric">$2,808.44</td></tr>
-    <tr><td>28</td><td>Wyoming</td><td>primary</td><td class="numeric">$2,801.97</td></tr>
-    <tr><td>29</td><td>New Mexico</td><td>primary</td><td class="numeric">$2,795.32</td></tr>
-    <tr><td>30</td><td>Alabama</td><td>primary</td><td class="numeric">$2,736.00</td></tr>
-    <tr><td>31</td><td>Virginia</td><td>primary</td><td class="numeric">$2,672.09</td></tr>
-    <tr><td>32</td><td>South Carolina</td><td>primary</td><td class="numeric">$2,669.21</td></tr>
-    <tr><td>33</td><td>South Dakota</td><td>primary</td><td class="numeric">$2,623.12</td></tr>
-    <tr><td>34</td><td>Vermont</td><td>primary</td><td class="numeric">$2,594.42</td></tr>
-    <tr><td>35</td><td>Mississippi</td><td>primary</td><td class="numeric">$2,564.76</td></tr>
-    <tr><td>36</td><td>Ohio</td><td>primary</td><td class="numeric">$2,564.15</td></tr>
-    <tr><td>37</td><td>Idaho</td><td>primary</td><td class="numeric">$2,549.85</td></tr>
-    <tr><td>38</td><td>Indiana</td><td>primary</td><td class="numeric">$2,548.03</td></tr>
-    <tr><td>39</td><td>West Virginia</td><td>primary</td><td class="numeric">$2,518.77</td></tr>
-    <tr><td>40</td><td>Florida</td><td>primary</td><td class="numeric">$2,512.99</td></tr>
-    <tr><td>41</td><td>Nevada</td><td>primary</td><td class="numeric">$2,485.00</td></tr>
-    <tr><td>42</td><td>Nebraska</td><td>primary</td><td class="numeric">$2,402.03</td></tr>
-    <tr><td>43</td><td>Arkansas</td><td>primary</td><td class="numeric">$2,349.64</td></tr>
-    <tr><td>44</td><td>Utah</td><td>primary</td><td class="numeric">$2,332.66</td></tr>
-    <tr><td>45</td><td>Arizona</td><td>primary</td><td class="numeric">$2,290.06</td></tr>
-    <tr><td>46</td><td>Minnesota</td><td>primary</td><td class="numeric">$2,271.30</td></tr>
-    <tr><td>47</td><td>Tennessee</td><td>primary</td><td class="numeric">$2,031.00</td></tr>
-    <tr><td>48</td><td>Oklahoma</td><td>primary</td><td class="numeric">$2,008.78</td></tr>
-    <tr><td>49</td><td>Kentucky</td><td>primary</td><td class="numeric">$1,871.67</td></tr>
-    <tr><td>50</td><td>Oregon</td><td>primary</td><td class="numeric">$1,772.00</td></tr>
+    <tr><td>17</td><td>Illinois</td><td>primary</td><td class="numeric">$3,131.27</td></tr>
+    <tr><td>18</td><td>Pennsylvania</td><td>primary</td><td class="numeric">$3,129.50</td></tr>
+    <tr><td>19</td><td>Montana</td><td>primary</td><td class="numeric">$3,127.72</td></tr>
+    <tr><td>20</td><td>Rhode Island</td><td>primary</td><td class="numeric">$3,123.22</td></tr>
+    <tr><td>21</td><td>Connecticut</td><td>primary</td><td class="numeric">$3,112.20</td></tr>
+    <tr><td>22</td><td>North Carolina</td><td>primary</td><td class="numeric">$3,034.98</td></tr>
+    <tr><td>23</td><td>Iowa</td><td>primary</td><td class="numeric">$3,018.16</td></tr>
+    <tr><td>24</td><td>New Jersey</td><td>primary</td><td class="numeric">$3,015.02</td></tr>
+    <tr><td>25</td><td>South Dakota</td><td>primary</td><td class="numeric">$2,973.49</td></tr>
+    <tr><td>26</td><td>Washington</td><td>primary</td><td class="numeric">$2,941.38</td></tr>
+    <tr><td>27</td><td>Maine</td><td>primary</td><td class="numeric">$2,899.02</td></tr>
+    <tr><td>28</td><td>Alabama</td><td>primary</td><td class="numeric">$2,836.00</td></tr>
+    <tr><td>29</td><td>Michigan</td><td>primary</td><td class="numeric">$2,817.36</td></tr>
+    <tr><td>30</td><td>New Mexico</td><td>primary</td><td class="numeric">$2,795.32</td></tr>
+    <tr><td>31</td><td>Wyoming</td><td>primary</td><td class="numeric">$2,789.92</td></tr>
+    <tr><td>32</td><td>Virginia</td><td>primary</td><td class="numeric">$2,672.09</td></tr>
+    <tr><td>33</td><td>South Carolina</td><td>primary</td><td class="numeric">$2,669.21</td></tr>
+    <tr><td>34</td><td>West Virginia</td><td>primary</td><td class="numeric">$2,619.45</td></tr>
+    <tr><td>35</td><td>Mississippi</td><td>primary</td><td class="numeric">$2,609.85</td></tr>
+    <tr><td>36</td><td>Vermont</td><td>primary</td><td class="numeric">$2,594.42</td></tr>
+    <tr><td>37</td><td>Florida</td><td>primary</td><td class="numeric">$2,581.22</td></tr>
+    <tr><td>38</td><td>Ohio</td><td>primary</td><td class="numeric">$2,553.74</td></tr>
+    <tr><td>39</td><td>Idaho</td><td>primary</td><td class="numeric">$2,549.85</td></tr>
+    <tr><td>40</td><td>Indiana</td><td>primary</td><td class="numeric">$2,548.03</td></tr>
+    <tr><td>41</td><td>Georgia</td><td>primary</td><td class="numeric">$2,524.03</td></tr>
+    <tr><td>42</td><td>Nebraska</td><td>primary</td><td class="numeric">$2,510.02</td></tr>
+    <tr><td>43</td><td>Nevada</td><td>primary</td><td class="numeric">$2,485.00</td></tr>
+    <tr><td>44</td><td>Arizona</td><td>primary</td><td class="numeric">$2,390.73</td></tr>
+    <tr><td>45</td><td>Arkansas</td><td>primary</td><td class="numeric">$2,348.00</td></tr>
+    <tr><td>46</td><td>Utah</td><td>primary</td><td class="numeric">$2,311.00</td></tr>
+    <tr><td>47</td><td>Minnesota</td><td>primary</td><td class="numeric">$2,271.10</td></tr>
+    <tr><td>48</td><td>Oklahoma</td><td>primary</td><td class="numeric">$2,109.46</td></tr>
+    <tr><td>49</td><td>Tennessee</td><td>primary</td><td class="numeric">$2,031.17</td></tr>
+    <tr><td>50</td><td>Kentucky</td><td>primary</td><td class="numeric">$1,871.67</td></tr>
+    <tr><td>51</td><td>Oregon</td><td>primary</td><td class="numeric">$1,771.64</td></tr>
   </tbody>
 </table>
 </div>
@@ -562,7 +564,7 @@ The three economic reviews since then were commissioned by the Commonwealth and 
 ## Every figure here is one family at one set of incomes, and the ranking holds for that family only
 
 <p class="caveat">One worked example is not a distribution. Nothing here says what a lower-income
-family, a two-child family, or a family with claimed child care would see in any of these fifty
+family, a two-child family, or a family with claimed child care would see in any of these fifty-one
 jurisdictions; those are different points that have not been computed.</p>
 
 <p class="caveat">Nothing here says Massachusetts's amounts are wrong. The Commonwealth's own
@@ -577,11 +579,13 @@ the children the great majority of the time.</p>
 
 <div class="check-yourself">
 <h2>Check it yourself</h2>
-<p>The rankings come from these files, each state worked out twice and checked for
-errors.</p>
+<p>The rankings come from these files. Each state's amount is computed by a module checked against that state's official calculator or worksheet.</p>
 <ul>
   <li><strong><a href="/the-data/">The data</a></strong></li>
-  <li><strong><a href="/data/fifty-state/tier-50-2026-09-05.json"><code>tier-50-2026-09-05.json</code></a></strong></li>
+  <li><strong><a href="/data/fifty-state/engine-51-2026-11-29.json"><code>engine-51-2026-11-29.json</code></a></strong>
+    The fifty-one monthly orders on this page.</li>
+  <li><strong><a href="/data/fifty-state/tier-50-2026-09-05.json"><code>tier-50-2026-09-05.json</code></a></strong>
+    The earlier fifty-jurisdiction record, kept for reference.</li>
   <li><strong><a href="/data/fifty-state/credit-at-122-2026-09-05.json"><code>credit-at-122-2026-09-05.json</code></a></strong></li>
   <li><strong><a href="/data/fifty-state/ceilings-2026-09-06.json"><code>ceilings-2026-09-06.json</code></a></strong></li>
   <li><strong><a href="/data/deferrals-gross-vs-net.json"><code>deferrals-gross-vs-net.json</code></a></strong>

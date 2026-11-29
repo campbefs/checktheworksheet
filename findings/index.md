@@ -76,7 +76,7 @@ afterward.
 
 [Read the full finding →](/findings/child-care/)
 
-## 3. Splitting the children's time equally cuts the order by 6.9%. Utah cuts it by 55%, Montana and Hawaii by 52%
+## 3. Splitting the children's time equally cuts the order by 6.9%. Utah cuts it by 55%, Montana and Hawaii by 51%
 
 <p class="confidence-tag">Verified against the form's own calculation scripts</p>
 
@@ -104,23 +104,22 @@ from that caution.
 
 [Read the full finding →](/findings/parenting-time/) · [The formula most states use instead →](/findings/shared-parenting-formula/)
 
-## 4. Massachusetts charges more for joint custody than 47 states charge when the recipient has primary custody
+## 4. Massachusetts charges more for joint custody than 48 states charge when the recipient has primary custody
 
-<p class="confidence-tag">One set of incomes, fifty states. <a href="/findings/fifty-one-jurisdictions/">How each state was checked</a></p>
+<p class="confidence-tag">One set of incomes, fifty-one jurisdictions. <a href="/findings/fifty-one-jurisdictions/">How each state was checked</a></p>
 
-Massachusetts orders more under equal parenting time than any of the fifty states modeled, and
+Massachusetts orders more under equal parenting time than any other state or the District, and
 more under primary custody than every one of them but Hawaii. Its joint-custody order is higher
-than the primary-custody order in 47 states. Only Hawaii and Wisconsin's primary-custody orders
-are higher than Massachusetts's joint-custody order. Georgia is held out: its enacted formula
-orders less at equal time than at primary custody.
+than the primary-custody order in 48 states. Only Hawaii and Wisconsin's primary-custody orders
+are higher than Massachusetts's joint-custody order.
 
 {% include figure.html
       id="e17"
    img="/figures/exhibits/E17-ma-equal-time-vs-others-primary-custody.png"
-   alt="Bar chart of Massachusetts's equal-time order against 49 other jurisdictions' primary-custody orders, Massachusetts highlighted, its own primary-custody order marked for scale."
+   alt="Bar chart of Massachusetts's equal-time order against 50 other jurisdictions' primary-custody orders, Massachusetts highlighted, its own primary-custody order marked for scale."
    title="At primary custody, only Wisconsin and Hawaii order more than Massachusetts does at equal time."
-   deck="Monthly order: Massachusetts at equal time against every other state with the children primarily with the lower earner. Georgia held out."
-   notes="Fifty of fifty-one jurisdictions passed every check; Georgia is held out because its enacted formula produces a lower order under primary custody than under equal time, which the state's own calculator reproduces. Each state's amount comes from its own guidelines, worked out twice and checked for errors. Own premiums ($43/$33) as each state treats them. One worked example; the ranking generalizes to nothing else."
+   deck="Monthly order: Massachusetts at equal time against every other state with the children primarily with the lower earner."
+   notes="Each state's amount comes from its own guidelines, computed by a module checked against that state's official calculator or worksheet. New York is shown at its income cap. Own premiums ($43/$33) as each state treats them. One worked example; the ranking generalizes to nothing else."
       source_script="model/charts/fig10_ma_shared_vs_primary.py"
    csv_href="/figures/working/fig10_ma_shared_vs_primary.csv" %}
 

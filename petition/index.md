@@ -18,7 +18,7 @@ Health and Human Services. Massachusetts charges the highest child support in th
 <aside class="petition-why">
   <h2>Why this matters</h2>
   <ul>
-    <li>Massachusetts charges more for joint custody than 47 states charge when the recipient has
+    <li>Massachusetts charges more for joint custody than 48 states charge when the recipient has
       primary custody. <a href="{{ '/findings/fifty-one-jurisdictions/' | relative_url }}">See the comparison &rarr;</a></li>
     <li>With $100 a week of child care claimed per child, 40 percent of three-child, primary-custody
       income pairs on a model grid have an order that takes more than half of take-home pay, and 10.6

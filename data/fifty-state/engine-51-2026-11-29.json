@@ -1,0 +1,410 @@
+[
+ {
+  "state": "Alabama",
+  "s1": 1846.0,
+  "s2": 2836.0,
+  "s0": 2836.0,
+  "credit_at_122": false,
+  "cap": true
+ },
+ {
+  "state": "Alaska",
+  "s1": 2367.95,
+  "s2": 3462.88,
+  "s0": 3773.33,
+  "credit_at_122": true,
+  "cap": true
+ },
+ {
+  "state": "Arizona",
+  "s1": 1410.03,
+  "s2": 2390.73,
+  "s0": 3044.53,
+  "credit_at_122": true,
+  "cap": true
+ },
+ {
+  "state": "Arkansas",
+  "s1": 2016.0,
+  "s2": 2348.0,
+  "s0": 2348.0,
+  "credit_at_122": false,
+  "cap": true
+ },
+ {
+  "state": "California",
+  "s1": 2459.18,
+  "s2": 3466.95,
+  "s0": 4532.24,
+  "credit_at_122": true,
+  "cap": true
+ },
+ {
+  "state": "Colorado",
+  "s1": 2753.0,
+  "s2": 3190.97,
+  "s0": 3190.97,
+  "credit_at_122": false,
+  "cap": true
+ },
+ {
+  "state": "Connecticut",
+  "s1": 3112.2,
+  "s2": 3112.2,
+  "s0": 3112.2,
+  "credit_at_122": false,
+  "cap": true
+ },
+ {
+  "state": "Delaware",
+  "s1": 2281.35,
+  "s2": 3990.73,
+  "s0": 4451.52,
+  "credit_at_122": true,
+  "cap": true
+ },
+ {
+  "state": "District of Columbia",
+  "s1": 2244.61,
+  "s2": 3461.72,
+  "s0": 3461.72,
+  "credit_at_122": false,
+  "cap": true
+ },
+ {
+  "state": "Florida",
+  "s1": 1774.03,
+  "s2": 2581.22,
+  "s0": 2836.65,
+  "credit_at_122": true,
+  "cap": true
+ },
+ {
+  "state": "Georgia",
+  "s1": 1351.11,
+  "s2": 2524.03,
+  "s0": 3034.11,
+  "credit_at_122": true,
+  "cap": true
+ },
+ {
+  "state": "Hawaii",
+  "s1": 2865.0,
+  "s2": 5860.0,
+  "s0": 5860.0,
+  "credit_at_122": false,
+  "cap": true
+ },
+ {
+  "state": "Idaho",
+  "s1": 1794.22,
+  "s2": 2549.85,
+  "s0": 2749.3,
+  "credit_at_122": true,
+  "cap": true
+ },
+ {
+  "state": "Illinois",
+  "s1": 1974.82,
+  "s2": 3131.27,
+  "s0": 3131.27,
+  "credit_at_122": false,
+  "cap": true
+ },
+ {
+  "state": "Indiana",
+  "s1": 2283.25,
+  "s2": 2548.03,
+  "s0": 3121.84,
+  "credit_at_122": true,
+  "cap": true
+ },
+ {
+  "state": "Iowa",
+  "s1": 1878.27,
+  "s2": 3018.16,
+  "s0": 3018.16,
+  "credit_at_122": false,
+  "cap": true
+ },
+ {
+  "state": "Kansas",
+  "s1": 2397.31,
+  "s2": 3938.71,
+  "s0": 3938.71,
+  "credit_at_122": false,
+  "cap": true
+ },
+ {
+  "state": "Kentucky",
+  "s1": 1087.79,
+  "s2": 1871.67,
+  "s0": 2416.39,
+  "credit_at_122": true,
+  "cap": true
+ },
+ {
+  "state": "Louisiana",
+  "s1": 2126.55,
+  "s2": 3269.06,
+  "s0": 3269.06,
+  "credit_at_122": false,
+  "cap": true
+ },
+ {
+  "state": "Maine",
+  "s1": 2899.02,
+  "s2": 2899.02,
+  "s0": 2899.02,
+  "credit_at_122": false,
+  "cap": true
+ },
+ {
+  "state": "Maryland",
+  "s1": 2309.54,
+  "s2": 3295.11,
+  "s0": 3555.26,
+  "credit_at_122": true,
+  "cap": true
+ },
+ {
+  "state": "Massachusetts",
+  "s1": 4388.48,
+  "s2": 4714.22,
+  "s0": 4714.22,
+  "credit_at_122": false,
+  "cap": false
+ },
+ {
+  "state": "Michigan",
+  "s1": 1435.36,
+  "s2": 2817.36,
+  "s0": 3418.36,
+  "credit_at_122": true,
+  "cap": true
+ },
+ {
+  "state": "Minnesota",
+  "s1": 1174.51,
+  "s2": 2271.1,
+  "s0": 2592.26,
+  "credit_at_122": true,
+  "cap": true
+ },
+ {
+  "state": "Mississippi",
+  "s1": 2110.76,
+  "s2": 2609.85,
+  "s0": 2609.85,
+  "credit_at_122": false,
+  "cap": true
+ },
+ {
+  "state": "Missouri",
+  "s1": 3139.0,
+  "s2": 3139.0,
+  "s0": 3139.0,
+  "credit_at_122": false,
+  "cap": true
+ },
+ {
+  "state": "Montana",
+  "s1": 1524.62,
+  "s2": 3127.72,
+  "s0": 3445.5,
+  "credit_at_122": true,
+  "cap": true
+ },
+ {
+  "state": "Nebraska",
+  "s1": 1553.49,
+  "s2": 2510.02,
+  "s0": 2510.02,
+  "credit_at_122": false,
+  "cap": true
+ },
+ {
+  "state": "Nevada",
+  "s1": 1842.8,
+  "s2": 2485.0,
+  "s0": 2485.0,
+  "credit_at_122": false,
+  "cap": true
+ },
+ {
+  "state": "New Hampshire",
+  "s1": 3828.23,
+  "s2": 3828.23,
+  "s0": 3828.23,
+  "credit_at_122": false,
+  "cap": true
+ },
+ {
+  "state": "New Jersey",
+  "s1": 3015.02,
+  "s2": 3015.02,
+  "s0": 3015.02,
+  "credit_at_122": false,
+  "cap": true
+ },
+ {
+  "state": "New Mexico",
+  "s1": 1823.64,
+  "s2": 2795.32,
+  "s0": 2795.32,
+  "credit_at_122": false,
+  "cap": true
+ },
+ {
+  "state": "New York",
+  "s1": 4168.48,
+  "s2": 4168.48,
+  "s0": 4168.48,
+  "credit_at_122": false,
+  "cap": true
+ },
+ {
+  "state": "North Carolina",
+  "s1": 1983.8,
+  "s2": 3034.98,
+  "s0": 3034.98,
+  "credit_at_122": false,
+  "cap": true
+ },
+ {
+  "state": "North Dakota",
+  "s1": 2950.0,
+  "s2": 3217.0,
+  "s0": 3615.0,
+  "credit_at_122": true,
+  "cap": true
+ },
+ {
+  "state": "Ohio",
+  "s1": 2553.74,
+  "s2": 2553.74,
+  "s0": 2825.06,
+  "credit_at_122": true,
+  "cap": true
+ },
+ {
+  "state": "Oklahoma",
+  "s1": 1385.1,
+  "s2": 2109.46,
+  "s0": 2109.46,
+  "credit_at_122": false,
+  "cap": true
+ },
+ {
+  "state": "Oregon",
+  "s1": 1071.55,
+  "s2": 1771.64,
+  "s0": 2346.08,
+  "credit_at_122": true,
+  "cap": true
+ },
+ {
+  "state": "Pennsylvania",
+  "s1": 2409.9,
+  "s2": 3129.5,
+  "s0": 3129.5,
+  "credit_at_122": false,
+  "cap": true
+ },
+ {
+  "state": "Rhode Island",
+  "s1": 2684.45,
+  "s2": 3123.22,
+  "s0": 3123.22,
+  "credit_at_122": false,
+  "cap": true
+ },
+ {
+  "state": "South Carolina",
+  "s1": 1832.22,
+  "s2": 2669.21,
+  "s0": 2808.74,
+  "credit_at_122": true,
+  "cap": true
+ },
+ {
+  "state": "South Dakota",
+  "s1": 1875.99,
+  "s2": 2973.49,
+  "s0": 2973.49,
+  "credit_at_122": false,
+  "cap": true
+ },
+ {
+  "state": "Tennessee",
+  "s1": 1832.55,
+  "s2": 2031.17,
+  "s0": 2132.12,
+  "credit_at_122": true,
+  "cap": true
+ },
+ {
+  "state": "Texas",
+  "s1": 3510.0,
+  "s2": 3510.0,
+  "s0": 3510.0,
+  "credit_at_122": false,
+  "cap": true
+ },
+ {
+  "state": "Utah",
+  "s1": 1036.65,
+  "s2": 2311.0,
+  "s0": 2401.07,
+  "credit_at_122": true,
+  "cap": true
+ },
+ {
+  "state": "Vermont",
+  "s1": 1686.42,
+  "s2": 2594.42,
+  "s0": 2839.75,
+  "credit_at_122": true,
+  "cap": true
+ },
+ {
+  "state": "Virginia",
+  "s1": 1878.74,
+  "s2": 2672.09,
+  "s0": 3080.12,
+  "credit_at_122": true,
+  "cap": true
+ },
+ {
+  "state": "Washington",
+  "s1": 2941.38,
+  "s2": 2941.38,
+  "s0": 2941.38,
+  "credit_at_122": false,
+  "cap": true
+ },
+ {
+  "state": "West Virginia",
+  "s1": 1824.89,
+  "s2": 2619.45,
+  "s0": 2619.45,
+  "credit_at_122": false,
+  "cap": true
+ },
+ {
+  "state": "Wisconsin",
+  "s1": 3105.9,
+  "s2": 4491.71,
+  "s0": 4857.5,
+  "credit_at_122": true,
+  "cap": true
+ },
+ {
+  "state": "Wyoming",
+  "s1": 1896.36,
+  "s2": 2789.92,
+  "s0": 3061.22,
+  "credit_at_122": true,
+  "cap": true
+ }
+]

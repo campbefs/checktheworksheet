@@ -8,22 +8,23 @@ Joins two published sources, no new arithmetic about support:
   * BEA Regional Price Parities, all items, 2024 (released February 19, 2026), a state's price
     level against the national average of 100: data/source/bea/SARPP_STATE_2008_2024.csv.
   * The fifty-jurisdiction comparison at the worked example ($201,000 / $29,640, three children,
-    no child care), monthly orders: data/fifty-state/tier-50-2026-09-05.json. s1 = equal
-    parenting time, s2 = the lower earner has primary custody. Georgia is held out there, so it
-    is absent here.
+    no child care), monthly orders: data/fifty-state/engine-51-2026-11-29.json (the fifty-state engine, since 2026-11-29; was tier-50). s1 = equal
+    parenting time, s2 = the lower earner has primary custody. Georgia is ranked by the engine, so it
+    is present here.
 
 Run it to print the table: .venv/bin/python model/cost_of_living.py
 """
 import csv
 import json
 import os
+import statistics
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 RPP_CSV = os.path.join(ROOT, "data", "source", "bea", "SARPP_STATE_2008_2024.csv")
 if not os.path.isfile(RPP_CSV):  # the published repo carries the same file at data/bea/
     RPP_CSV = os.path.join(ROOT, "data", "bea", "SARPP_STATE_2008_2024.csv")
-TIER = os.path.join(ROOT, "data", "fifty-state", "tier-50-2026-09-05.json")
+TIER = os.path.join(ROOT, "data", "fifty-state", "engine-51-2026-11-29.json")  # 2026-11-29: the engine
 YEAR = "2024"
 
 
@@ -73,6 +74,10 @@ def facts():
         "n_costlier_primary_below_ma_equal": sum(r["primary"] < ma["equal"] for r in up),
         "costlier_above_ma_primary": [r["state"] for r in up if r["primary"] > ma["primary"]],
         "highest_costlier_equal": max(r["equal"] for r in up),
+        # Added 2026-11-27 for the press tips: the costlier places' median equal-time order and
+        # Massachusetts's, both converted from monthly to weekly (x 12 / 52).
+        "median_costlier_equal_wk": statistics.median(r["equal"] for r in up) * 12 / 52,
+        "ma_equal_wk": ma["equal"] * 12 / 52,
     }
 
 

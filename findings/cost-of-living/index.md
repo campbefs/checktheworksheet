@@ -67,12 +67,12 @@ orders less than Massachusetts for the same family.
 
 | Place | Cost of living | Equal time, per month | Primary custody, per month |
 |---|---:|---:|---:|
-| California | 110.7 | $2,424 | $3,436 |
-| Hawaii | 110.0 | $2,774 | $5,821 |
-| District of Columbia | 109.9 | $2,254 | $3,468 |
-| New Jersey | 108.8 | $3,002 | $3,002 |
-| New York | 107.9 | $4,068 | $4,068 |
-| Washington | 107.0 | $2,820 | $2,820 |
+| California | 110.7 | $2,459 | $3,467 |
+| Hawaii | 110.0 | $2,865 | $5,860 |
+| District of Columbia | 109.9 | $2,245 | $3,462 |
+| New Jersey | 108.8 | $3,015 | $3,015 |
+| New York | 107.9 | $4,168 | $4,168 |
+| Washington | 107.0 | $2,941 | $2,941 |
 | **Massachusetts** | **105.8** | **$4,388** | **$4,714** |
 
 {% include figure.html
@@ -95,7 +95,7 @@ orders less than Massachusetts for the same family.
 The gap is widest where it matters most. Massachusetts orders $4,388 a month when the parents
 split the time equally. California, the District of Columbia, New Jersey, New York and Washington
 all order less than that even when the other parent has the children full time. One fact runs
-against this: at primary custody Hawaii orders $5,821, more than Massachusetts's $4,714, and it is
+against this: at primary custody Hawaii orders $5,860, more than Massachusetts's $4,714, and it is
 the only costlier place that does.
 
 </section>
@@ -105,8 +105,8 @@ the only costlier place that does.
 ## Across all fifty states, the cost of living does not explain the Massachusetts amount
 
 The states with a cost of living just below Massachusetts order well below it too. Maryland scores
-105.0 and orders $2,310 at equal time, New Hampshire scores 104.2 and orders $3,839, and
-Connecticut scores 103.6 and orders $3,138. Plotted across all fifty, Massachusetts sits alone at
+105.0 and orders $2,310 at equal time, New Hampshire scores 104.2 and orders $3,828, and
+Connecticut scores 103.6 and orders $3,112. Plotted across all fifty, Massachusetts sits alone at
 the top of the chart while the costliest places sit well below it.
 
 {% include figure.html
@@ -115,7 +115,7 @@ the top of the chart while the costliest places sit well below it.
    alt="Scatter plot of each state's 2024 cost of living against its monthly equal-time order for the same family, with Massachusetts marked at the top and the six costlier places labelled."
    title="Massachusetts orders the most at equal time, and it is not the most expensive place to live."
    deck="Each dot is one state: its cost of living against its equal-time order for the same family."
-   notes="Georgia is held out: its enacted formula orders less at equal time than at primary custody. Cost of living: BEA Regional Price Parities, all items."
+   notes="Cost of living: BEA Regional Price Parities 2024, all items. Each state's order computed by a module checked against that state's official calculator or worksheet."
    source_script="model/cost_of_living.py"
    csv_href="/figures/working/fig13_cost_of_living.csv" %}
 
@@ -128,8 +128,7 @@ the top of the chart while the costliest places sit well below it.
 <p class="caveat">Every order here is for one family at one set of incomes, the worked example
 this site uses throughout, so the comparison shows how each state treats that family and does not
 average across families. The cost-of-living figures are for 2024 and cover all items, housing included,
-which is the cost a parent keeping a second home for the children actually faces. Georgia is held
-out: its enacted formula orders less at equal time than at primary custody, so it is absent here.</p>
+which is the cost a parent keeping a second home for the children actually faces.</p>
 
 </section>
 

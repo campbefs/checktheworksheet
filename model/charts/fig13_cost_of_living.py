@@ -101,7 +101,10 @@ def scatter(path=None, mode="site"):
     theme.finish(ax, title="Massachusetts orders the most at equal time, and it is not the most expensive place to live",
                  subtitle="Each dot is one state: its cost of living against its equal-time order for the same family.",
                  pairs=PAIRS,
-                 notes="Georgia is held out of the fifty-state comparison. Cost of living: BEA Regional Price Parities, all items.",
+                 # 2026-11-29: the engine snapshot ranks Georgia, so the note follows the data.
+                 notes=("" if any(r["state"] == "Georgia" for r in rs)
+                        else "Georgia is held out of the fifty-state comparison. ")
+                       + "Cost of living: BEA Regional Price Parities, all items.",
                  source=SRC, legend=False)
     ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"${v:,.0f}"))
     return theme.save(fig, path or os.path.join(EXHIBITS, "E33-cost-of-living-vs-equal-time-order.png"))
