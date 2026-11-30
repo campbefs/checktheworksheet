@@ -422,7 +422,7 @@ The same worked example, recombined: Massachusetts under Box 1 (children half th
 parent) is placed on the same scale as every other jurisdiction computed with the children primarily
 with the lower earner. Only Hawaii and Wisconsin order more at primary custody than Massachusetts
 does at equal time; Massachusetts's own primary-custody order, $4,714.22, is included for scale.
-Both jurisdictions are checked against a primary document: Hawaii's own 2024 Guidelines compute the
+Both are worth reading in their own words: Hawaii's own 2024 Guidelines compute the
 order on net income, converting each parent's gross pay through a published table before the
 worksheet runs; Wisconsin's own court-form worksheets set the percentage-of-income schedule on gross
 income, the same basis Massachusetts uses.
@@ -568,7 +568,7 @@ family, a two-child family, or a family with claimed child care would see in any
 jurisdictions; those are different points that have not been computed.</p>
 
 <p class="caveat">Nothing here says Massachusetts's amounts are wrong. The Commonwealth's own
-consultant's stated reason for them is cost of living; this page does not test or dispute it. What
+consultant's stated reason for them is cost of living, and the comparison above finds it does not explain the ranking. What
 this page does show, at the one worked example tested: an arrangement giving each parent equal time is
 priced by Massachusetts's Worksheet at a level most other jurisdictions reserve for one parent having
 the children the great majority of the time.</p>

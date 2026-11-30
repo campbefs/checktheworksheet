@@ -19,7 +19,7 @@ theme.apply("light"); P = theme.P
 EXHIBITS = os.path.join(ROOT, "output", "charts", "exhibits")
 SHORT = {"District of Columbia": "D.C."}
 PAIRS = [("Children", "3"), ("Child care", "None (base support)"), ("Incomes", "\\$201,000 / \\$29,640")]
-SRC = "Cost of living: BEA Regional Price Parities 2024. Orders: the fifty-jurisdiction comparison at the worked example."
+SRC = "Cost of living: BEA Regional Price Parities 2024. Orders: the fifty-one-jurisdiction comparison at the worked example."
 
 
 # Site colours, and a black-and-white set for the printed petition (monochrome laser).
@@ -89,7 +89,9 @@ def scatter(path=None, mode="site"):
                 arrowprops=dict(arrowstyle="-", color=c["ma"], lw=0.8))
     _, up = col.costlier()
     for r in up:
-        ax.annotate(SHORT.get(r["state"], r["state"]), xy=(r["rpp"], r["equal"]), xytext=(4, -3),
+        # 2026-11-29: Washington's label ran into New Jersey's dot (engine values put them ~70 apart); put it below
+        off = (4, -12) if r["state"] == "Washington" else (4, -3)
+        ax.annotate(SHORT.get(r["state"], r["state"]), xy=(r["rpp"], r["equal"]), xytext=off,
                     textcoords="offset points", fontsize=8, color=c["text2"])
     ax.axvline(ma["rpp"], color=c["mute"], lw=0.8, ls=(0, (3, 3)), zorder=1)
     ax.text(ma["rpp"] + 0.3, 700, "Costlier than\nMassachusetts",
