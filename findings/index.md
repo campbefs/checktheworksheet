@@ -32,7 +32,7 @@ on deviation. The five that carry the argument come first, biggest first. Four m
 **While federal law requires every order to rest on the parent's ability to pay, the Worksheet
 never checks the presumptive amount against what a parent actually has left after tax. With
 child care claimed, it can set child support higher than federal law lets the state collect from
-wages. The excess is still owed. No court or federal agency has ruled on whether the guidelines
+wages. No court or federal agency has ruled on whether the guidelines
 meet this standard. Federal approval of the state's plan has not addressed it.**
 
 Federal rules require a state's guidelines to base the order on the parent's "earnings, income,

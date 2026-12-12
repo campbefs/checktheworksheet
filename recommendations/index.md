@@ -69,7 +69,7 @@ lowers the order by 6.9%.
    source_script="model/box1_fix.py · model/charts/fig3_credit.py"
    csv_href="/figures/working/fig3_credit_collapse.csv" %}
 
-## 4. End child support to the other parent at 18 or high school graduation
+## 4. End child support to the other parent at 18 or high school graduation, whichever is later
 
 After that, any money should go to the child or to the college. A parent can pay tuition, room and
 board and still owe support to the other parent for the same months. Federal law sets no age at

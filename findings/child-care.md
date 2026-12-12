@@ -97,7 +97,7 @@ to $100 a week per child, the level the [federal-law finding](/findings/federal-
 At that level, 40% of three-child income pairs on a model grid already have an order that takes
 more than half of take-home pay under primary custody, and some cross that mark at joint custody
 too. 10.6% cross 60 percent, the federal limit on what can be withheld from wages. That is child
-support higher than federal law lets the state collect from wages, and the excess is still owed.
+support higher than federal law lets the state collect from wages.
 
 </section>
 
