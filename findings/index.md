@@ -2,7 +2,7 @@
 layout: page
 title: Findings
 description: >-
-  Federal law requires child support to be based on what a parent can actually pay. The Worksheet never measures that, and with child care claimed, can set child support higher than federal law lets the state collect from wages. Seven more problems follow, each pinned to the form's own calculation scripts.
+  Federal law requires child support to be based on what a parent can actually pay. The Worksheet never measures that, and with child care claimed, can set child support higher than federal law lets the state collect from wages. Eight more problems follow, each pinned to the form's own calculation scripts.
 disclosure:
   - >-
     The figures below (88 cents, 6.9%, 57%, 48%) come from the worked example used throughout this
@@ -22,7 +22,8 @@ disclosure:
 {% include disclosure.html %}
 
 Each one traces to a script in this repository, or, for the seventh, to the guidelines' own text
-on deviation. Biggest first.
+on deviation. The five that carry the argument come first, biggest first. Four more follow under
+"Also documented."
 
 ## 1. Federal law requires child support to be based on what a parent can actually pay
 
@@ -139,6 +140,10 @@ paid out of net. The test is in gross, the payment is in net, and the gap betwee
 the payor's tax rate rises. At the worked example that gap is 17 points.
 
 [Read the full finding →](/findings/hardship-test/)
+
+## Also documented
+
+The four findings below are real and checked the same way. They carry less of the argument than the five above.
 
 ## 6. The payor keeps less than half of every extra dollar earned
 

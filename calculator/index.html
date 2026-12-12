@@ -1,0 +1,254 @@
+---
+layout: page
+title: "Calculator: run your own two incomes"
+permalink: /calculator/
+description: "Enter two incomes and see the Massachusetts Worksheet order, the after-tax share it takes, and what the hardship test reports, computed in your browser from the same model the findings use."
+scripts:
+  - "/assets/js/lib/worksheet.js"
+  - "/assets/js/lib/net-position.js"
+  - "/assets/js/calculator.js"
+---
+
+<div class="page-shell">
+  <div></div>
+  <div class="content-col">
+    <h1>Run your own two incomes through the Worksheet</h1>
+    <p>This is the same calculation behind every finding on the site, running in your browser.
+    Change the incomes, the number of children, the custody arrangement or the child care, and
+    it shows the order, the share of take-home pay the order takes, and what the hardship test
+    reports. <a href="/findings/">The findings are worked through here</a>.</p>
+  </div>
+</div>
+
+<section class="tool-section" id="calculator">
+  <div class="page-shell">
+    <div></div>
+    <div class="content-col">
+      <div class="tool tool-two-up" data-calculator>
+        <h3>Try it: compute your own two incomes</h3>
+        <p class="tool-deck">A tested port of the Worksheet and the tax model runs in your
+        browser &mdash; it does not look anything up in a precomputed table.</p>
+
+        <div class="tool-slider-row">
+          <div class="tool-slider-label-row">
+            <label for="calc-higher">Higher earner, gross per year</label>
+            <input type="text" inputmode="numeric" class="tool-income-edit"
+                   id="calc-higher-output" data-calc-income-edit="higher"
+                   value="$201,000/yr" aria-label="Higher earner, gross per year -- type an exact amount">
+          </div>
+          <input type="range" id="calc-higher" data-calc-input="higher"
+                 min="60000" max="300000" step="120" value="201000"
+                 aria-describedby="calc-higher-output">
+        </div>
+        <div class="tool-slider-row">
+          <div class="tool-slider-label-row">
+            <label for="calc-lower">Lower earner, gross per year</label>
+            <input type="text" inputmode="numeric" class="tool-income-edit"
+                   id="calc-lower-output" data-calc-income-edit="lower"
+                   value="$29,640/yr" aria-label="Lower earner, gross per year -- type an exact amount">
+          </div>
+          <input type="range" id="calc-lower" data-calc-input="lower"
+                 min="0" max="120000" step="120" value="29640"
+                 aria-describedby="calc-lower-output">
+        </div>
+        <div class="tool-controls-row">
+          <fieldset class="segmented">
+            <legend>Children</legend>
+            <label class="segmented-option"><input type="radio" name="calc-kids" value="1" data-calc-radio="kids"> 1</label>
+            <label class="segmented-option"><input type="radio" name="calc-kids" value="2" data-calc-radio="kids"> 2</label>
+            <label class="segmented-option"><input type="radio" name="calc-kids" value="3" data-calc-radio="kids" checked> 3</label>
+          </fieldset>
+          <fieldset class="segmented">
+            <legend>Custody</legend>
+            <label class="segmented-option"><input type="radio" name="calc-custody" value="1" data-calc-radio="box" checked> Shared, equal time (Box 1)</label>
+            <label class="segmented-option"><input type="radio" name="calc-custody" value="2" data-calc-radio="box"> Primary with the lower earner (Box 2)</label>
+          </fieldset>
+          <fieldset class="segmented">
+            <legend>Refundable tax credits (<a href="/credits/">see the four</a>)</legend>
+            <label class="segmented-option"><input type="radio" name="calc-credits" value="1" data-calc-radio="credits" checked> Count them</label>
+            <label class="segmented-option"><input type="radio" name="calc-credits" value="0" data-calc-radio="credits"> Leave them out</label>
+          </fieldset>
+        </div>
+        <div class="tool-controls-row tool-controls-row--premiums">
+          <div class="tool-number-field">
+            <label for="calc-health-higher">Higher earner's health insurance, per week</label>
+            <input type="number" id="calc-health-higher" data-calc-input="healthHigh"
+                   min="0" max="500" step="1" value="43">
+          </div>
+          <div class="tool-number-field">
+            <label for="calc-health-lower">Lower earner's health insurance, per week</label>
+            <input type="number" id="calc-health-lower" data-calc-input="healthLow"
+                   min="0" max="500" step="1" value="33">
+          </div>
+        </div>
+
+        <div class="tool-panel tool-childcare" data-calc-childcare>
+          <div class="tool-childcare-headrow">
+            <h4 class="tool-childcare-heading">Child care</h4>
+            <span class="tool-childcare-state is-on" data-calc-cc-state>included</span>
+          </div>
+          <fieldset class="segmented tool-childcare-onoff">
+            <legend class="visually-hidden">Include child care in this calculation</legend>
+            <label class="segmented-option">
+              <input type="radio" name="calc-cc-on" value="0" data-calc-radio="ccOn">
+              No child care
+            </label>
+            <label class="segmented-option">
+              <input type="radio" name="calc-cc-on" value="1" data-calc-radio="ccOn" checked
+                     aria-expanded="true" aria-controls="calc-childcare-body">
+              With child care
+            </label>
+          </fieldset>
+          <div class="tool-childcare-body" id="calc-childcare-body">
+            <p class="tool-callout-note">Starts at $100 a week per child, $300 a week for three
+            children, paid by the lower earner. Move the sliders or switch child care off.</p>
+            <div class="tool-slider-row">
+              <label for="calc-cc-lower">Child care paid by the lower earner, per week, all children
+                <output id="calc-cc-lower-output" for="calc-cc-lower">$300/wk</output>
+              </label>
+              <input type="range" id="calc-cc-lower" data-calc-input="ccLower"
+                     min="0" max="1290" step="10" value="300">
+            </div>
+            <div class="tool-slider-row">
+              <label for="calc-cc-higher">Child care paid by the higher earner, per week, all children
+                <output id="calc-cc-higher-output" for="calc-cc-higher">$0/wk</output>
+              </label>
+              <input type="range" id="calc-cc-higher" data-calc-input="ccHigher"
+                     min="0" max="1290" step="10" value="0">
+            </div>
+            <fieldset class="cc-rule-select">
+              <legend>How should child care be split?</legend>
+              <label class="cc-rule-option">
+                <input type="radio" name="calc-cc-rule" value="worksheet" data-calc-radio="ccRule" checked>
+                <span>
+                  <span class="cc-rule-option-label">On gross income, before the order</span>
+                  <span class="cc-rule-option-tag">What the Worksheet does today</span>
+                </span>
+              </label>
+              <label class="cc-rule-option">
+                <input type="radio" name="calc-cc-rule" value="nettax" data-calc-radio="ccRule">
+                <span>
+                  <span class="cc-rule-option-label">On net income, after the order</span>
+                  <span class="cc-rule-option-tag">What this project asks for</span>
+                </span>
+              </label>
+              <label class="cc-rule-option">
+                <input type="radio" name="calc-cc-rule" value="linebased" data-calc-radio="ccRule">
+                <span>
+                  <span class="cc-rule-option-label">On gross income, after the order</span>
+                  <span class="cc-rule-option-tag">Fallback if the form cannot compute tax</span>
+                </span>
+              </label>
+              <p class="cell-note" data-calc-note="cc_rule">&nbsp;</p>
+            </fieldset>
+          </div>
+        </div>
+
+        <p class="tool-status-strip" data-calc-status>
+          <span class="tool-flagline" data-calc-badge="range" hidden></span>
+          <span class="tool-flagline" data-calc-badge="impossible" hidden></span>
+          <span class="tool-flagline" data-calc-badge="household" hidden></span>
+          <span class="tool-flagline" data-calc-badge="hardship" hidden></span>
+        </p>
+
+        <div class="tool-panel" data-calc-panel="main">
+          <div class="tool-readout" aria-live="polite">
+            <div>
+              <p class="cell-label">Weekly order (Line 7d)</p>
+              <p class="cell-value" data-calc-cell="order_wk">$1,276/wk</p>
+            </div>
+            <div>
+              <p class="cell-label">What the hardship test reports (Line 7e)</p>
+              <p class="cell-value payor-line" data-calc-cell="line_7e">33.4%</p>
+            </div>
+            <div>
+              <p class="cell-label">True share of the payor's net income</p>
+              <p class="cell-value is-over40" data-calc-cell="true_pct_net">46.4%</p>
+            </div>
+          </div>
+          <div class="tool-readout tool-readout--pair" aria-live="polite">
+            <div>
+              <p class="cell-label">Payor keeps after tax, per year</p>
+              <p class="cell-value" data-calc-cell="payor_after">$76,768/yr</p>
+            </div>
+            <div>
+              <p class="cell-label">Recipient household holds after tax, per year</p>
+              <p class="cell-value is-warning" data-calc-cell="recip_after">$88,710/yr</p>
+              <p class="cell-sub">Per person: <strong data-calc-cell="recip_per_person">$22,177/yr</strong></p>
+              <p class="cell-note visible" data-calc-note="recip_after">Above the payor</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="tool-panel tool-childcare tool-childcare-body" data-calc-cc-results>
+          <h4 class="tool-childcare-heading">What child care does to the order</h4>
+            <div class="tool-readout" aria-live="polite">
+              <div>
+                <p class="cell-label">Change from no child care</p>
+                <p class="cell-value" data-calc-cell="cc_delta_wk">+$263/wk</p>
+              </div>
+              <div>
+                <p class="cell-label">What the higher earner pays of the other parent's child care, per year</p>
+                <p class="cell-value" data-calc-cell="cc_share_wk">$13,678/yr</p>
+              </div>
+            </div>
+            <p class="cell-note" data-calc-cell="cc_combined_line">&nbsp;</p>
+            <div class="cc-shift" aria-live="polite">
+              <p class="cc-shift-label">Higher earner&rsquo;s share of the child care</p>
+              <p class="cc-shift-figures">
+                <span class="cc-shift-from" data-calc-cell="cc_shift_from">87.7%</span>
+                <span class="cc-shift-arrow" data-calc-cell="cc_shift_arrow" hidden>&rarr;</span>
+                <span class="cc-shift-to" data-calc-cell="cc_shift_to" hidden></span>
+              </p>
+              <p class="cc-shift-sub" data-calc-cell="cc_shift_sub">As the Worksheet splits it today.</p>
+            </div>
+            <p class="cc-rule-note" data-calc-cell="cc_rule_note">The Worksheet charges the higher
+            earner 87.7% ($13,678/yr) of the child care, while they hold 64% of the money after the
+            order on paper and 53% of it after tax.</p>
+        </div>
+
+        <p class="tool-assumptions"><strong>This tool counts the refundable tax credits, to show
+        what they do.</strong> Every published figure elsewhere on this site leaves them out,
+        because they depend on which parent claims which child and the Worksheet has no field
+        for that. Choose "leave them out" to put this tool on the same basis as the rest of the
+        site. The four credits, with a source for each, are on the <a href="/credits/">credits
+        page</a>.</p>
+
+        <details class="tool-detail">
+          <summary>Assumptions and method</summary>
+          <p>Box 2 puts the children primarily with the lower earner, who receives, while the
+          higher earner pays. Child care above is a combined weekly total per parent, capped at
+          $430 per child; switching the Child care section on already reflects it in the order and
+          in the after-tax figures above. The MA Child and Family Tax Credit for children under 13
+          is fixed at zero throughout, the same convention as every income-range chart on this
+          site. This calculator models Massachusetts only; no other state's worksheet is
+          implemented here. Method:
+          <a href="/model/worksheet.py"><code>model/worksheet.py</code></a> and
+          <a href="/model/net_position.py"><code>model/net_position.py</code></a>, ported and
+          tested in <a href="/assets/js/lib/worksheet.js"><code>assets/js/lib/worksheet.js</code></a>
+          and <a href="/assets/js/calculator.test.js"><code>assets/js/calculator.test.js</code></a>.
+          The Child care section's three rules all come from
+          <a href="/model/childcare_post_transfer.py"><code>model/childcare_post_transfer.py</code></a>:
+          "On gross income, before the order" is today's Line 6b; "On net income, after the
+          order," the rule this project asks for (new Worksheet Line 6b-1), allocates on each
+          parent's share of the money after tax and FICA at the no-child-care order, leaving out
+          the refundable credits CJ-D 304 has no field for; "On gross income, after the order," the
+          fallback if the Worksheet cannot compute tax (new Line 6b-2), allocates on each parent's
+          resulting share of income once the base order is set, instead of their share beforehand.
+          Both of the last two move the order itself, the same way.</p>
+          <p>The tax model uses the same income the Worksheet uses, not a filer's actual modified
+          adjusted gross income. A payor whose real return also counts bonuses or vested stock
+          could sit further into the Child Tax Credit phase-out than this tool shows. The
+          simplification runs one way: it can credit the payor with more money after tax than he
+          actually gets, never less.</p>
+        </details>
+      </div>
+      <noscript>
+        <style>[data-calculator] { display: none; }</style>
+        <p class="tool-deck">This calculator needs JavaScript to compute your own numbers. The
+        findings pages on this site work through the same arithmetic as static examples you can
+        read without it.</p>
+      </noscript>
+    </div>
+  </div>
+</section>

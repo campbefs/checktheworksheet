@@ -15,6 +15,9 @@ disclosure:
   - >-
     The data behind every figure on this page is described on
     <a href="/the-data/">the data</a> page, which links each of the underlying files directly.
+scripts:
+  - "/assets/js/sortable-table.js"
+  - "/assets/js/jurisdiction-finder.js"
 rail_label: "On this page"
 sections:
   - id: mechanism
@@ -422,7 +425,7 @@ The same worked example, recombined: Massachusetts under Box 1 (children half th
 parent) is placed on the same scale as every other jurisdiction computed with the children primarily
 with the lower earner. Only Hawaii and Wisconsin order more at primary custody than Massachusetts
 does at equal time; Massachusetts's own primary-custody order, $4,714.22, is included for scale.
-Both are worth reading in their own words: Hawaii's own 2024 Guidelines compute the
+Both states' amounts were checked against each state's own official calculator or worksheet. In their own words: Hawaii's own 2024 Guidelines compute the
 order on net income, converting each parent's gross pay through a published table before the
 worksheet runs; Wisconsin's own court-form worksheets set the percentage-of-income schedule on gross
 income, the same basis Massachusetts uses.
@@ -599,6 +602,354 @@ the children the great majority of the time.</p>
 </div>
 
 </section>
+
+<div class="comparison-embed" markdown="0">
+    <section id="comparison">
+      <h2>All fifty-one jurisdictions, both custody arrangements</h2>
+      <p>One worked example (three children, $201,000 and $29,640 a year); Massachusetts pinned at
+      the top. &dagger; New York exceeds its $193,000 schedule; the rate above that is discretionary.</p>
+
+      <p class="jurisdiction-readout" id="jurisdiction-readout" aria-live="polite">Massachusetts:
+      $4,388/mo equal parenting (rank 1 of 51), $4,714/mo primary custody (rank 2 of 51).</p>
+
+      <div class="table-tools">
+        <div class="table-finder">
+          <label for="jurisdiction-finder">Jump to a jurisdiction</label>
+          <select id="jurisdiction-finder" data-jurisdiction-finder
+                  data-finder-table="fifty-table" data-finder-readout="jurisdiction-readout">
+            <option value="alabama">Alabama</option>
+            <option value="alaska">Alaska</option>
+            <option value="arizona">Arizona</option>
+            <option value="arkansas">Arkansas</option>
+            <option value="california">California</option>
+            <option value="colorado">Colorado</option>
+            <option value="connecticut">Connecticut</option>
+            <option value="delaware">Delaware</option>
+            <option value="district of columbia">District of Columbia</option>
+            <option value="florida">Florida</option>
+            <option value="georgia">Georgia</option>
+            <option value="hawaii">Hawaii</option>
+            <option value="idaho">Idaho</option>
+            <option value="illinois">Illinois</option>
+            <option value="indiana">Indiana</option>
+            <option value="iowa">Iowa</option>
+            <option value="kansas">Kansas</option>
+            <option value="kentucky">Kentucky</option>
+            <option value="louisiana">Louisiana</option>
+            <option value="maine">Maine</option>
+            <option value="maryland">Maryland</option>
+            <option value="massachusetts" selected>Massachusetts</option>
+            <option value="michigan">Michigan</option>
+            <option value="minnesota">Minnesota</option>
+            <option value="mississippi">Mississippi</option>
+            <option value="missouri">Missouri</option>
+            <option value="montana">Montana</option>
+            <option value="nebraska">Nebraska</option>
+            <option value="nevada">Nevada</option>
+            <option value="new hampshire">New Hampshire</option>
+            <option value="new jersey">New Jersey</option>
+            <option value="new mexico">New Mexico</option>
+            <option value="new york">New York</option>
+            <option value="north carolina">North Carolina</option>
+            <option value="north dakota">North Dakota</option>
+            <option value="ohio">Ohio</option>
+            <option value="oklahoma">Oklahoma</option>
+            <option value="oregon">Oregon</option>
+            <option value="pennsylvania">Pennsylvania</option>
+            <option value="rhode island">Rhode Island</option>
+            <option value="south carolina">South Carolina</option>
+            <option value="south dakota">South Dakota</option>
+            <option value="tennessee">Tennessee</option>
+            <option value="texas">Texas</option>
+            <option value="utah">Utah</option>
+            <option value="vermont">Vermont</option>
+            <option value="virginia">Virginia</option>
+            <option value="washington">Washington</option>
+            <option value="west virginia">West Virginia</option>
+            <option value="wisconsin">Wisconsin</option>
+            <option value="wyoming">Wyoming</option>
+          </select>
+        </div>
+
+        <div class="table-filter">
+          <label for="jurisdiction-filter">Filter by jurisdiction</label>
+          <input type="text" id="jurisdiction-filter" data-table-filter="fifty-table" aria-controls="fifty-table">
+        </div>
+      </div>
+
+      <div class="exhibit-table-wrap">
+        <table class="exhibit-table" id="fifty-table" data-sortable>
+          <thead>
+            <tr>
+              <th><button data-sort-key="state" aria-sort="none">Jurisdiction</button></th>
+              <th class="numeric"><button data-sort-key="s1" data-sort-type="number" aria-sort="descending">Order at equal parenting time</button></th>
+              <th class="numeric"><button data-sort-key="s2" data-sort-type="number" aria-sort="none">Order at primary custody</button></th>
+            </tr>
+          </thead>
+          <tbody>
+      <tr class="is-reader-state" data-filter-text="massachusetts">
+        <td>Massachusetts</td>
+        <td class="numeric" data-sort-value="4388.48">$4,388/mo</td>
+        <td class="numeric" data-sort-value="4714.22">$4,714/mo</td>
+      </tr>
+      <tr data-filter-text="new york">
+        <td>New York &dagger;</td>
+        <td class="numeric" data-sort-value="4168.48">$4,168/mo</td>
+        <td class="numeric" data-sort-value="4168.48">$4,168/mo</td>
+      </tr>
+      <tr data-filter-text="new hampshire">
+        <td>New Hampshire</td>
+        <td class="numeric" data-sort-value="3828.23">$3,828/mo</td>
+        <td class="numeric" data-sort-value="3828.23">$3,828/mo</td>
+      </tr>
+      <tr data-filter-text="texas">
+        <td>Texas</td>
+        <td class="numeric" data-sort-value="3510.00">$3,510/mo</td>
+        <td class="numeric" data-sort-value="3510.00">$3,510/mo</td>
+      </tr>
+      <tr data-filter-text="missouri">
+        <td>Missouri</td>
+        <td class="numeric" data-sort-value="3139.00">$3,139/mo</td>
+        <td class="numeric" data-sort-value="3139.00">$3,139/mo</td>
+      </tr>
+      <tr data-filter-text="connecticut">
+        <td>Connecticut</td>
+        <td class="numeric" data-sort-value="3112.20">$3,112/mo</td>
+        <td class="numeric" data-sort-value="3112.20">$3,112/mo</td>
+      </tr>
+      <tr data-filter-text="wisconsin">
+        <td>Wisconsin</td>
+        <td class="numeric" data-sort-value="3105.90">$3,106/mo</td>
+        <td class="numeric" data-sort-value="4491.71">$4,492/mo</td>
+      </tr>
+      <tr data-filter-text="new jersey">
+        <td>New Jersey</td>
+        <td class="numeric" data-sort-value="3015.02">$3,015/mo</td>
+        <td class="numeric" data-sort-value="3015.02">$3,015/mo</td>
+      </tr>
+      <tr data-filter-text="north dakota">
+        <td>North Dakota</td>
+        <td class="numeric" data-sort-value="2950.00">$2,950/mo</td>
+        <td class="numeric" data-sort-value="3217.00">$3,217/mo</td>
+      </tr>
+      <tr data-filter-text="washington">
+        <td>Washington</td>
+        <td class="numeric" data-sort-value="2941.38">$2,941/mo</td>
+        <td class="numeric" data-sort-value="2941.38">$2,941/mo</td>
+      </tr>
+      <tr data-filter-text="maine">
+        <td>Maine</td>
+        <td class="numeric" data-sort-value="2899.02">$2,899/mo</td>
+        <td class="numeric" data-sort-value="2899.02">$2,899/mo</td>
+      </tr>
+      <tr data-filter-text="hawaii">
+        <td>Hawaii</td>
+        <td class="numeric" data-sort-value="2865.00">$2,865/mo</td>
+        <td class="numeric" data-sort-value="5860.00">$5,860/mo</td>
+      </tr>
+      <tr data-filter-text="colorado">
+        <td>Colorado</td>
+        <td class="numeric" data-sort-value="2753.00">$2,753/mo</td>
+        <td class="numeric" data-sort-value="3190.97">$3,191/mo</td>
+      </tr>
+      <tr data-filter-text="rhode island">
+        <td>Rhode Island</td>
+        <td class="numeric" data-sort-value="2684.45">$2,684/mo</td>
+        <td class="numeric" data-sort-value="3123.22">$3,123/mo</td>
+      </tr>
+      <tr data-filter-text="ohio">
+        <td>Ohio</td>
+        <td class="numeric" data-sort-value="2553.74">$2,554/mo</td>
+        <td class="numeric" data-sort-value="2553.74">$2,554/mo</td>
+      </tr>
+      <tr data-filter-text="california">
+        <td>California</td>
+        <td class="numeric" data-sort-value="2459.18">$2,459/mo</td>
+        <td class="numeric" data-sort-value="3466.95">$3,467/mo</td>
+      </tr>
+      <tr data-filter-text="pennsylvania">
+        <td>Pennsylvania</td>
+        <td class="numeric" data-sort-value="2409.90">$2,410/mo</td>
+        <td class="numeric" data-sort-value="3129.50">$3,130/mo</td>
+      </tr>
+      <tr data-filter-text="kansas">
+        <td>Kansas</td>
+        <td class="numeric" data-sort-value="2397.31">$2,397/mo</td>
+        <td class="numeric" data-sort-value="3938.71">$3,939/mo</td>
+      </tr>
+      <tr data-filter-text="alaska">
+        <td>Alaska</td>
+        <td class="numeric" data-sort-value="2367.95">$2,368/mo</td>
+        <td class="numeric" data-sort-value="3462.88">$3,463/mo</td>
+      </tr>
+      <tr data-filter-text="maryland">
+        <td>Maryland</td>
+        <td class="numeric" data-sort-value="2309.54">$2,310/mo</td>
+        <td class="numeric" data-sort-value="3295.11">$3,295/mo</td>
+      </tr>
+      <tr data-filter-text="indiana">
+        <td>Indiana</td>
+        <td class="numeric" data-sort-value="2283.25">$2,283/mo</td>
+        <td class="numeric" data-sort-value="2548.03">$2,548/mo</td>
+      </tr>
+      <tr data-filter-text="delaware">
+        <td>Delaware</td>
+        <td class="numeric" data-sort-value="2281.35">$2,281/mo</td>
+        <td class="numeric" data-sort-value="3990.73">$3,991/mo</td>
+      </tr>
+      <tr data-filter-text="district of columbia">
+        <td>District of Columbia</td>
+        <td class="numeric" data-sort-value="2244.61">$2,245/mo</td>
+        <td class="numeric" data-sort-value="3461.72">$3,462/mo</td>
+      </tr>
+      <tr data-filter-text="louisiana">
+        <td>Louisiana</td>
+        <td class="numeric" data-sort-value="2126.55">$2,127/mo</td>
+        <td class="numeric" data-sort-value="3269.06">$3,269/mo</td>
+      </tr>
+      <tr data-filter-text="mississippi">
+        <td>Mississippi</td>
+        <td class="numeric" data-sort-value="2110.76">$2,111/mo</td>
+        <td class="numeric" data-sort-value="2609.85">$2,610/mo</td>
+      </tr>
+      <tr data-filter-text="arkansas">
+        <td>Arkansas</td>
+        <td class="numeric" data-sort-value="2016.00">$2,016/mo</td>
+        <td class="numeric" data-sort-value="2348.00">$2,348/mo</td>
+      </tr>
+      <tr data-filter-text="north carolina">
+        <td>North Carolina</td>
+        <td class="numeric" data-sort-value="1983.80">$1,984/mo</td>
+        <td class="numeric" data-sort-value="3034.98">$3,035/mo</td>
+      </tr>
+      <tr data-filter-text="illinois">
+        <td>Illinois</td>
+        <td class="numeric" data-sort-value="1974.82">$1,975/mo</td>
+        <td class="numeric" data-sort-value="3131.27">$3,131/mo</td>
+      </tr>
+      <tr data-filter-text="wyoming">
+        <td>Wyoming</td>
+        <td class="numeric" data-sort-value="1896.36">$1,896/mo</td>
+        <td class="numeric" data-sort-value="2789.92">$2,790/mo</td>
+      </tr>
+      <tr data-filter-text="virginia">
+        <td>Virginia</td>
+        <td class="numeric" data-sort-value="1878.74">$1,879/mo</td>
+        <td class="numeric" data-sort-value="2672.09">$2,672/mo</td>
+      </tr>
+      <tr data-filter-text="iowa">
+        <td>Iowa</td>
+        <td class="numeric" data-sort-value="1878.27">$1,878/mo</td>
+        <td class="numeric" data-sort-value="3018.16">$3,018/mo</td>
+      </tr>
+      <tr data-filter-text="south dakota">
+        <td>South Dakota</td>
+        <td class="numeric" data-sort-value="1875.99">$1,876/mo</td>
+        <td class="numeric" data-sort-value="2973.49">$2,973/mo</td>
+      </tr>
+      <tr data-filter-text="alabama">
+        <td>Alabama</td>
+        <td class="numeric" data-sort-value="1846.00">$1,846/mo</td>
+        <td class="numeric" data-sort-value="2836.00">$2,836/mo</td>
+      </tr>
+      <tr data-filter-text="nevada">
+        <td>Nevada</td>
+        <td class="numeric" data-sort-value="1842.80">$1,843/mo</td>
+        <td class="numeric" data-sort-value="2485.00">$2,485/mo</td>
+      </tr>
+      <tr data-filter-text="tennessee">
+        <td>Tennessee</td>
+        <td class="numeric" data-sort-value="1832.55">$1,833/mo</td>
+        <td class="numeric" data-sort-value="2031.17">$2,031/mo</td>
+      </tr>
+      <tr data-filter-text="south carolina">
+        <td>South Carolina</td>
+        <td class="numeric" data-sort-value="1832.22">$1,832/mo</td>
+        <td class="numeric" data-sort-value="2669.21">$2,669/mo</td>
+      </tr>
+      <tr data-filter-text="west virginia">
+        <td>West Virginia</td>
+        <td class="numeric" data-sort-value="1824.89">$1,825/mo</td>
+        <td class="numeric" data-sort-value="2619.45">$2,619/mo</td>
+      </tr>
+      <tr data-filter-text="new mexico">
+        <td>New Mexico</td>
+        <td class="numeric" data-sort-value="1823.64">$1,824/mo</td>
+        <td class="numeric" data-sort-value="2795.32">$2,795/mo</td>
+      </tr>
+      <tr data-filter-text="idaho">
+        <td>Idaho</td>
+        <td class="numeric" data-sort-value="1794.22">$1,794/mo</td>
+        <td class="numeric" data-sort-value="2549.85">$2,550/mo</td>
+      </tr>
+      <tr data-filter-text="florida">
+        <td>Florida</td>
+        <td class="numeric" data-sort-value="1774.03">$1,774/mo</td>
+        <td class="numeric" data-sort-value="2581.22">$2,581/mo</td>
+      </tr>
+      <tr data-filter-text="vermont">
+        <td>Vermont</td>
+        <td class="numeric" data-sort-value="1686.42">$1,686/mo</td>
+        <td class="numeric" data-sort-value="2594.42">$2,594/mo</td>
+      </tr>
+      <tr data-filter-text="nebraska">
+        <td>Nebraska</td>
+        <td class="numeric" data-sort-value="1553.49">$1,553/mo</td>
+        <td class="numeric" data-sort-value="2510.02">$2,510/mo</td>
+      </tr>
+      <tr data-filter-text="montana">
+        <td>Montana</td>
+        <td class="numeric" data-sort-value="1524.62">$1,525/mo</td>
+        <td class="numeric" data-sort-value="3127.72">$3,128/mo</td>
+      </tr>
+      <tr data-filter-text="michigan">
+        <td>Michigan</td>
+        <td class="numeric" data-sort-value="1435.36">$1,435/mo</td>
+        <td class="numeric" data-sort-value="2817.36">$2,817/mo</td>
+      </tr>
+      <tr data-filter-text="arizona">
+        <td>Arizona</td>
+        <td class="numeric" data-sort-value="1410.03">$1,410/mo</td>
+        <td class="numeric" data-sort-value="2390.73">$2,391/mo</td>
+      </tr>
+      <tr data-filter-text="oklahoma">
+        <td>Oklahoma</td>
+        <td class="numeric" data-sort-value="1385.10">$1,385/mo</td>
+        <td class="numeric" data-sort-value="2109.46">$2,109/mo</td>
+      </tr>
+      <tr data-filter-text="georgia">
+        <td>Georgia</td>
+        <td class="numeric" data-sort-value="1351.11">$1,351/mo</td>
+        <td class="numeric" data-sort-value="2524.03">$2,524/mo</td>
+      </tr>
+      <tr data-filter-text="minnesota">
+        <td>Minnesota</td>
+        <td class="numeric" data-sort-value="1174.51">$1,175/mo</td>
+        <td class="numeric" data-sort-value="2271.10">$2,271/mo</td>
+      </tr>
+      <tr data-filter-text="kentucky">
+        <td>Kentucky</td>
+        <td class="numeric" data-sort-value="1087.79">$1,088/mo</td>
+        <td class="numeric" data-sort-value="1871.67">$1,872/mo</td>
+      </tr>
+      <tr data-filter-text="oregon">
+        <td>Oregon</td>
+        <td class="numeric" data-sort-value="1071.55">$1,072/mo</td>
+        <td class="numeric" data-sort-value="1771.64">$1,772/mo</td>
+      </tr>
+      <tr data-filter-text="utah">
+        <td>Utah</td>
+        <td class="numeric" data-sort-value="1036.65">$1,037/mo</td>
+        <td class="numeric" data-sort-value="2311.00">$2,311/mo</td>
+      </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tool-method">Data: <a href="/figures/working/fig5_states.csv"><code>fig5_states.csv</code></a>,
+      New York's cap from <a href="/figures/working/fig9_schedule_ceilings.csv"><code>fig9_schedule_ceilings.csv</code></a>
+      &middot; <a href="/findings/fifty-one-jurisdictions/">full method</a>.</p>
+    </section>
+</div>
 
 </div>
 </div>

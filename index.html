@@ -1,7 +1,7 @@
 ---
 layout: home
 title: "checktheworksheet.org: Massachusetts has the highest child support in the nation for joint custody"
-description: "Federal law requires every child support order to rest on the parent's ability to pay. The Massachusetts Worksheet never computes what a parent keeps after tax, and with child care claimed it can set child support higher than federal law lets the state collect from wages. Federal law never says what ability to pay means once the basics are met. Every number traces to a file."
+description: "Federal law requires child support to rest on a parent's ability to pay. The Massachusetts Worksheet never computes what a parent keeps after tax, and it orders the most in the nation for joint custody."
 disclosure:
   - >-
     The worked example throughout runs a fixed family of two parents' incomes and three
@@ -12,13 +12,8 @@ disclosure:
     Every number traces to <a href="/model/worksheet.py"><code>model/worksheet.py</code></a>,
     checked by <a href="/model/test_worksheet.py"><code>model/test_worksheet.py</code></a> against
     the form's own scripts. Run it on any numbers you choose.
-scripts:
-  - "/assets/js/lib/worksheet.js"
-  - "/assets/js/lib/net-position.js"
-  - "/assets/js/calculator.js"
-  - "/assets/js/sortable-table.js"
-  - "/assets/js/jurisdiction-finder.js"
 ---
+
 
 <section class="hero">
   <div class="hero-grid">
@@ -26,22 +21,25 @@ scripts:
       <p class="eyebrow">The Massachusetts Child Support Guidelines, checked against federal law and the form&rsquo;s own code</p>
       <h1>Massachusetts has the highest child support in the nation for joint custody.</h1>
       <p class="hero-subtitle">The state&rsquo;s guidelines can set child support higher than federal law lets the state collect from wages.</p>
-      <p class="lede">Federal law requires every child support order to rest on the parent&rsquo;s ability to pay. The Worksheet never computes what a parent keeps after tax, and federal law never says what ability to pay means once the basics are met. The excess above what federal law lets the state collect from wages is still owed.</p>
-      <p class="caveat" style="margin-top:0.6em">No court or federal agency has ruled on whether the
-      guidelines meet this standard. Federal approval of the state&rsquo;s plan has not addressed it.</p>
-      <p class="lede" style="margin-top:0.9em">At one worked example ($201,000 and $29,640 a year, three children), <strong>Massachusetts orders more for joint custody than any other state</strong>, and more than primary custody costs in 48 states.</p>
+      <p class="lede">Federal law requires every child support order to rest on the parent&rsquo;s ability to pay. The Massachusetts Worksheet never computes what a parent keeps after tax.</p>
+      <p class="caveat" style="margin-top:0.6em">I do not believe the Massachusetts guidelines comply with federal law. No court has ruled on it, and Massachusetts has never been asked whether its guidelines meet that standard.</p>
+      <p class="lede" style="margin-top:0.9em">For the same family in every state ($201,000 and $29,640 a year, three children, equal parenting time, health premiums included), Massachusetts orders $4,388 a month. The median of the other 50 states is $2,000. Massachusetts orders more for joint custody than 48 states order when the paying parent has the children 122 of 365 nights (about a third).</p>
       <div class="stat-callout">
         <div class="stat-row">
           <div class="stat-item">
-            <span class="stat-value">40%</span>
-            <span class="stat-label">the order takes more than half of take-home pay</span>
+            <span class="stat-value">40% &rarr; 57%</span>
+            <span class="stat-label">The hardship test reports 40 percent when the order takes about 57 percent of take-home pay at the worked example.</span>
           </div>
           <div class="stat-item">
             <span class="stat-value">10.6%</span>
-            <span class="stat-label">higher than federal law lets the state collect from wages (60% of take-home pay). Every one also trips Massachusetts&rsquo;s own hardship rule, but only if a parent raises it and a judge agrees.</span>
+            <span class="stat-label">of income pairs produce an order above the federal limit on wage withholding (60 percent of take-home pay). The hardship test flags them, but it lowers nothing unless the parent raises it and a judge agrees.</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">6.9%</span>
+            <span class="stat-label">Going from a third of the nights to half cuts the Massachusetts order 6.9 percent. Utah cuts it 55 percent.</span>
           </div>
         </div>
-        <p class="stat-note">Shares of income pairs on a model grid, three children, primary custody, $100 a week of child care per child.</p>
+        <p class="stat-note">10.6%: three children, primary custody, $100 a week of child care per child, on a model grid of income pairs.</p>
       </div>
       <p class="confidence-tag"><a href="/findings/federal-law/">Read the federal-law finding &rarr;</a></p>
     </div>
@@ -52,7 +50,7 @@ scripts:
          alt="Horizontal bar chart of the monthly child support order at equal parenting time for the ten highest states and the median of all other states, Massachusetts highest at $4,388 against a median of $2,000."
          title="At equal parenting time, Massachusetts orders the most of the fifty states."
          deck="Monthly order, the same two incomes and three children in every state."
-         notes="$201,000 and $29,640 a year, three children, equal parenting time, no child care. Each state's amount comes from its own guidelines, computed by a module checked against that state's official calculator or worksheet. One worked example; the full ranking is further down the page."
+         notes="$201,000 and $29,640 a year, three children, equal parenting time, no child care. Each state's amount comes from its own guidelines, computed by a module checked against that state's official calculator or worksheet. One worked example; the full ranking is on the fifty-one-jurisdictions page."
          source_script="model/charts/fig5_states.py"
          csv_href="/figures/working/fig5_states.csv"
          lazy="false" %}
@@ -60,235 +58,19 @@ scripts:
   </div>
 </section>
 
-<section class="tool-section" id="calculator">
+<section class="asks-section" id="asks">
   <div class="page-shell">
     <div></div>
     <div class="content-col">
-      <div class="tool tool-two-up" data-calculator>
-        <h3>Try it: compute your own two incomes</h3>
-        <p class="tool-deck">A tested port of the Worksheet and the tax model runs in your
-        browser &mdash; it does not look anything up in a precomputed table.</p>
-
-        <div class="tool-slider-row">
-          <div class="tool-slider-label-row">
-            <label for="calc-higher">Higher earner, gross per year</label>
-            <input type="text" inputmode="numeric" class="tool-income-edit"
-                   id="calc-higher-output" data-calc-income-edit="higher"
-                   value="$201,000/yr" aria-label="Higher earner, gross per year -- type an exact amount">
-          </div>
-          <input type="range" id="calc-higher" data-calc-input="higher"
-                 min="60000" max="300000" step="120" value="201000"
-                 aria-describedby="calc-higher-output">
-        </div>
-        <div class="tool-slider-row">
-          <div class="tool-slider-label-row">
-            <label for="calc-lower">Lower earner, gross per year</label>
-            <input type="text" inputmode="numeric" class="tool-income-edit"
-                   id="calc-lower-output" data-calc-income-edit="lower"
-                   value="$29,640/yr" aria-label="Lower earner, gross per year -- type an exact amount">
-          </div>
-          <input type="range" id="calc-lower" data-calc-input="lower"
-                 min="0" max="120000" step="120" value="29640"
-                 aria-describedby="calc-lower-output">
-        </div>
-        <div class="tool-controls-row">
-          <fieldset class="segmented">
-            <legend>Children</legend>
-            <label class="segmented-option"><input type="radio" name="calc-kids" value="1" data-calc-radio="kids"> 1</label>
-            <label class="segmented-option"><input type="radio" name="calc-kids" value="2" data-calc-radio="kids"> 2</label>
-            <label class="segmented-option"><input type="radio" name="calc-kids" value="3" data-calc-radio="kids" checked> 3</label>
-          </fieldset>
-          <fieldset class="segmented">
-            <legend>Custody</legend>
-            <label class="segmented-option"><input type="radio" name="calc-custody" value="1" data-calc-radio="box" checked> Shared, equal time (Box 1)</label>
-            <label class="segmented-option"><input type="radio" name="calc-custody" value="2" data-calc-radio="box"> Primary with the lower earner (Box 2)</label>
-          </fieldset>
-          <fieldset class="segmented">
-            <legend>Refundable tax credits (<a href="/credits/">see the four</a>)</legend>
-            <label class="segmented-option"><input type="radio" name="calc-credits" value="1" data-calc-radio="credits" checked> Count them</label>
-            <label class="segmented-option"><input type="radio" name="calc-credits" value="0" data-calc-radio="credits"> Leave them out</label>
-          </fieldset>
-        </div>
-        <div class="tool-controls-row tool-controls-row--premiums">
-          <div class="tool-number-field">
-            <label for="calc-health-higher">Higher earner's health insurance, per week</label>
-            <input type="number" id="calc-health-higher" data-calc-input="healthHigh"
-                   min="0" max="500" step="1" value="43">
-          </div>
-          <div class="tool-number-field">
-            <label for="calc-health-lower">Lower earner's health insurance, per week</label>
-            <input type="number" id="calc-health-lower" data-calc-input="healthLow"
-                   min="0" max="500" step="1" value="33">
-          </div>
-        </div>
-
-        <div class="tool-panel tool-childcare" data-calc-childcare>
-          <div class="tool-childcare-headrow">
-            <h4 class="tool-childcare-heading">Child care</h4>
-            <span class="tool-childcare-state is-on" data-calc-cc-state>included</span>
-          </div>
-          <fieldset class="segmented tool-childcare-onoff">
-            <legend class="visually-hidden">Include child care in this calculation</legend>
-            <label class="segmented-option">
-              <input type="radio" name="calc-cc-on" value="0" data-calc-radio="ccOn">
-              No child care
-            </label>
-            <label class="segmented-option">
-              <input type="radio" name="calc-cc-on" value="1" data-calc-radio="ccOn" checked
-                     aria-expanded="true" aria-controls="calc-childcare-body">
-              With child care
-            </label>
-          </fieldset>
-          <div class="tool-childcare-body" id="calc-childcare-body">
-            <p class="tool-callout-note">Starts at $100 a week per child, $300 a week for three
-            children, paid by the lower earner. Move the sliders or switch child care off.</p>
-            <div class="tool-slider-row">
-              <label for="calc-cc-lower">Child care paid by the lower earner, per week, all children
-                <output id="calc-cc-lower-output" for="calc-cc-lower">$300/wk</output>
-              </label>
-              <input type="range" id="calc-cc-lower" data-calc-input="ccLower"
-                     min="0" max="1290" step="10" value="300">
-            </div>
-            <div class="tool-slider-row">
-              <label for="calc-cc-higher">Child care paid by the higher earner, per week, all children
-                <output id="calc-cc-higher-output" for="calc-cc-higher">$0/wk</output>
-              </label>
-              <input type="range" id="calc-cc-higher" data-calc-input="ccHigher"
-                     min="0" max="1290" step="10" value="0">
-            </div>
-            <fieldset class="cc-rule-select">
-              <legend>How should child care be split?</legend>
-              <label class="cc-rule-option">
-                <input type="radio" name="calc-cc-rule" value="worksheet" data-calc-radio="ccRule" checked>
-                <span>
-                  <span class="cc-rule-option-label">On gross income, before the order</span>
-                  <span class="cc-rule-option-tag">What the Worksheet does today</span>
-                </span>
-              </label>
-              <label class="cc-rule-option">
-                <input type="radio" name="calc-cc-rule" value="nettax" data-calc-radio="ccRule">
-                <span>
-                  <span class="cc-rule-option-label">On net income, after the order</span>
-                  <span class="cc-rule-option-tag">What this project asks for</span>
-                </span>
-              </label>
-              <label class="cc-rule-option">
-                <input type="radio" name="calc-cc-rule" value="linebased" data-calc-radio="ccRule">
-                <span>
-                  <span class="cc-rule-option-label">On gross income, after the order</span>
-                  <span class="cc-rule-option-tag">Fallback if the form cannot compute tax</span>
-                </span>
-              </label>
-              <p class="cell-note" data-calc-note="cc_rule">&nbsp;</p>
-            </fieldset>
-          </div>
-        </div>
-
-        <p class="tool-status-strip" data-calc-status>
-          <span class="tool-flagline" data-calc-badge="range" hidden></span>
-          <span class="tool-flagline" data-calc-badge="impossible" hidden></span>
-          <span class="tool-flagline" data-calc-badge="household" hidden></span>
-          <span class="tool-flagline" data-calc-badge="hardship" hidden></span>
-        </p>
-
-        <div class="tool-panel" data-calc-panel="main">
-          <div class="tool-readout" aria-live="polite">
-            <div>
-              <p class="cell-label">Weekly order (Line 7d)</p>
-              <p class="cell-value" data-calc-cell="order_wk">$1,276/wk</p>
-            </div>
-            <div>
-              <p class="cell-label">What the hardship test reports (Line 7e)</p>
-              <p class="cell-value payor-line" data-calc-cell="line_7e">33.4%</p>
-            </div>
-            <div>
-              <p class="cell-label">True share of the payor's net income</p>
-              <p class="cell-value is-over40" data-calc-cell="true_pct_net">46.4%</p>
-            </div>
-          </div>
-          <div class="tool-readout tool-readout--pair" aria-live="polite">
-            <div>
-              <p class="cell-label">Payor keeps after tax, per year</p>
-              <p class="cell-value" data-calc-cell="payor_after">$76,768/yr</p>
-            </div>
-            <div>
-              <p class="cell-label">Recipient household holds after tax, per year</p>
-              <p class="cell-value is-warning" data-calc-cell="recip_after">$88,710/yr</p>
-              <p class="cell-sub">Per person: <strong data-calc-cell="recip_per_person">$22,177/yr</strong></p>
-              <p class="cell-note visible" data-calc-note="recip_after">Above the payor</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="tool-panel tool-childcare tool-childcare-body" data-calc-cc-results>
-          <h4 class="tool-childcare-heading">What child care does to the order</h4>
-            <div class="tool-readout" aria-live="polite">
-              <div>
-                <p class="cell-label">Change from no child care</p>
-                <p class="cell-value" data-calc-cell="cc_delta_wk">+$263/wk</p>
-              </div>
-              <div>
-                <p class="cell-label">What the higher earner pays of the other parent's child care, per year</p>
-                <p class="cell-value" data-calc-cell="cc_share_wk">$13,678/yr</p>
-              </div>
-            </div>
-            <p class="cell-note" data-calc-cell="cc_combined_line">&nbsp;</p>
-            <div class="cc-shift" aria-live="polite">
-              <p class="cc-shift-label">Higher earner&rsquo;s share of the child care</p>
-              <p class="cc-shift-figures">
-                <span class="cc-shift-from" data-calc-cell="cc_shift_from">87.7%</span>
-                <span class="cc-shift-arrow" data-calc-cell="cc_shift_arrow" hidden>&rarr;</span>
-                <span class="cc-shift-to" data-calc-cell="cc_shift_to" hidden></span>
-              </p>
-              <p class="cc-shift-sub" data-calc-cell="cc_shift_sub">As the Worksheet splits it today.</p>
-            </div>
-            <p class="cc-rule-note" data-calc-cell="cc_rule_note">The Worksheet charges the higher
-            earner 87.7% ($13,678/yr) of the child care, while they hold 64% of the money after the
-            order on paper and 53% of it after tax.</p>
-        </div>
-
-        <p class="tool-assumptions"><strong>This tool counts the refundable tax credits, to show
-        what they do.</strong> Every published figure elsewhere on this site leaves them out,
-        because they depend on which parent claims which child and the Worksheet has no field
-        for that. Choose "leave them out" to put this tool on the same basis as the rest of the
-        site. The four credits, with a source for each, are on the <a href="/credits/">credits
-        page</a>.</p>
-
-        <details class="tool-detail">
-          <summary>Assumptions and method</summary>
-          <p>Box 2 puts the children primarily with the lower earner, who receives, while the
-          higher earner pays. Child care above is a combined weekly total per parent, capped at
-          $430 per child; switching the Child care section on already reflects it in the order and
-          in the after-tax figures above. The MA Child and Family Tax Credit for children under 13
-          is fixed at zero throughout, the same convention as every income-range chart on this
-          site. This calculator models Massachusetts only; no other state's worksheet is
-          implemented here. Method:
-          <a href="/model/worksheet.py"><code>model/worksheet.py</code></a> and
-          <a href="/model/net_position.py"><code>model/net_position.py</code></a>, ported and
-          tested in <a href="/assets/js/lib/worksheet.js"><code>assets/js/lib/worksheet.js</code></a>
-          and <a href="/assets/js/calculator.test.js"><code>assets/js/calculator.test.js</code></a>.
-          The Child care section's three rules all come from
-          <a href="/model/childcare_post_transfer.py"><code>model/childcare_post_transfer.py</code></a>:
-          "On gross income, before the order" is today's Line 6b; "On net income, after the
-          order," the rule this project asks for (new Worksheet Line 6b-1), allocates on each
-          parent's share of the money after tax and FICA at the no-child-care order, leaving out
-          the refundable credits CJ-D 304 has no field for; "On gross income, after the order," the
-          fallback if the Worksheet cannot compute tax (new Line 6b-2), allocates on each parent's
-          resulting share of income once the base order is set, instead of their share beforehand.
-          Both of the last two move the order itself, the same way.</p>
-          <p>The tax model uses the same income the Worksheet uses, not a filer's actual modified
-          adjusted gross income. A payor whose real return also counts bonuses or vested stock
-          could sit further into the Child Tax Credit phase-out than this tool shows. The
-          simplification runs one way: it can credit the payor with more money after tax than he
-          actually gets, never less.</p>
-        </details>
-      </div>
-      <noscript>
-        <style>[data-calculator] { display: none; }</style>
-        <p class="tool-deck">This calculator needs JavaScript to compute your own numbers. The
-        findings pages on this site work through the same arithmetic as static examples you can
-        read without it.</p>
-      </noscript>
+      <h2>What we ask</h2>
+      <ol>
+        <li>Compute net pay on every worksheet, and run every percentage test on it.</li>
+        <li>Cap every order at 40 percent of ability to pay (net pay less the child care that parent pays).</li>
+        <li>In joint custody, credit each parent for the time the children spend with them, as the cross-credit formula used in 18 states and the District of Columbia does. Until a state adopts it, cap joint-custody orders at 30 percent of ability to pay.</li>
+        <li>End child support to the other parent at 18 or high school graduation; after that, pay the child or the college.</li>
+      </ol>
+      <p>And let any parent whose order exceeds these caps apply for a reduction now.</p>
+      <p class="confidence-tag"><a href="/recommendations/">The fix, with the evidence for each &rarr;</a></p>
     </div>
   </div>
 </section>
@@ -298,78 +80,9 @@ scripts:
 <div class="page-shell">
   <div></div>
   <div class="content-col">
-    <section class="exhibit-section" id="lead-comparison">
-      <p class="eyebrow">The highest joint-custody support in the nation</p>
-      <h2>Massachusetts charges more for joint custody than 48 states charge when the recipient has primary custody. Only Hawaii and Wisconsin charge more.</h2>
-      <p>The same two incomes and three children in every state ($201,000 and $29,640 a year, no
-      child care), computed from each state's own guidelines and checked against its official calculator or worksheet. Every place
-      that costs more to live in orders less at equal time: <a href="/findings/cost-of-living/">the
-      cost-of-living comparison</a>.</p>
-      {% include figure.html
-         id="e17"
-         img="/figures/exhibits/E17-ma-equal-time-vs-others-primary-custody.png"
-         alt="Horizontal bar chart of Massachusetts's equal-time order against 50 other jurisdictions' primary-custody orders, with Massachusetts's own primary-custody order marked for scale."
-         title="At primary custody, only Wisconsin and Hawaii order more than Massachusetts does at equal time."
-         deck="Monthly order: Massachusetts under Box 1 (children half the time each) against every other jurisdiction with the children primarily with the lower earner."
-         notes="Only Hawaii and Wisconsin order more at primary custody than Massachusetts does at equal time; Massachusetts's own primary-custody order, $4,714, is marked for scale and is not part of the ranked comparison."
-         source_script="model/charts/fig10_ma_shared_vs_primary.py"
-         csv_href="/figures/working/fig10_ma_shared_vs_primary.csv"
-         confidence="The same two incomes and three children, in every state." %}
-      <p>Ranked against each other, Massachusetts orders the most of the fifty-one at equal time (the
-      chart at the top of this page), and at primary custody only Hawaii orders more:</p>
-      {% include figure.html
-         id="e12"
-         img="/figures/exhibits/E12-fifty-states-lower-earner-primary-one-fact-pattern.png"
-         alt="Horizontal bar chart of the monthly child support order in fifty-one jurisdictions with the children primarily with the lower earner, one set of incomes, Massachusetts highlighted."
-         title="With the lower earner primary, only Hawaii orders more than Massachusetts."
-         deck="Monthly order at one set of incomes, read beside the chart at the top of the page."
-         notes="The same family with the children primarily with the lower earner. Hawaii's design is shared with Delaware and Montana; at this income gap it exhausts the self-support reserve (the income floor a worksheet protects for the payor) differently from an income-shares schedule (the combined-income method most states, including Massachusetts, use). Same states and same colors as E11, so the two can be read side by side."
-         source_script="model/charts/fig5_states.py"
-         csv_href="/figures/working/fig5_states.csv"
-         confidence="The same two incomes and three children, in every state."
-         lazy="false" %}
-    </section>
-    <section class="exhibit-section" id="federal-ceiling">
-      <p class="eyebrow">The federal ceiling</p>
-      <h2>The Massachusetts guidelines can set child support higher than federal law lets the state collect from wages</h2>
-      <p>Federal law caps what can be withheld from a paycheck for support at 60 percent of
-      take-home pay, less for a payor with a second family. With no child care claimed, no
-      income pair on our model grid crosses it. At $100 a week of child care per child, 40
-      percent of three-child, primary-custody income pairs on the grid have an order that takes
-      more than half of take-home pay, and 10.6 percent cross the 60 percent limit itself: <a href="/findings/federal-law/">the federal-law
-      finding</a>.</p>
-      {% include figure.html
-         id="e29"
-         img="/figures/exhibits/E29-orders-over-federal-ceiling-by-child-care.png"
-         alt="Line chart of the share of 1,147 income pairs whose order is above the federal withholding ceiling, as child care claimed rises from $0 to $430 per child per week, for primary custody and for joint custody at equal time."
-         title="The Massachusetts guidelines can set child support higher than federal law lets the state collect from wages."
-         deck="Share of income pairs whose order is above the federal limit on wage withholding, by child care claimed per child per week."
-         notes="Three children. Federal limit on wage withholding, 15 U.S.C. § 1673(b)(2): 60 percent of take-home pay, less for a payor with a second family. With no child care claimed, no income pair on the grid crosses it."
-         source_script="model/ccpa_grid.py"
-         csv_href="/figures/working/fig_ceiling_share.csv"
-         lazy="true" %}
-    </section>
-  </div>
-</div>
-
-<div class="page-shell">
-  <div></div>
-  <div class="content-col">
     <h2 id="findings">Every finding here is checked against the Worksheet&rsquo;s own calculation scripts</h2>
     <p>The five that carry the argument. <a href="/findings/">All of them are worked through on
     the findings page</a>.</p>
-  </div>
-</div>
-
-<div class="numeral-pair" id="hardship-numerals">
-  <div class="numeral">
-    <span class="numeral-value">40</span>
-    <p class="numeral-caption">What the Worksheet&rsquo;s hardship test reports, in percent</p>
-  </div>
-  <span class="numeral-arrow" aria-hidden="true">&rarr;</span>
-  <div class="numeral">
-    <span class="numeral-value">57</span>
-    <p class="numeral-caption">What the order really takes of the payor&rsquo;s take-home pay at that point</p>
   </div>
 </div>
 
@@ -388,12 +101,10 @@ scripts:
     <div class="body">
       <p class="tag">Every income pair, run through the Worksheet</p>
       <h3><a href="/findings/federal-law/">Federal law requires child support to be based on what a parent can actually pay</a></h3>
-      <p>Federal law requires an order based on ability to pay. The Worksheet never computes
-      take-home pay, and with child care claimed it sets orders above the federal withholding
-      ceiling.</p>
+      <p>No federal rule caps the order itself, only what can be withheld from wages. With child care claimed, the guidelines can set orders above that limit.</p>
       <div class="stat">
-        <span class="stat-value">186%</span>
-        <span class="stat-label">of take-home pay: a stress-test figure, three children all claimed at the Guidelines&rsquo; $430-a-week child care maximum, not a typical case</span>
+        <span class="stat-value">10.6%</span>
+        <span class="stat-label">of income pairs above the federal withholding limit, at $100 a week of child care per child</span>
       </div>
     </div>
   </article>
@@ -411,8 +122,7 @@ scripts:
     <div class="body">
       <p class="tag">The same two incomes and three children <span class="interactive-badge">&rarr; sortable table</span></p>
       <h3><a href="/findings/fifty-one-jurisdictions/">Equal parenting time here costs more than primary custody in 48 states</a></h3>
-      <p>Fifty-one jurisdictions, each computed from its own guidelines and checked against its
-      official calculator or worksheet.</p>
+      <p>Massachusetts orders more at equal time than 48 states order when the paying parent has the children 122 of 365 nights (about a third). Every place that costs more to live in orders less at equal time.</p>
       <div class="stat">
         <span class="stat-value">48 states</span>
         <span class="stat-label">charge less for primary custody than Massachusetts charges for equal time</span>
@@ -431,10 +141,9 @@ scripts:
       </a>
     </div>
     <div class="body">
-      <p class="tag">Verified against the form's own scripts <a class="interactive-badge" href="#calculator">&rarr; live tool above</a></p>
+      <p class="tag">Verified against the form's own scripts <a class="interactive-badge" href="/calculator/">&rarr; live tool</a></p>
       <h3><a href="/findings/hardship-test/">The hardship test reads a different income than the order pays from</a></h3>
-      <p>Line 7e exists to catch an order that takes too much. It measures against one income.
-      The order is paid out of another.</p>
+      <p>It measures the order against pre-tax income. When it reports 40 percent, the order takes about 57 percent of take-home pay at the worked example.</p>
       <div class="stat">
         <span class="stat-value">57%</span>
         <span class="stat-label">of net income, the point where the hardship presumption finally kicks in</span>
@@ -455,8 +164,7 @@ scripts:
     <div class="body">
       <p class="tag">Verified against the form's own scripts</p>
       <h3><a href="/findings/child-care/">Child care is split on money the order has already moved to the other parent</a></h3>
-      <p>Base support moves money from one parent to the other. Line 3c then splits the child
-      care on the shares from before it moved.</p>
+      <p>Base support moves money to the other parent. The Worksheet then splits child care on the shares from before the move: 87.7 percent to the paying parent at the worked example.</p>
       <div class="stat">
         <span class="stat-value">88&cent;</span>
         <span class="stat-label">of every child care dollar, funded by the payor</span>
@@ -477,11 +185,10 @@ scripts:
     <div class="body">
       <p class="tag">Verified against the form's own scripts</p>
       <h3><a href="/findings/parenting-time/">At wide income gaps, the credit for equal parenting time is extremely small</a></h3>
-      <p>Going from a third of the nights to half takes 6.9% off the order here. At the
-      same two incomes, Utah cuts it by 55%, Montana and Hawaii by 51%.</p>
+      <p>Half the nights instead of a third cuts the order 6.9 percent here, against 55 percent in Utah, 51 percent in Montana and Hawaii, and 48 percent in Minnesota.</p>
       <div class="stat">
         <span class="stat-value">6.9%</span>
-        <span class="stat-label">what an equal split saves here, against 55% in Utah, 51% in Montana, 51% in Hawaii and 48% in Minnesota</span>
+        <span class="stat-label">how much an equal split cuts the order here, against 55% in Utah, 51% in Montana, 51% in Hawaii and 48% in Minnesota</span>
       </div>
     </div>
   </article>
@@ -493,361 +200,21 @@ scripts:
 <div class="page-shell">
   <div></div>
   <div class="content-col">
-    <p><strong>After 18:</strong> Massachusetts can keep child support running to 23 and pays it to the
-    other parent, even while the child is at college and a parent is paying for it.
-    <a href="/findings/support-after-18/">Read the finding &rarr;</a></p>
+    <p>Also documented: <a href="/findings/support-after-18/">child support to the other parent can run to age 23, even while the child lives at college</a>.</p>
   </div>
 </div>
 
 <div class="page-shell">
   <div></div>
   <div class="content-col">
-    <section id="comparison">
-      <h2>All fifty-one jurisdictions, both custody arrangements</h2>
-      <p>One worked example (three children, $201,000 and $29,640 a year); Massachusetts pinned at
-      the top. &dagger; New York exceeds its $193,000 schedule; the rate above that is discretionary.</p>
+    <p>Every figure comes from a published model checked against the Worksheet&rsquo;s own calculation scripts. <a href="/calculator/">Run your own numbers in the calculator &rarr;</a></p>
+  </div>
+</div>
 
-      <p class="jurisdiction-readout" id="jurisdiction-readout" aria-live="polite">Massachusetts:
-      $4,388/mo equal parenting (rank 1 of 51), $4,714/mo primary custody (rank 2 of 51).</p>
 
-      <div class="table-tools">
-        <div class="table-finder">
-          <label for="jurisdiction-finder">Jump to a jurisdiction</label>
-          <select id="jurisdiction-finder" data-jurisdiction-finder
-                  data-finder-table="fifty-table" data-finder-readout="jurisdiction-readout">
-            <option value="alabama">Alabama</option>
-            <option value="alaska">Alaska</option>
-            <option value="arizona">Arizona</option>
-            <option value="arkansas">Arkansas</option>
-            <option value="california">California</option>
-            <option value="colorado">Colorado</option>
-            <option value="connecticut">Connecticut</option>
-            <option value="delaware">Delaware</option>
-            <option value="district of columbia">District of Columbia</option>
-            <option value="florida">Florida</option>
-            <option value="georgia">Georgia</option>
-            <option value="hawaii">Hawaii</option>
-            <option value="idaho">Idaho</option>
-            <option value="illinois">Illinois</option>
-            <option value="indiana">Indiana</option>
-            <option value="iowa">Iowa</option>
-            <option value="kansas">Kansas</option>
-            <option value="kentucky">Kentucky</option>
-            <option value="louisiana">Louisiana</option>
-            <option value="maine">Maine</option>
-            <option value="maryland">Maryland</option>
-            <option value="massachusetts" selected>Massachusetts</option>
-            <option value="michigan">Michigan</option>
-            <option value="minnesota">Minnesota</option>
-            <option value="mississippi">Mississippi</option>
-            <option value="missouri">Missouri</option>
-            <option value="montana">Montana</option>
-            <option value="nebraska">Nebraska</option>
-            <option value="nevada">Nevada</option>
-            <option value="new hampshire">New Hampshire</option>
-            <option value="new jersey">New Jersey</option>
-            <option value="new mexico">New Mexico</option>
-            <option value="new york">New York</option>
-            <option value="north carolina">North Carolina</option>
-            <option value="north dakota">North Dakota</option>
-            <option value="ohio">Ohio</option>
-            <option value="oklahoma">Oklahoma</option>
-            <option value="oregon">Oregon</option>
-            <option value="pennsylvania">Pennsylvania</option>
-            <option value="rhode island">Rhode Island</option>
-            <option value="south carolina">South Carolina</option>
-            <option value="south dakota">South Dakota</option>
-            <option value="tennessee">Tennessee</option>
-            <option value="texas">Texas</option>
-            <option value="utah">Utah</option>
-            <option value="vermont">Vermont</option>
-            <option value="virginia">Virginia</option>
-            <option value="washington">Washington</option>
-            <option value="west virginia">West Virginia</option>
-            <option value="wisconsin">Wisconsin</option>
-            <option value="wyoming">Wyoming</option>
-          </select>
-        </div>
-
-        <div class="table-filter">
-          <label for="jurisdiction-filter">Filter by jurisdiction</label>
-          <input type="text" id="jurisdiction-filter" data-table-filter="fifty-table" aria-controls="fifty-table">
-        </div>
-      </div>
-
-      <div class="exhibit-table-wrap">
-        <table class="exhibit-table" id="fifty-table" data-sortable>
-          <thead>
-            <tr>
-              <th><button data-sort-key="state" aria-sort="none">Jurisdiction</button></th>
-              <th class="numeric"><button data-sort-key="s1" data-sort-type="number" aria-sort="descending">Order at equal parenting time</button></th>
-              <th class="numeric"><button data-sort-key="s2" data-sort-type="number" aria-sort="none">Order at primary custody</button></th>
-            </tr>
-          </thead>
-          <tbody>
-      <tr class="is-reader-state" data-filter-text="massachusetts">
-        <td>Massachusetts</td>
-        <td class="numeric" data-sort-value="4388.48">$4,388/mo</td>
-        <td class="numeric" data-sort-value="4714.22">$4,714/mo</td>
-      </tr>
-      <tr data-filter-text="new york">
-        <td>New York &dagger;</td>
-        <td class="numeric" data-sort-value="4168.48">$4,168/mo</td>
-        <td class="numeric" data-sort-value="4168.48">$4,168/mo</td>
-      </tr>
-      <tr data-filter-text="new hampshire">
-        <td>New Hampshire</td>
-        <td class="numeric" data-sort-value="3828.23">$3,828/mo</td>
-        <td class="numeric" data-sort-value="3828.23">$3,828/mo</td>
-      </tr>
-      <tr data-filter-text="texas">
-        <td>Texas</td>
-        <td class="numeric" data-sort-value="3510.00">$3,510/mo</td>
-        <td class="numeric" data-sort-value="3510.00">$3,510/mo</td>
-      </tr>
-      <tr data-filter-text="missouri">
-        <td>Missouri</td>
-        <td class="numeric" data-sort-value="3139.00">$3,139/mo</td>
-        <td class="numeric" data-sort-value="3139.00">$3,139/mo</td>
-      </tr>
-      <tr data-filter-text="connecticut">
-        <td>Connecticut</td>
-        <td class="numeric" data-sort-value="3112.20">$3,112/mo</td>
-        <td class="numeric" data-sort-value="3112.20">$3,112/mo</td>
-      </tr>
-      <tr data-filter-text="wisconsin">
-        <td>Wisconsin</td>
-        <td class="numeric" data-sort-value="3105.90">$3,106/mo</td>
-        <td class="numeric" data-sort-value="4491.71">$4,492/mo</td>
-      </tr>
-      <tr data-filter-text="new jersey">
-        <td>New Jersey</td>
-        <td class="numeric" data-sort-value="3015.02">$3,015/mo</td>
-        <td class="numeric" data-sort-value="3015.02">$3,015/mo</td>
-      </tr>
-      <tr data-filter-text="north dakota">
-        <td>North Dakota</td>
-        <td class="numeric" data-sort-value="2950.00">$2,950/mo</td>
-        <td class="numeric" data-sort-value="3217.00">$3,217/mo</td>
-      </tr>
-      <tr data-filter-text="washington">
-        <td>Washington</td>
-        <td class="numeric" data-sort-value="2941.38">$2,941/mo</td>
-        <td class="numeric" data-sort-value="2941.38">$2,941/mo</td>
-      </tr>
-      <tr data-filter-text="maine">
-        <td>Maine</td>
-        <td class="numeric" data-sort-value="2899.02">$2,899/mo</td>
-        <td class="numeric" data-sort-value="2899.02">$2,899/mo</td>
-      </tr>
-      <tr data-filter-text="hawaii">
-        <td>Hawaii</td>
-        <td class="numeric" data-sort-value="2865.00">$2,865/mo</td>
-        <td class="numeric" data-sort-value="5860.00">$5,860/mo</td>
-      </tr>
-      <tr data-filter-text="colorado">
-        <td>Colorado</td>
-        <td class="numeric" data-sort-value="2753.00">$2,753/mo</td>
-        <td class="numeric" data-sort-value="3190.97">$3,191/mo</td>
-      </tr>
-      <tr data-filter-text="rhode island">
-        <td>Rhode Island</td>
-        <td class="numeric" data-sort-value="2684.45">$2,684/mo</td>
-        <td class="numeric" data-sort-value="3123.22">$3,123/mo</td>
-      </tr>
-      <tr data-filter-text="ohio">
-        <td>Ohio</td>
-        <td class="numeric" data-sort-value="2553.74">$2,554/mo</td>
-        <td class="numeric" data-sort-value="2553.74">$2,554/mo</td>
-      </tr>
-      <tr data-filter-text="california">
-        <td>California</td>
-        <td class="numeric" data-sort-value="2459.18">$2,459/mo</td>
-        <td class="numeric" data-sort-value="3466.95">$3,467/mo</td>
-      </tr>
-      <tr data-filter-text="pennsylvania">
-        <td>Pennsylvania</td>
-        <td class="numeric" data-sort-value="2409.90">$2,410/mo</td>
-        <td class="numeric" data-sort-value="3129.50">$3,130/mo</td>
-      </tr>
-      <tr data-filter-text="kansas">
-        <td>Kansas</td>
-        <td class="numeric" data-sort-value="2397.31">$2,397/mo</td>
-        <td class="numeric" data-sort-value="3938.71">$3,939/mo</td>
-      </tr>
-      <tr data-filter-text="alaska">
-        <td>Alaska</td>
-        <td class="numeric" data-sort-value="2367.95">$2,368/mo</td>
-        <td class="numeric" data-sort-value="3462.88">$3,463/mo</td>
-      </tr>
-      <tr data-filter-text="maryland">
-        <td>Maryland</td>
-        <td class="numeric" data-sort-value="2309.54">$2,310/mo</td>
-        <td class="numeric" data-sort-value="3295.11">$3,295/mo</td>
-      </tr>
-      <tr data-filter-text="indiana">
-        <td>Indiana</td>
-        <td class="numeric" data-sort-value="2283.25">$2,283/mo</td>
-        <td class="numeric" data-sort-value="2548.03">$2,548/mo</td>
-      </tr>
-      <tr data-filter-text="delaware">
-        <td>Delaware</td>
-        <td class="numeric" data-sort-value="2281.35">$2,281/mo</td>
-        <td class="numeric" data-sort-value="3990.73">$3,991/mo</td>
-      </tr>
-      <tr data-filter-text="district of columbia">
-        <td>District of Columbia</td>
-        <td class="numeric" data-sort-value="2244.61">$2,245/mo</td>
-        <td class="numeric" data-sort-value="3461.72">$3,462/mo</td>
-      </tr>
-      <tr data-filter-text="louisiana">
-        <td>Louisiana</td>
-        <td class="numeric" data-sort-value="2126.55">$2,127/mo</td>
-        <td class="numeric" data-sort-value="3269.06">$3,269/mo</td>
-      </tr>
-      <tr data-filter-text="mississippi">
-        <td>Mississippi</td>
-        <td class="numeric" data-sort-value="2110.76">$2,111/mo</td>
-        <td class="numeric" data-sort-value="2609.85">$2,610/mo</td>
-      </tr>
-      <tr data-filter-text="arkansas">
-        <td>Arkansas</td>
-        <td class="numeric" data-sort-value="2016.00">$2,016/mo</td>
-        <td class="numeric" data-sort-value="2348.00">$2,348/mo</td>
-      </tr>
-      <tr data-filter-text="north carolina">
-        <td>North Carolina</td>
-        <td class="numeric" data-sort-value="1983.80">$1,984/mo</td>
-        <td class="numeric" data-sort-value="3034.98">$3,035/mo</td>
-      </tr>
-      <tr data-filter-text="illinois">
-        <td>Illinois</td>
-        <td class="numeric" data-sort-value="1974.82">$1,975/mo</td>
-        <td class="numeric" data-sort-value="3131.27">$3,131/mo</td>
-      </tr>
-      <tr data-filter-text="wyoming">
-        <td>Wyoming</td>
-        <td class="numeric" data-sort-value="1896.36">$1,896/mo</td>
-        <td class="numeric" data-sort-value="2789.92">$2,790/mo</td>
-      </tr>
-      <tr data-filter-text="virginia">
-        <td>Virginia</td>
-        <td class="numeric" data-sort-value="1878.74">$1,879/mo</td>
-        <td class="numeric" data-sort-value="2672.09">$2,672/mo</td>
-      </tr>
-      <tr data-filter-text="iowa">
-        <td>Iowa</td>
-        <td class="numeric" data-sort-value="1878.27">$1,878/mo</td>
-        <td class="numeric" data-sort-value="3018.16">$3,018/mo</td>
-      </tr>
-      <tr data-filter-text="south dakota">
-        <td>South Dakota</td>
-        <td class="numeric" data-sort-value="1875.99">$1,876/mo</td>
-        <td class="numeric" data-sort-value="2973.49">$2,973/mo</td>
-      </tr>
-      <tr data-filter-text="alabama">
-        <td>Alabama</td>
-        <td class="numeric" data-sort-value="1846.00">$1,846/mo</td>
-        <td class="numeric" data-sort-value="2836.00">$2,836/mo</td>
-      </tr>
-      <tr data-filter-text="nevada">
-        <td>Nevada</td>
-        <td class="numeric" data-sort-value="1842.80">$1,843/mo</td>
-        <td class="numeric" data-sort-value="2485.00">$2,485/mo</td>
-      </tr>
-      <tr data-filter-text="tennessee">
-        <td>Tennessee</td>
-        <td class="numeric" data-sort-value="1832.55">$1,833/mo</td>
-        <td class="numeric" data-sort-value="2031.17">$2,031/mo</td>
-      </tr>
-      <tr data-filter-text="south carolina">
-        <td>South Carolina</td>
-        <td class="numeric" data-sort-value="1832.22">$1,832/mo</td>
-        <td class="numeric" data-sort-value="2669.21">$2,669/mo</td>
-      </tr>
-      <tr data-filter-text="west virginia">
-        <td>West Virginia</td>
-        <td class="numeric" data-sort-value="1824.89">$1,825/mo</td>
-        <td class="numeric" data-sort-value="2619.45">$2,619/mo</td>
-      </tr>
-      <tr data-filter-text="new mexico">
-        <td>New Mexico</td>
-        <td class="numeric" data-sort-value="1823.64">$1,824/mo</td>
-        <td class="numeric" data-sort-value="2795.32">$2,795/mo</td>
-      </tr>
-      <tr data-filter-text="idaho">
-        <td>Idaho</td>
-        <td class="numeric" data-sort-value="1794.22">$1,794/mo</td>
-        <td class="numeric" data-sort-value="2549.85">$2,550/mo</td>
-      </tr>
-      <tr data-filter-text="florida">
-        <td>Florida</td>
-        <td class="numeric" data-sort-value="1774.03">$1,774/mo</td>
-        <td class="numeric" data-sort-value="2581.22">$2,581/mo</td>
-      </tr>
-      <tr data-filter-text="vermont">
-        <td>Vermont</td>
-        <td class="numeric" data-sort-value="1686.42">$1,686/mo</td>
-        <td class="numeric" data-sort-value="2594.42">$2,594/mo</td>
-      </tr>
-      <tr data-filter-text="nebraska">
-        <td>Nebraska</td>
-        <td class="numeric" data-sort-value="1553.49">$1,553/mo</td>
-        <td class="numeric" data-sort-value="2510.02">$2,510/mo</td>
-      </tr>
-      <tr data-filter-text="montana">
-        <td>Montana</td>
-        <td class="numeric" data-sort-value="1524.62">$1,525/mo</td>
-        <td class="numeric" data-sort-value="3127.72">$3,128/mo</td>
-      </tr>
-      <tr data-filter-text="michigan">
-        <td>Michigan</td>
-        <td class="numeric" data-sort-value="1435.36">$1,435/mo</td>
-        <td class="numeric" data-sort-value="2817.36">$2,817/mo</td>
-      </tr>
-      <tr data-filter-text="arizona">
-        <td>Arizona</td>
-        <td class="numeric" data-sort-value="1410.03">$1,410/mo</td>
-        <td class="numeric" data-sort-value="2390.73">$2,391/mo</td>
-      </tr>
-      <tr data-filter-text="oklahoma">
-        <td>Oklahoma</td>
-        <td class="numeric" data-sort-value="1385.10">$1,385/mo</td>
-        <td class="numeric" data-sort-value="2109.46">$2,109/mo</td>
-      </tr>
-      <tr data-filter-text="georgia">
-        <td>Georgia</td>
-        <td class="numeric" data-sort-value="1351.11">$1,351/mo</td>
-        <td class="numeric" data-sort-value="2524.03">$2,524/mo</td>
-      </tr>
-      <tr data-filter-text="minnesota">
-        <td>Minnesota</td>
-        <td class="numeric" data-sort-value="1174.51">$1,175/mo</td>
-        <td class="numeric" data-sort-value="2271.10">$2,271/mo</td>
-      </tr>
-      <tr data-filter-text="kentucky">
-        <td>Kentucky</td>
-        <td class="numeric" data-sort-value="1087.79">$1,088/mo</td>
-        <td class="numeric" data-sort-value="1871.67">$1,872/mo</td>
-      </tr>
-      <tr data-filter-text="oregon">
-        <td>Oregon</td>
-        <td class="numeric" data-sort-value="1071.55">$1,072/mo</td>
-        <td class="numeric" data-sort-value="1771.64">$1,772/mo</td>
-      </tr>
-      <tr data-filter-text="utah">
-        <td>Utah</td>
-        <td class="numeric" data-sort-value="1036.65">$1,037/mo</td>
-        <td class="numeric" data-sort-value="2311.00">$2,311/mo</td>
-      </tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="tool-method">Data: <a href="/figures/working/fig5_states.csv"><code>fig5_states.csv</code></a>,
-      New York's cap from <a href="/figures/working/fig9_schedule_ceilings.csv"><code>fig9_schedule_ceilings.csv</code></a>
-      &middot; <a href="/findings/fifty-one-jurisdictions/">full method</a>.</p>
-    </section>
-
+<div class="page-shell">
+  <div></div>
+  <div class="content-col">
     <section class="check-yourself" id="check-it-yourself">
       <h2>Check it yourself</h2>
       <ul>

@@ -5,7 +5,7 @@ permalink: /findings/cost-of-living/
 description: >-
   Six places cost more to live in than Massachusetts, and every one of them orders less child
   support at equal parenting time for the same family. Massachusetts at equal time charges more
-  than five of the six charge when one parent has the children full time.
+  than five of the six charge when the paying parent has the children 122 of 365 nights (about a third, and the other parent about two-thirds).
 disclosure:
   - >-
     I pay child support in Massachusetts myself, so I have a stake in the outcome. Every order on
@@ -37,7 +37,7 @@ sections:
 
 <p class="lede">While Massachusetts is an expensive state, six places cost more to live in, and
 every one of them orders less child support for the same family at equal parenting time. Five of
-the six order less even when one parent has the children full time.</p>
+the six order less even when the paying parent has the children only 122 of 365 nights (about a third, and the other parent about two-thirds).</p>
 </section>
 
 <div class="numeral-pair numeral-pair--solo">
@@ -65,7 +65,7 @@ U.S. average is 100. Massachusetts scores 105.8. California, Hawaii, the Distric
 Jersey, New York and Washington all score higher, and at equal parenting time every one of them
 orders less than Massachusetts for the same family.
 
-| Place | Cost of living | Equal time, per month | Primary custody, per month |
+| Place | Cost of living | Equal time, per month | Primary custody (122 of 365 nights), per month |
 |---|---:|---:|---:|
 | California | 110.7 | $2,459 | $3,467 |
 | Hawaii | 110.0 | $2,865 | $5,860 |
@@ -94,8 +94,9 @@ orders less than Massachusetts for the same family.
 
 The gap is widest where it matters most. Massachusetts orders $4,388 a month when the parents
 split the time equally. California, the District of Columbia, New Jersey, New York and Washington
-all order less than that even when the other parent has the children full time. One fact runs
-against this: at primary custody Hawaii orders $5,860, more than Massachusetts's $4,714, and it is
+all order less than that even when the paying parent has the children only 122 of 365 nights,
+about a third of the year, and the other parent about two-thirds. One fact runs
+against this: at 122 nights Hawaii orders $5,860, more than Massachusetts's $4,714, and it is
 the only costlier place that does.
 
 </section>

@@ -29,6 +29,9 @@ description: Every page here, with a one-line purpose for each.
   <li class="doc-item"><span class="doc-title"><a href="/findings/fifty-one-jurisdictions/">Fifty-one jurisdictions</a></span>
     <span class="doc-context">The same family's order under every state's guidelines, with
       Massachusetts first at equal parenting time.</span></li>
+  <li class="doc-item"><span class="doc-title"><a href="/calculator/">Calculator</a></span>
+    <span class="doc-context">Run any two incomes through the Worksheet and see the order, the share of
+      take-home pay it takes and what the hardship test reports.</span></li>
   <li class="doc-item"><span class="doc-title"><a href="/recommendations/">Recommendations</a></span>
     <span class="doc-context">What federal law should require of every state, then the twelve
       changes the Massachusetts Worksheet needs.</span></li>

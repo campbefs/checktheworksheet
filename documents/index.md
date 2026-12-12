@@ -12,6 +12,12 @@ its figures are computed by [the model](/the-model/), not read off either PDF.
 
 <ul class="doc-list">
   <li class="doc-item">
+    <span class="doc-title">Proposed language and full recommendations</span>
+    <span class="confidence-tag">Long form of The fix</span>
+    <span class="doc-context">The full recommendations, with the proposed wording line by line.
+      <a href="/documents/proposed-language/">Read the page</a></span>
+  </li>
+  <li class="doc-item">
     <span class="doc-title">Comments to the Chief Justice on the 2025 Child Support Guidelines, with exhibits and attachments</span>
     <span class="confidence-tag">Comments to the Trial Court, current</span>
     <span class="doc-context">The comments as they go to the Chief Justice of the Trial Court: the

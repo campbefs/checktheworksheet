@@ -56,7 +56,7 @@ executes it and diffs it against the model on six scenarios (`model/runs/officia
 | Folder | What |
 |---|---|
 | `model/` | `worksheet.py` (CJ-D 304), `guidelines.py` (Tables A and B), `net_position.py` (TY2026 federal + MA tax), `box1_fix.py`, `childcare_post_transfer.py`, `marginal_retention.py`, tests, the XFA harness |
-| `model/states/` | The fifty-state engine: one module per state and DC, each citing the guideline text it implements; `test_golden.py` checks each against the fixture notes in `data/fifty-state/`. `model/compare.py` ranks every state at any incomes (`--payor 201000 --recip 29640 --nights 182`) |
+| `model/states/` | The fifty-state engine: one module per state and DC, each citing the guideline text it implements; `test_golden.py` checks each against the fixture notes in `data/fifty-state/`. `model/compare.py` ranks every state at any incomes (`--payor 201000 --recip 29640 --nights 182 --payor-premium 43 --recip-premium 33`, which gives New York $4,168.48; without the premiums New York prints $4,067.61) |
 | `data/state-tables/` | The schedules and tax tables the state modules read, transcribed from each state's own documents |
 | `model/runs/` | Printed output of each script on the date named |
 | `data/fifty-state/` | The fifty-one-jurisdiction rows (`engine-51`, and the earlier `tier-50` record), the credit-at-122-overnights tally, the schedule ceilings |
