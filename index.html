@@ -16,45 +16,43 @@ disclosure:
 
 
 <section class="hero">
-  <div class="hero-grid">
-    <div class="hero-text">
-      <p class="eyebrow">The Massachusetts Child Support Guidelines, checked against federal law and the form&rsquo;s own code</p>
-      <h1>Massachusetts has the highest child support in the nation for joint custody.</h1>
-      <p class="hero-subtitle">The state&rsquo;s guidelines can set child support higher than federal law lets the state collect from wages.</p>
-      <p class="lede">Federal law requires every child support order to rest on the parent&rsquo;s ability to pay. The Massachusetts Worksheet never computes what a parent keeps after tax.</p>
-      <p class="caveat" style="margin-top:0.6em">I do not believe the Massachusetts guidelines comply with federal law. No court has ruled on it, and Massachusetts has never been asked whether its guidelines meet that standard.</p>
-      <p class="lede" style="margin-top:0.9em">For the same family in every state ($201,000 and $29,640 a year, three children, equal parenting time, health premiums included), Massachusetts orders $4,388 a month. The median of the other 50 states is $2,000. Massachusetts orders more for joint custody than 48 states order when the paying parent has the children 122 of 365 nights (about a third).</p>
-      <div class="stat-callout">
-        <div class="stat-row">
-          <div class="stat-item">
-            <span class="stat-value">40% &rarr; 57%</span>
-            <span class="stat-label">The hardship test reports 40 percent when the order takes about 57 percent of take-home pay at the worked example.</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-value">10.6%</span>
-            <span class="stat-label">of income pairs produce an order above the federal limit on wage withholding (60 percent of take-home pay). The hardship test flags them, but it lowers nothing unless the parent raises it and a judge agrees.</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-value">6.9%</span>
-            <span class="stat-label">Going from a third of the nights to half cuts the Massachusetts order 6.9 percent. Utah cuts it 55 percent.</span>
-          </div>
+  <div class="hero-text">
+    <h1>Massachusetts has the highest child support in the nation for joint custody.</h1>
+    <p class="hero-subtitle">The state&rsquo;s guidelines can set child support higher than federal law lets the state collect from wages.</p>
+  </div>
+  <div class="hero-visual hero-visual-wide">
+    {% include figure.html
+       id="e11-top"
+       img="/figures/exhibits/E34-ma-highest-at-equal-time-top-ten.png"
+       alt="Horizontal bar chart of the monthly child support order at equal parenting time for the ten highest states and the median of all other states, Massachusetts highest at $4,388 against a median of $2,000."
+       title="At equal parenting time, Massachusetts orders the most of the fifty states."
+       deck="Monthly order, the same family in every state: $4,388 here, $2,000 at the median of the other 50."
+       notes="The family: $201,000 and $29,640 a year, three children, equal parenting time, health premiums included, no child care. Massachusetts also orders more at equal time than 48 states order when the paying parent has the children 122 of 365 nights (about a third). Each state's amount comes from its own guidelines, computed by a module checked against that state's official calculator or worksheet. One worked example; the full ranking is on the fifty-one-jurisdictions page."
+       source_script="model/charts/fig5_states.py"
+       csv_href="/figures/working/fig5_states.csv"
+       lazy="false" %}
+  </div>
+  <div class="hero-text">
+    <p class="lede">Federal law requires every order to rest on the parent&rsquo;s ability to pay. The Massachusetts Worksheet never computes pay after tax.</p>
+    <p class="caveat" style="margin-top:0.6em">I do not believe the guidelines comply with federal law. No court has ruled on it, and Massachusetts has never been asked whether its guidelines meet that standard.</p>
+    <div class="stat-callout">
+      <div class="stat-row">
+        <div class="stat-item">
+          <span class="stat-value">40% &rarr; 57%</span>
+          <span class="stat-label">what the hardship test reports, against the real share of take-home pay</span>
         </div>
-        <p class="stat-note">10.6%: three children, primary custody, $100 a week of child care per child, on a model grid of income pairs.</p>
+        <div class="stat-item">
+          <span class="stat-value">10.6%</span>
+          <span class="stat-label">of income pairs get an order above the federal wage-withholding limit</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value">6.9%</span>
+          <span class="stat-label">cut for equal parenting time here, against 55% in Utah</span>
+        </div>
       </div>
-      <p class="confidence-tag"><a href="/findings/federal-law/">Read the federal-law finding &rarr;</a></p>
+      <p class="stat-note">At the worked example. 10.6%: three children, primary custody, $100 a week of child care per child, limit 60 percent of take-home pay. The hardship test flags those orders but lowers nothing unless the parent raises it and a judge agrees.</p>
     </div>
-    <div class="hero-visual">
-      {% include figure.html
-         id="e11-top"
-         img="/figures/exhibits/E34-ma-highest-at-equal-time-top-ten.png"
-         alt="Horizontal bar chart of the monthly child support order at equal parenting time for the ten highest states and the median of all other states, Massachusetts highest at $4,388 against a median of $2,000."
-         title="At equal parenting time, Massachusetts orders the most of the fifty states."
-         deck="Monthly order, the same two incomes and three children in every state."
-         notes="$201,000 and $29,640 a year, three children, equal parenting time, no child care. Each state's amount comes from its own guidelines, computed by a module checked against that state's official calculator or worksheet. One worked example; the full ranking is on the fifty-one-jurisdictions page."
-         source_script="model/charts/fig5_states.py"
-         csv_href="/figures/working/fig5_states.csv"
-         lazy="false" %}
-    </div>
+    <p class="confidence-tag"><a href="/findings/federal-law/">Read the federal-law finding &rarr;</a></p>
   </div>
 </section>
 
