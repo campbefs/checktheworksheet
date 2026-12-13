@@ -149,16 +149,16 @@ threshold. Massachusetts is not on either list.
 
 <section id="ask" markdown="1">
 
-## Federal law should cap every joint-custody order at what the cross-credit produces
+## Every state should use the cross-credit for joint custody, and federal law should require it
 
-The federal rule that governs child support guidelines, 45 C.F.R. § 302.56, says nothing about
-parenting time. So each state decides, and Massachusetts removed its parenting-time adjustment in
-2017 and brought it back as a deviation in 2025. The petition to the Department of Health and Human Services asks for three
-things. No state could order more for joint custody, meaning each parent has the children at least a
-third of the time, than the cross-credit at the standard 50% produces. A state could keep its own
-method so long as it stays under that line. Every order would be capped at 40%
-of ability to pay. While the Department reviews the method, a joint-custody order would be capped
-at 30%. The comments to the Chief Justice ask Massachusetts to adopt the same formula now.
+I believe every state should adopt the cross-credit formula for joint custody, meaning each parent
+has the children at least a third of the time. The federal rule that governs child support
+guidelines, 45 C.F.R. § 302.56, says nothing about parenting time. So each state decides, and
+Massachusetts removed its parenting-time adjustment in 2017 and brought it back as a deviation in
+2025. The petition to the Department of Health and Human Services asks it to require the
+cross-credit in every state for joint custody, to cap every order at 40% of ability to pay, and to
+cap a joint-custody order at 30% until a state adopts the formula. The comments to the Chief
+Justice ask Massachusetts to adopt the same formula now.
 
 The petition weights the formula by each parent's share of the time, as the states that use it
 do. Crossing a third of the time then moves the order only a little, and no single night is worth

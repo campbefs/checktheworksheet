@@ -54,7 +54,7 @@ wages, but it sets no cap on the order itself.
 
 ## 3. In joint custody, use the cross-credit formula, weighted by each parent's actual time
 
-Eighteen states and the District of Columbia already use the cross-credit formula. Each parent's
+Eighteen states and the District of Columbia already use the cross-credit formula, and I believe every state should. Each parent's
 share of the time sets the amount, so no single night decides it. The Massachusetts Worksheet has
 no line that measures time. At this site's worked example, going from a third of the time to half
 lowers the order by 6.9%.
