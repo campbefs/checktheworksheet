@@ -3,13 +3,13 @@ layout: page
 title: The fix
 permalink: /recommendations/
 description: >-
-  Four changes to how child support is set, and one way to get relief now. Each comes with the
+  Five changes to how child support is set, and one way to get relief now. Most come with the
   one chart that shows the problem it fixes.
 ---
 
-# The fix: four changes, and relief now for parents whose orders exceed the caps
+# The fix: five changes, and relief now for parents whose orders exceed the caps
 
-The Massachusetts Worksheet never works out what a parent has left after tax. Four changes would
+The Massachusetts Worksheet never works out what a parent has left after tax. Five changes would
 fix that. Each one is below with the one chart that shows the problem. Every chart uses the same
 worked example as the rest of this site: a payor at $201,000 a year, the other parent at $29,640,
 three children.
@@ -76,6 +76,16 @@ board and still owe support to the other parent for the same months. Federal law
 which support ends and no rule on who receives it, so this is a change for states to make. There
 is no chart for this one: it is a rule, not an arithmetic gap. The finding is
 [After a child turns 18](/findings/support-after-18/).
+
+## 5. Make child support deductible for the parent who pays it and taxable to the parent who receives it
+
+Today an order is set on pay before tax, paid out of pay after tax, and received tax-free. Alimony
+was treated the other way until 2019: deductible for the parent who paid it and taxable to the
+parent who received it. The 2017 federal tax law ended that for agreements signed after 2018.
+Child support should get the treatment alimony had. When the parent who receives support pays tax
+at a lower rate than the parent who pays it, the two households together keep more of the same
+money. States would then re-base their schedules to match. Only Congress can make this change for
+federal income tax, and Massachusetts can make it for its own. There is no chart for this one.
 
 ## And relief now
 
