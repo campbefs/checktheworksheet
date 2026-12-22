@@ -15,7 +15,7 @@ money. Three changes would fix that.
 
 Take a parent of three who earns $60,000. The other parent earns $30,000 and has the children most of the
 time. With $300 a week in child care, the order is $602 a week out of $916 in take-home pay. The parent
-is left with $314.
+is left with $314. The other home, with the three children, has about $783 after paying for child care, before any tax credits.
 
 The charts below use the site's other family, where the gap in income is wide: $201,000 and $29,640 a
 year, three children.
@@ -25,7 +25,7 @@ The full proposed wording, line by line, is on the page
 
 ## 1. In joint custody, use the cross-credit formula, weighted by each parent's actual time
 
-Eighteen states and the District of Columbia already use the cross-credit formula, and I believe every state should. Each parent's
+Eighteen states and the District of Columbia already use the cross-credit formula. Each parent's
 share of the time sets the amount, so no single night decides it. The Massachusetts Worksheet has
 no line that measures time. At this site's worked example, going from a third of the time to half
 lowers the order by 6.9%. Until a state adopts the formula, no joint custody order should take more
@@ -77,15 +77,10 @@ wages, but it sets no cap on the order itself.
    csv_href="/figures/working/fig_ceiling_grid.csv"
    lazy="false" %}
 
-### Make child support deductible for the parent who pays it and taxable to the parent who receives it
+### Calculate support on take-home pay
 
-Today an order is set on pay before tax, paid out of pay after tax, and received tax-free. Alimony
-was treated the other way until 2019: deductible for the parent who paid it and taxable to the
-parent who received it. The 2017 federal tax law ended that for agreements signed after 2018.
-Child support should get the treatment alimony had. When the parent who receives support pays tax
-at a lower rate than the parent who pays it, the two households together keep more of the same
-money. States would then re-base their schedules to match. Only Congress can make this change for
-federal income tax, and Massachusetts can make it for its own.
+Today the order is set on pay before tax and paid out of pay after tax. The state should calculate
+support from what each parent takes home.
 
 ## 3. Split child care by what each parent has after the base order
 

@@ -14,10 +14,12 @@ Health and Human Services, and Congress.
 
 Massachusetts can order a parent to pay more child support than federal law lets the state take from a paycheck. The state sets the amount on pay before tax and never works out what the parent takes home. Federal rules say an order must be based on the parent's ability to pay, and we do not believe the Massachusetts guidelines meet that standard. No court or federal agency has ruled on it.
 
-We ask for three changes:
+This petition was started by a Massachusetts parent who pays child support and works as a data scientist. The numbers come from the state's own worksheet, and the code is public.
+
+Both homes need enough to raise the children. We ask for three changes:
 
 1. **Joint custody.** Credit each parent for the time the children are with them. Eighteen states and the District of Columbia already have a formula that does this.
-2. **Tax.** Run the state's hardship test on take-home pay. In Congress, make child support deductible for the parent who pays it and taxable to the parent who receives it, as alimony was for divorces finalized before 2019.
+2. **Take-home pay.** Calculate support, and run the state's hardship test, on pay after tax instead of pay before tax.
 3. **Child care.** Split it by what each parent has after the order.
 
 We also ask that every parent whose order was set under these guidelines be allowed to apply for relief now.
@@ -30,9 +32,11 @@ We also ask that every parent whose order was set under these guidelines be allo
   <ul>
     <li>Take a parent of three who earns $60,000. The other parent earns $30,000 and has the children most of the
       time. With $300 a week in child care, the order is $602 of the $916 a week that parent takes home.
-      That is 66 percent, and federal law stops paycheck withholding at 60 percent.
+      That is 66 percent, and federal law stops paycheck withholding at 60 percent. The paying parent has $314 a week left.
+      The other home, with the three children, has about $783 after paying for child care, before any tax credits.
       <a href="{{ '/findings/federal-law/' | relative_url }}">See the finding &rarr;</a></li>
-    <li>When one parent earns most of the money, equal parenting time barely changes the order.
+    <li>When one parent earns most of the money, equal parenting time barely changes the order. For parents earning
+      $201,000 and $29,640, Massachusetts orders $4,388 a month at equal time. The median of the other states is about $2,000.
       <a href="{{ '/findings/parenting-time/' | relative_url }}">See the finding &rarr;</a></li>
     <li>The state's hardship test measures pay before tax, so it misses orders that take over 40 percent of
       take-home pay. <a href="{{ '/findings/hardship-test/' | relative_url }}">See the finding &rarr;</a></li>
