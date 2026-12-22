@@ -215,7 +215,7 @@ District of Columbia at 35 percent of adjusted gross income with child care incl
 Parents paying orders set under the current Guidelines should be able to ask for an immediate
 reduction to what the corrected rule allows, without showing any other change in circumstances.
 Today an order can only be reviewed back to the Guidelines, 42 U.S.C. § 666(a)(10), which, if Massachusetts's guidelines do not rest on ability to pay the way federal law requires, is no review at all. The full list of changes is on the
-[recommendations page](/recommendations/#federal).
+[recommendations page](/recommendations/).
 
 </section>
 

@@ -10,7 +10,7 @@ permalink: /petition/
 # Sign the petition to fix the Massachusetts child support guidelines
 
 To the Chief Justice of the Trial Court, the Governor of Massachusetts, and the U.S. Department of
-Health and Human Services. Massachusetts can order a parent to pay more child support than federal law lets the state take from a paycheck. The state sets the amount on pay before tax and never works out what the parent takes home. Federal law says an order must be based on the parent's ability to pay, and we do not believe the Massachusetts guidelines meet that standard. No court or federal agency has ruled on it. We ask that they be corrected now, and that every parent whose order was set under them be allowed to apply for immediate relief. We also ask that support for a child over 18 go to the child or the college instead of the other parent, even while the child is away at college. We also ask Congress to make child support deductible for the parent who pays it and taxable to the parent who receives it, as alimony was for divorces finalized before 2019.
+Health and Human Services. Massachusetts can order a parent to pay more child support than federal law lets the state take from a paycheck. The state sets the amount on pay before tax and never works out what the parent takes home. Federal law says an order must be based on the parent's ability to pay, and we do not believe the Massachusetts guidelines meet that standard. No court or federal agency has ruled on it. We ask that they be corrected now, and that every parent whose order was set under them be allowed to apply for immediate relief. We ask for three changes. First, in joint custody, credit each parent for the time the children are with them, using the formula 18 states and the District of Columbia already use. Second, run the hardship test on take-home pay, and have Congress make child support deductible for the parent who pays it and taxable to the parent who receives it, as alimony was for divorces finalized before 2019. Third, split child care by what each parent has after the order.
 
 {% if site.petition_endpoint != "" %}
 <div class="petition-layout" markdown="0">
@@ -27,9 +27,8 @@ Health and Human Services. Massachusetts can order a parent to pay more child su
       <a href="{{ '/findings/federal-law/' | relative_url }}">See the finding &rarr;</a></li>
     <li>The Worksheet never computes what a parent keeps after tax.
       <a href="{{ '/findings/federal-law/' | relative_url }}">See the finding &rarr;</a></li>
-    <li>After a child turns 18, support can run to 23 and goes to the other parent, even while the
-      child is at college and a parent is paying for it.
-      <a href="{{ '/findings/support-after-18/' | relative_url }}">See the finding &rarr;</a></li>
+    <li>Child care is split on each parent's income before the order moves money to the other parent.
+      <a href="{{ '/findings/child-care/' | relative_url }}">See the finding &rarr;</a></li>
   </ul>
 </aside>
 

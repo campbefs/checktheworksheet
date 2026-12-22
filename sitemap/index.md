@@ -33,8 +33,8 @@ description: Every page here, with a one-line purpose for each.
     <span class="doc-context">Run any two incomes through the Worksheet and see the order, the share of
       take-home pay it takes and what the hardship test reports.</span></li>
   <li class="doc-item"><span class="doc-title"><a href="/recommendations/">Recommendations</a></span>
-    <span class="doc-context">What federal law should require of every state, then the twelve
-      changes the Massachusetts Worksheet needs.</span></li>
+    <span class="doc-context">Three changes, on joint custody, tax and child care, with the charts
+      that show why.</span></li>
   <li class="doc-item"><span class="doc-title"><a href="/exhibits/">Exhibits</a></span>
     <span class="doc-context">Every chart on the site, starting with the income pairs against the
       federal limit on wage withholding (E29-E31), CSV linked beside each.</span></li>
