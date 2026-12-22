@@ -74,8 +74,8 @@ generalizes to nothing beyond it.</p>
 
 Each state's amount comes from its own guidelines: one module per state computes it, and every module was checked against that state's official calculator or, where the calculator is not open to the public, a worksheet filled in by hand from the state's own statute. All fifty-one
 pass. Georgia's online calculator needs an account, so Georgia was checked on its statutory worksheet.
-Colorado was worked by hand from its statute, and its 2026 worksheet can be read two ways. The tables
-use the higher reading. The lower one gives $1,427 at equal time and $2,392 at primary custody, moves
+Colorado was worked by hand from its 2026 statute, under which the parent who owes more pays the
+difference between the two amounts. A 2023 commission example reads it lower. That reading gives $1,427 at equal time and $2,392 at primary custody, moves
 the equal-time median from $2,000 to $1,979, and does not change where Massachusetts ranks.
 
 New York is shown at its income cap: its schedule stops at $193,000 of combined income, and a New
