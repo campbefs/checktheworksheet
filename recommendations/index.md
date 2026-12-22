@@ -3,21 +3,42 @@ layout: page
 title: The fix
 permalink: /recommendations/
 description: >-
-  Five changes to how child support is set, and one way to get relief now. Most come with the
-  one chart that shows the problem it fixes.
+  Three changes to how child support is set, and one way to get relief now, with the charts that
+  show the problem each one fixes.
 ---
 
-# The fix: five changes, and relief now for parents whose orders exceed the caps
+# The fix: three changes, and relief now for parents whose orders exceed the caps
 
-The Massachusetts Worksheet never works out what a parent has left after tax. Five changes would
-fix that. Each one is below with the one chart that shows the problem. Every chart uses the same
+Massachusetts gives almost no credit for joint custody when one parent earns most of the money, never
+works out what a parent has left after tax, and splits child care as if the order had not moved any
+money. Three changes would fix that. Every chart uses the same
 worked example as the rest of this site: a payor at $201,000 a year, the other parent at $29,640,
 three children.
 
 The full proposed wording, line by line, is on the page
 [Proposed language and full recommendations](/documents/proposed-language/).
 
-## 1. Work out net pay on every worksheet, and run every percentage test on it
+## 1. In joint custody, use the cross-credit formula, weighted by each parent's actual time
+
+Eighteen states and the District of Columbia already use the cross-credit formula, and I believe every state should. Each parent's
+share of the time sets the amount, so no single night decides it. The Massachusetts Worksheet has
+no line that measures time. At this site's worked example, going from a third of the time to half
+lowers the order by 6.9%. Until a state adopts the formula, no joint custody order should take more
+than 30% of ability to pay.
+
+{% include figure.html
+   id="e08"
+   img="/figures/exhibits/E08-credit-shrinks-as-gap-widens-3-children.png"
+   alt="Line chart of the Box 1 order's percentage reduction from the primary-custody order, across the payor's share of combined income, for the current Worksheet and two redlined variants, three children."
+   title="The Worksheet's equal-time credit collapses as the income gap widens."
+   deck="The discount for equal time, against the primary-custody order, falls from about 75 percent at a 57 percent payor income share to 7 percent at 88 percent and 1 percent at 96 percent, because no parenting-time quantity enters any line."
+   notes="Variant B, the cross-credit design 18 states and DC use at a 1.5 duplication factor, raises the discount to 35.5 percent and stops it collapsing."
+   source_script="model/box1_fix.py · model/charts/fig3_credit.py"
+   csv_href="/figures/working/fig3_credit_collapse.csv" %}
+
+## 2. Set orders on pay after tax
+
+### Work out net pay on every worksheet, and run every percentage test on it
 
 The Worksheet measures income before tax, and the order is paid from income after tax. The
 hardship test is the clearest case. It is meant to fire when an order reaches 40% of income. It
@@ -34,11 +55,10 @@ it, closes that gap.
    source_script="model/charts/fig12_net_pay_ceiling.py"
    csv_href="/figures/working/fig12_net_pay_ceiling.csv" %}
 
-## 2. Cap every order at 40% of ability to pay, and cap joint custody at 30% for now
+### Cap every order at 40% of ability to pay
 
 Ability to pay is net pay less the child care that parent pays. No order should take more than 40%
-of it. In joint custody, no order should take more than 30% of it until a state adopts the
-cross-credit formula in the next section. Federal law caps what an employer can withhold from
+of it. Federal law caps what an employer can withhold from
 wages, but it sets no cap on the order itself.
 
 {% include figure.html
@@ -52,32 +72,7 @@ wages, but it sets no cap on the order itself.
    csv_href="/figures/working/fig_ceiling_grid.csv"
    lazy="false" %}
 
-## 3. In joint custody, use the cross-credit formula, weighted by each parent's actual time
-
-Eighteen states and the District of Columbia already use the cross-credit formula, and I believe every state should. Each parent's
-share of the time sets the amount, so no single night decides it. The Massachusetts Worksheet has
-no line that measures time. At this site's worked example, going from a third of the time to half
-lowers the order by 6.9%.
-
-{% include figure.html
-   id="e08"
-   img="/figures/exhibits/E08-credit-shrinks-as-gap-widens-3-children.png"
-   alt="Line chart of the Box 1 order's percentage reduction from the primary-custody order, across the payor's share of combined income, for the current Worksheet and two redlined variants, three children."
-   title="The Worksheet's equal-time credit collapses as the income gap widens."
-   deck="The discount for equal time, against the primary-custody order, falls from about 75 percent at a 57 percent payor income share to 7 percent at 88 percent and 1 percent at 96 percent, because no parenting-time quantity enters any line."
-   notes="Variant B, the cross-credit design 18 states and DC use at a 1.5 duplication factor, raises the discount to 35.5 percent and stops it collapsing."
-   source_script="model/box1_fix.py · model/charts/fig3_credit.py"
-   csv_href="/figures/working/fig3_credit_collapse.csv" %}
-
-## 4. End child support to the other parent at 18 or high school graduation, whichever is later
-
-After that, any money should go to the child or to the college. A parent can pay tuition, room and
-board and still owe support to the other parent for the same months. Federal law sets no age at
-which support ends and no rule on who receives it, so this is a change for states to make. There
-is no chart for this one: it is a rule, not an arithmetic gap. The finding is
-[After a child turns 18](/findings/support-after-18/).
-
-## 5. Make child support deductible for the parent who pays it and taxable to the parent who receives it
+### Make child support deductible for the parent who pays it and taxable to the parent who receives it
 
 Today an order is set on pay before tax, paid out of pay after tax, and received tax-free. Alimony
 was treated the other way until 2019: deductible for the parent who paid it and taxable to the
@@ -86,6 +81,21 @@ Child support should get the treatment alimony had. When the parent who receives
 at a lower rate than the parent who pays it, the two households together keep more of the same
 money. States would then re-base their schedules to match. Only Congress can make this change for
 federal income tax, and Massachusetts can make it for its own. There is no chart for this one.
+
+## 3. Split child care by what each parent has after the base order
+
+The Worksheet sets each parent's share of child care from income before the order. The base order then
+moves part of the payor's income to the other parent, and the split does not count it. At this site's
+worked example, the payor is charged 88% of the child care while holding 53% of what the two parents
+have after the order and taxes. The finding is [Child care](/findings/child-care/).
+
+## Also: end child support to the other parent at 18 or high school graduation, whichever is later
+
+After that, any money should go to the child or to the college. A parent can pay tuition, room and
+board and still owe support to the other parent for the same months. Federal law sets no age at
+which support ends and no rule on who receives it, so this is a change for states to make. There
+is no chart for this one: it is a rule, not an arithmetic gap. The finding is
+[After a child turns 18](/findings/support-after-18/).
 
 ## And relief now
 
