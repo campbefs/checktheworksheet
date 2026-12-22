@@ -2,11 +2,11 @@
 layout: page
 title: Exhibits
 description: >-
-  Massachusetts has the highest child support in the nation for joint custody. The charts behind the
+  Massachusetts can order more child support than federal law lets the state take from a paycheck. The charts behind the
   findings, one chart each, with a one-sentence caption and a link to the finding it supports.
 ---
 
-# Massachusetts has the highest child support in the nation for joint custody
+# Massachusetts can order more child support than federal law lets the state take from a paycheck
 
 Each chart below shows one result, with a one-sentence caption and a link to the finding it supports.
 Many use a fixed worked example: $201,000 and $29,640 a year, three children, computed under the

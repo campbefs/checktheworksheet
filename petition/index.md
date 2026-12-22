@@ -10,7 +10,7 @@ permalink: /petition/
 # Sign the petition to fix the Massachusetts child support guidelines
 
 To the Chief Justice of the Trial Court, the Governor of Massachusetts, and the U.S. Department of
-Health and Human Services. Massachusetts charges the highest child support in the nation for joint custody, and the second highest for primary custody. We do not believe the Massachusetts guidelines comply with federal law, which requires every child support order to rest on the parent's ability to pay. No court or federal agency has ruled on whether the guidelines meet this standard. Federal approval of the state's plan has not addressed it. We ask that they be corrected now, and that every parent whose order was set under them be allowed to apply for immediate relief. We also ask that support for a child over 18 go to the child or the college instead of the other parent, even while the child is away at college. We also ask Congress to make child support deductible for the parent who pays it and taxable to the parent who receives it, as alimony was until 2019.
+Health and Human Services. Massachusetts can order a parent to pay more child support than federal law lets the state take from a paycheck. The state sets the amount on pay before tax and never works out what the parent takes home. Federal law says an order must be based on the parent's ability to pay, and we do not believe the Massachusetts guidelines meet that standard. No court or federal agency has ruled on it. We ask that they be corrected now, and that every parent whose order was set under them be allowed to apply for immediate relief. We also ask that support for a child over 18 go to the child or the college instead of the other parent, even while the child is away at college. We also ask Congress to make child support deductible for the parent who pays it and taxable to the parent who receives it, as alimony was for divorces finalized before 2019.
 
 {% if site.petition_endpoint != "" %}
 <div class="petition-layout" markdown="0">
@@ -18,8 +18,8 @@ Health and Human Services. Massachusetts charges the highest child support in th
 <aside class="petition-why">
   <h2>Why this matters</h2>
   <ul>
-    <li>Massachusetts charges more for joint custody than 48 states charge when the recipient has
-      primary custody. <a href="{{ '/findings/fifty-one-jurisdictions/' | relative_url }}">See the comparison &rarr;</a></li>
+    <li>For parents earning $201,000 and $29,640, Massachusetts charges more for joint custody than 48
+      states charge when the recipient has primary custody. <a href="{{ '/findings/fifty-one-jurisdictions/' | relative_url }}">See the comparison &rarr;</a></li>
     <li>With $100 a week of child care claimed per child, 40 percent of three-child, primary-custody
       income pairs on a model grid have an order that takes more than half of take-home pay, and 10.6
       percent cross 60 percent, the actual federal limit on what can be withheld from wages. All of

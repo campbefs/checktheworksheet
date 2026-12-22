@@ -1,6 +1,6 @@
 ---
 layout: finding
-title: Massachusetts orders the most of fifty-one jurisdictions at equal parenting time
+title: When one parent earns most of the money, Massachusetts orders the most of fifty-one jurisdictions at equal parenting time
 permalink: /findings/fifty-one-jurisdictions/
 description: >-
   One worked example, computed for all fifty states and the District of Columbia from each state's
@@ -43,7 +43,7 @@ sections:
 <section class="hero" markdown="1">
 <p class="eyebrow">The fifty-state comparison</p>
 
-# Massachusetts orders the most of fifty-one jurisdictions at equal parenting time
+# When one parent earns most of the money, Massachusetts orders the most of fifty-one jurisdictions at equal parenting time
 
 <p class="lede">At the one worked example tested, Massachusetts's equal-parenting order ranks
 first of fifty-one. Each state's amount comes from its own guidelines and was checked against that
@@ -74,6 +74,9 @@ generalizes to nothing beyond it.</p>
 
 Each state's amount comes from its own guidelines: one module per state computes it, and every module was checked against that state's official calculator or, where the calculator is not open to the public, a worksheet filled in by hand from the state's own statute. All fifty-one
 pass. Georgia's online calculator needs an account, so Georgia was checked on its statutory worksheet.
+Colorado was worked by hand from its statute, and its 2026 worksheet can be read two ways. The tables
+use the higher reading. The lower one gives $1,427 at equal time and $2,392 at primary custody, moves
+the equal-time median from $2,000 to $1,979, and does not change where Massachusetts ranks.
 
 New York is shown at its income cap: its schedule stops at $193,000 of combined income, and a New
 York court may order more above it.
@@ -566,9 +569,10 @@ The three economic reviews since then were commissioned by the Commonwealth and 
 
 ## Every figure here is one family at one set of incomes, and the ranking holds for that family only
 
-<p class="caveat">One worked example is not a distribution. Nothing here says what a lower-income
-family, a two-child family, or a family with claimed child care would see in any of these fifty-one
-jurisdictions; those are different points that have not been computed.</p>
+<p class="caveat">One worked example is not a distribution, and Massachusetts is not first at every
+pair of incomes. At $100,000 and $60,000, for example, New York, New Hampshire and Texas all order more
+at equal time. Nothing here says what a two-child family, or a family with claimed child care, would
+see in any of these fifty-one jurisdictions.</p>
 
 <p class="caveat">Nothing here says Massachusetts's amounts are wrong. The Commonwealth's own
 consultant's stated reason for them is cost of living, and the comparison above finds it does not explain the ranking. What

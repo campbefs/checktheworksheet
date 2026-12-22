@@ -240,6 +240,11 @@ header.topbar { border-bottom: 1px solid var(--rule); }
   margin: 0 0 var(--space-5);
 }
 .hero h1 .figure { color: var(--accent); }
+/* 2026-12-21: the home headline is a full sentence, so it is set smaller and wider than a finding title. */
+.hero h1.h1-long { font-size: clamp(2rem, 4vw, 3.25rem); line-height: 1.12; max-width: 26ch; }
+.example-table { width: 100%; margin: var(--space-5) 0; }
+.example-table th.numeric { white-space: nowrap; }
+.example-table .example-total td { font-weight: 700; border-top: 2px solid var(--text-primary); }
 .hero .hero-subtitle {
   font-family: var(--font-serif);
   font-weight: 600;

@@ -1,13 +1,13 @@
 ---
 layout: home
-title: "checktheworksheet.org: Massachusetts has the highest child support in the nation for joint custody"
-description: "Federal law requires child support to rest on a parent's ability to pay. The Massachusetts Worksheet never computes what a parent keeps after tax, and it orders the most in the nation for joint custody."
+title: "checktheworksheet.org: Massachusetts can order more child support than federal law lets the state take from a paycheck"
+description: "Federal law requires child support to rest on a parent's ability to pay. The Massachusetts Worksheet never works out what a parent takes home, so an order can pass the federal limit on wage withholding."
 disclosure:
   - >-
-    The worked example throughout runs a fixed family of two parents' incomes and three
-    children. I pay child support in Massachusetts myself, so I have a
-    stake in the outcome. It doesn't change the finding: the same gaps hold across the ranges
-    charted on every finding page.
+    I pay child support in Massachusetts myself, so I have a stake in the outcome. Two families are
+    used here: an ordinary one at $60,000 and $30,000, and the site's worked example at $201,000 and
+    $29,640. The state ranking and the 6.9% figure hold when one parent earns most of the money.
+    When the incomes are closer, some states order more than Massachusetts.
   - >-
     Every number traces to <a href="/model/worksheet.py"><code>model/worksheet.py</code></a>,
     checked by <a href="/model/test_worksheet.py"><code>model/test_worksheet.py</code></a> against
@@ -17,42 +17,38 @@ disclosure:
 
 <section class="hero">
   <div class="hero-text">
-    <h1>Massachusetts has the highest child support in the nation for joint custody.</h1>
-    <p class="hero-subtitle">The state&rsquo;s guidelines can set child support higher than federal law lets the state collect from wages.</p>
+    <h1 class="h1-long">Massachusetts can order more child support than federal law lets the state take from a paycheck.</h1>
+    <p class="lede">The state sets the amount on pay before tax and never works out what the parent takes home.</p>
   </div>
   <div class="hero-visual hero-visual-wide">
+    <p>Here is an ordinary family. One parent earns $60,000. The other earns $30,000 and has the three children most of the time. Child care costs $100 a week per child.</p>
+    <table class="exhibit-table example-table">
+      <caption class="visually-hidden">What a parent of three earning $60,000 has left each week after a Massachusetts child support order</caption>
+      <thead><tr><th scope="col">One parent of three, earning $60,000</th><th scope="col" class="numeric">a week</th></tr></thead>
+      <tbody>
+        <tr><td>Pay before tax</td><td class="numeric">$1,154</td></tr>
+        <tr><td>Pay after tax</td><td class="numeric">$916</td></tr>
+        <tr><td>Child support order, including a share of $300 in child care</td><td class="numeric">$602</td></tr>
+        <tr class="example-total"><td>Left to live on</td><td class="numeric">$314</td></tr>
+      </tbody>
+    </table>
+    <p>That order takes <strong>66 percent of take-home pay</strong>. Federal law caps withholding for support at 60 percent, or 50 percent for a parent supporting a second family. The part over the cap is still owed.</p>
+    <p>The state's hardship test flags this order, but lowers nothing unless a judge agrees. With no child care, this parent still pays 44 percent of take-home pay, and the test does not flag it.</p>
+    <p class="confidence-tag"><a href="/calculator/">Run your own numbers &rarr;</a> &nbsp; <a href="/findings/federal-law/">Read the federal-law finding &rarr;</a></p>
+    <p class="caveat">Federal law says a child support order must be based on the parent's ability to pay. I do not believe the Massachusetts guidelines meet that standard. No court or federal agency has ruled on it.</p>
+  </div>
+  <div class="hero-visual hero-visual-wide">
+    <h2>Joint custody orders are high too</h2>
+    <p>For parents earning $201,000 and $29,640 who split the time equally, Massachusetts orders $4,388 a month. No other state orders that much for the same family, and the median is about $2,000. When the parents' incomes are closer, some states order more than Massachusetts.</p>
     {% include figure.html
        id="e11-top"
        img="/figures/exhibits/E34-ma-highest-at-equal-time-top-ten.png"
-       alt="Horizontal bar chart of the monthly child support order at equal parenting time for the ten highest states and the median of all other states, Massachusetts highest at $4,388 against a median of $2,000."
-       title="At equal parenting time, Massachusetts orders the most of the fifty states."
-       deck="Monthly order, the same family in every state: $4,388 here, $2,000 at the median of the other 50."
-       notes="The family: $201,000 and $29,640 a year, three children, equal parenting time, health premiums included, no child care. Massachusetts also orders more at equal time than 48 states order when the paying parent has the children 122 of 365 nights (about a third). Each state's amount comes from its own guidelines, computed by a module checked against that state's official calculator or worksheet. One worked example; the full ranking is on the fifty-one-jurisdictions page."
+       alt="Horizontal bar chart of the monthly child support order at equal parenting time for the ten highest states and the median of all other states, for parents earning $201,000 and $29,640. Massachusetts is highest at $4,388 against a median of $2,000."
+       title="For this family, Massachusetts orders the most of the fifty states at equal parenting time."
+       deck="Monthly order for the same family in every state: $201,000 and $29,640 a year, three children, equal time."
+       notes="Health premiums included, no child care. Each state's amount comes from its own guidelines. New York is shown at its income cap. The full ranking and its limits are on the fifty-one-jurisdictions page."
        source_script="model/charts/fig5_states.py"
-       csv_href="/figures/working/fig5_states.csv"
-       lazy="false" %}
-  </div>
-  <div class="hero-text">
-    <p class="lede">Federal law requires every order to rest on the parent&rsquo;s ability to pay. The Massachusetts Worksheet never computes pay after tax.</p>
-    <p class="caveat" style="margin-top:0.6em">I do not believe the guidelines comply with federal law. No court has ruled on it, and Massachusetts has never been asked whether its guidelines meet that standard.</p>
-    <div class="stat-callout">
-      <div class="stat-row">
-        <div class="stat-item">
-          <span class="stat-value">40% &rarr; 57%</span>
-          <span class="stat-label">what the hardship test reports, against the real share of take-home pay</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-value">10.6%</span>
-          <span class="stat-label">of income pairs get an order above the federal wage-withholding limit</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-value">6.9%</span>
-          <span class="stat-label">cut for equal parenting time here, against 55% in Utah</span>
-        </div>
-      </div>
-      <p class="stat-note">At the worked example. 10.6%: three children, primary custody, $100 a week of child care per child, limit 60 percent of take-home pay. The hardship test flags those orders but lowers nothing unless the parent raises it and a judge agrees.</p>
-    </div>
-    <p class="confidence-tag"><a href="/findings/federal-law/">Read the federal-law finding &rarr;</a></p>
+       csv_href="/figures/working/fig5_states.csv" %}
   </div>
 </section>
 
@@ -66,6 +62,7 @@ disclosure:
         <li>Cap every order at 40 percent of ability to pay (net pay less the child care that parent pays).</li>
         <li>In joint custody, credit each parent for the time the children spend with them, as the cross-credit formula used in 18 states and the District of Columbia does. Until a state adopts it, cap joint-custody orders at 30 percent of ability to pay.</li>
         <li>End child support to the other parent at 18 or high school graduation, whichever is later. After that, pay the child or the college.</li>
+        <li>Make child support deductible for the parent who pays it and taxable to the parent who receives it.</li>
       </ol>
       <p>And let any parent whose order exceeds these caps apply for a reduction now.</p>
       <p class="confidence-tag"><a href="/recommendations/">The fix, with the evidence for each &rarr;</a></p>
@@ -120,7 +117,7 @@ disclosure:
     <div class="body">
       <p class="tag">The same two incomes and three children <span class="interactive-badge">&rarr; sortable table</span></p>
       <h3><a href="/findings/fifty-one-jurisdictions/">Equal parenting time here costs more than primary custody in 48 states</a></h3>
-      <p>Massachusetts orders more at equal time than 48 states order when the paying parent has the children 122 of 365 nights (about a third). Every place that costs more to live in orders less at equal time.</p>
+      <p>For parents earning $201,000 and $29,640, Massachusetts orders more at equal time than 48 states order when the paying parent has the children 122 of 365 nights (about a third). Every place that costs more to live in orders less at equal time.</p>
       <div class="stat">
         <span class="stat-value">48 states</span>
         <span class="stat-label">charge less for primary custody than Massachusetts charges for equal time</span>

@@ -8,7 +8,7 @@ description: Every page here, with a one-line purpose for each.
 
 <ul class="doc-list">
   <li class="doc-item"><span class="doc-title"><a href="/">Home</a></span>
-    <span class="doc-context">Ability to pay under federal law, the highest joint-custody support in the nation, and a calculator for any two incomes.</span></li>
+    <span class="doc-context">What an ordinary family has left after an order, the federal limit it passes, and a calculator for any two incomes.</span></li>
   <li class="doc-item"><span class="doc-title"><a href="/petition/">Sign the petition</a></span>
     <span class="doc-context">Ask the Chief Justice, the Governor and the U.S. Department of
       Health and Human Services to correct the guidelines now.</span></li>
@@ -28,7 +28,7 @@ description: Every page here, with a one-line purpose for each.
       child is at college.</span></li>
   <li class="doc-item"><span class="doc-title"><a href="/findings/fifty-one-jurisdictions/">Fifty-one jurisdictions</a></span>
     <span class="doc-context">The same family's order under every state's guidelines, with
-      Massachusetts first at equal parenting time.</span></li>
+      Massachusetts first at equal parenting time for that family.</span></li>
   <li class="doc-item"><span class="doc-title"><a href="/calculator/">Calculator</a></span>
     <span class="doc-context">Run any two incomes through the Worksheet and see the order, the share of
       take-home pay it takes and what the hardship test reports.</span></li>

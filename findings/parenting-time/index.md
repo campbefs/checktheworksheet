@@ -1,10 +1,10 @@
 ---
 layout: finding
-title: Massachusetts orders the most child support for joint custody in the nation, and the discount for equal time is negligible
+title: When one parent earns most of the money, equal parenting time barely lowers the order in Massachusetts
 permalink: /findings/parenting-time/
 description: >-
-  Massachusetts orders more for joint custody than any other state, and equal time lowers the order
-  only 6.9 percent because no line on the Worksheet measures parenting time. Federal law should
+  For parents earning $201,000 and $29,640, equal time lowers the Massachusetts order
+  only 6.9 percent, because no line on the Worksheet measures parenting time. Federal law should
   define joint custody as any schedule giving each parent at least a third of the time.
 disclosure:
   - >-
@@ -39,7 +39,7 @@ sections:
 <section class="hero" markdown="1">
 <p class="eyebrow">Parenting time</p>
 
-# Massachusetts orders the most child support for joint custody in the nation, and the discount for equal time is negligible
+# When one parent earns most of the money, equal parenting time barely lowers the order in Massachusetts
 
 <p class="lede">With the children about a third of the time, the paying parent's order at the worked
 example is $1,087.90 a week. With them half the time, it is $1,012.73. The difference is $75.17 a

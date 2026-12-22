@@ -109,8 +109,8 @@ from that caution.
 
 <p class="confidence-tag">One set of incomes, fifty-one jurisdictions. <a href="/findings/fifty-one-jurisdictions/">How each state was checked</a></p>
 
-Massachusetts orders more under equal parenting time than any other state or the District, and
-more under primary custody than every one of them but Hawaii. Its joint-custody order is higher
+For parents earning $201,000 and $29,640, Massachusetts orders more under equal parenting time than any
+other state or the District, and more under primary custody than every one of them but Hawaii. Its joint-custody order is higher
 than the primary-custody order in 48 states. Only Hawaii and Wisconsin's primary-custody orders
 are higher than Massachusetts's joint-custody order.
 

@@ -36,7 +36,8 @@ sections:
 # Massachusetts does not order more because it costs more to live here
 
 <p class="lede">While Massachusetts is an expensive state, six places cost more to live in, and
-every one of them orders less child support for the same family at equal parenting time. Five of
+every one of them orders less child support at equal parenting time for the same family, one parent
+earning $201,000 and the other $29,640. Five of
 the six order less even when the paying parent has the children only 122 of 365 nights (about a third, and the other parent about two-thirds).</p>
 </section>
 
