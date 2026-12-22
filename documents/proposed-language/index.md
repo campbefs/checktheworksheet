@@ -201,7 +201,7 @@ Line 3c income share before the order is 87.7 percent, and Line 6b charges the p
 $15,600 a year. But the order has already moved money between the households: after the transfer,
 the payor's raw share of combined gross is 64.3 percent (a different quantity from the 64.5 percent
 Line 6b-2 fallback figure below, which measures Line 3a available income, not gross), and on a
-withholding basis, income tax and FICA for a single filer claiming no exemptions, the payor's share
+withholding basis, income tax and FICA for a single filer claiming no dependents, the payor's share
 of combined net is 53.0 percent.
 
 The recommended fix, and now the comments' own lead redline, allocates child care on that
