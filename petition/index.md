@@ -9,8 +9,18 @@ permalink: /petition/
 
 # Sign the petition to fix the Massachusetts child support guidelines
 
-To the Chief Justice of the Trial Court, the Governor of Massachusetts, and the U.S. Department of
-Health and Human Services. Massachusetts can order a parent to pay more child support than federal law lets the state take from a paycheck. The state sets the amount on pay before tax and never works out what the parent takes home. Federal law says an order must be based on the parent's ability to pay, and we do not believe the Massachusetts guidelines meet that standard. No court or federal agency has ruled on it. We ask that they be corrected now, and that every parent whose order was set under them be allowed to apply for immediate relief. We ask for three changes. First, in joint custody, credit each parent for the time the children are with them, using the formula 18 states and the District of Columbia already use. Second, run the hardship test on take-home pay, and have Congress make child support deductible for the parent who pays it and taxable to the parent who receives it, as alimony was for divorces finalized before 2019. Third, split child care by what each parent has after the order.
+To the Chief Justice of the Trial Court, the Governor of Massachusetts, the U.S. Department of
+Health and Human Services, and Congress.
+
+Massachusetts can order a parent to pay more child support than federal law lets the state take from a paycheck. The state sets the amount on pay before tax and never works out what the parent takes home. Federal rules say an order must be based on the parent's ability to pay, and we do not believe the Massachusetts guidelines meet that standard. No court or federal agency has ruled on it.
+
+We ask for three changes:
+
+1. **Joint custody.** Credit each parent for the time the children are with them. Eighteen states and the District of Columbia already have a formula that does this.
+2. **Tax.** Run the state's hardship test on take-home pay. In Congress, make child support deductible for the parent who pays it and taxable to the parent who receives it, as alimony was for divorces finalized before 2019.
+3. **Child care.** Split it by what each parent has after the order.
+
+We also ask that every parent whose order was set under these guidelines be allowed to apply for relief now.
 
 {% if site.petition_endpoint != "" %}
 <div class="petition-layout" markdown="0">
@@ -18,15 +28,14 @@ Health and Human Services. Massachusetts can order a parent to pay more child su
 <aside class="petition-why">
   <h2>Why this matters</h2>
   <ul>
-    <li>For parents earning $201,000 and $29,640, Massachusetts charges more for joint custody than 48
-      states charge when the recipient has primary custody. <a href="{{ '/findings/fifty-one-jurisdictions/' | relative_url }}">See the comparison &rarr;</a></li>
-    <li>With $100 a week of child care claimed per child, 40 percent of three-child, primary-custody
-      income pairs on a model grid have an order that takes more than half of take-home pay, and 10.6
-      percent cross 60 percent, the actual federal limit on what can be withheld from wages. All of
-      those also trip Massachusetts's own 40 percent hardship presumption, which helps only if a judge agrees.
+    <li>Take a parent of three who earns $60,000. The other parent earns $30,000 and has the children most of the
+      time. With $300 a week in child care, the order is $602 of the $916 a week that parent takes home.
+      That is 66 percent, and federal law stops paycheck withholding at 60 percent.
       <a href="{{ '/findings/federal-law/' | relative_url }}">See the finding &rarr;</a></li>
-    <li>The Worksheet never computes what a parent keeps after tax.
-      <a href="{{ '/findings/federal-law/' | relative_url }}">See the finding &rarr;</a></li>
+    <li>When one parent earns most of the money, equal parenting time barely changes the order.
+      <a href="{{ '/findings/parenting-time/' | relative_url }}">See the finding &rarr;</a></li>
+    <li>The state's hardship test measures pay before tax, so it misses orders that take over 40 percent of
+      take-home pay. <a href="{{ '/findings/hardship-test/' | relative_url }}">See the finding &rarr;</a></li>
     <li>Child care is split on each parent's income before the order moves money to the other parent.
       <a href="{{ '/findings/child-care/' | relative_url }}">See the finding &rarr;</a></li>
   </ul>

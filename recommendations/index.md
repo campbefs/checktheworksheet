@@ -11,9 +11,14 @@ description: >-
 
 Massachusetts gives almost no credit for joint custody when one parent earns most of the money, never
 works out what a parent has left after tax, and splits child care as if the order had not moved any
-money. Three changes would fix that. Every chart uses the same
-worked example as the rest of this site: a payor at $201,000 a year, the other parent at $29,640,
-three children.
+money. Three changes would fix that.
+
+Take a parent of three who earns $60,000. The other parent earns $30,000 and has the children most of the
+time. With $300 a week in child care, the order is $602 a week out of $916 in take-home pay. The parent
+is left with $314.
+
+The charts below use the site's other family, where the gap in income is wide: $201,000 and $29,640 a
+year, three children.
 
 The full proposed wording, line by line, is on the page
 [Proposed language and full recommendations](/documents/proposed-language/).
@@ -31,8 +36,8 @@ than 30% of ability to pay.
    img="/figures/exhibits/E08-credit-shrinks-as-gap-widens-3-children.png"
    alt="Line chart of the Box 1 order's percentage reduction from the primary-custody order, across the payor's share of combined income, for the current Worksheet and two redlined variants, three children."
    title="The Worksheet's equal-time credit collapses as the income gap widens."
-   deck="The discount for equal time, against the primary-custody order, falls from about 75 percent at a 57 percent payor income share to 7 percent at 88 percent and 1 percent at 96 percent, because no parenting-time quantity enters any line."
-   notes="Variant B, the cross-credit design 18 states and DC use at a 1.5 duplication factor, raises the discount to 35.5 percent and stops it collapsing."
+   deck="When the paying parent earns 57 percent of the income, equal time cuts the order by about 75 percent. At 88 percent of the income, it cuts the order by 7 percent."
+   notes="The line marked Variant B is the cross-credit formula. For this family it would cut the order by 35.5 percent."
    source_script="model/box1_fix.py · model/charts/fig3_credit.py"
    csv_href="/figures/working/fig3_credit_collapse.csv" %}
 
@@ -51,7 +56,7 @@ it, closes that gap.
    alt="Scatter plot of Line 7e against the order as a share of the payor's net pay, one point per income combination on the three-child primary-custody grid, with the 40 percent threshold marked on both axes."
    title="The order passes 40 percent of net pay in 473 of 1,147 income combinations"
    deck="The Worksheet's own hardship test flags none of them. Each dot is one pair of incomes."
-   notes="Across is what Line 7e prints; up is what the order actually takes. Every point sits above the dashed diagonal because Line 7e divides by a gross-derived figure. Net is the withholding basis: gross less federal income tax at the single filing status with the standard deduction, Social Security and Medicare, and Massachusetts income tax."
+   notes="Across is the share of income the hardship test reports. Up is the share of take-home pay the order really takes. Every dot is higher than the test says. Take-home pay is pay after income tax, Social Security and Medicare."
    source_script="model/charts/fig12_net_pay_ceiling.py"
    csv_href="/figures/working/fig12_net_pay_ceiling.csv" %}
 
@@ -80,7 +85,7 @@ parent who received it. The 2017 federal tax law ended that for agreements signe
 Child support should get the treatment alimony had. When the parent who receives support pays tax
 at a lower rate than the parent who pays it, the two households together keep more of the same
 money. States would then re-base their schedules to match. Only Congress can make this change for
-federal income tax, and Massachusetts can make it for its own. There is no chart for this one.
+federal income tax, and Massachusetts can make it for its own.
 
 ## 3. Split child care by what each parent has after the base order
 
@@ -93,8 +98,7 @@ have after the order and taxes. The finding is [Child care](/findings/child-care
 
 After that, any money should go to the child or to the college. A parent can pay tuition, room and
 board and still owe support to the other parent for the same months. Federal law sets no age at
-which support ends and no rule on who receives it, so this is a change for states to make. There
-is no chart for this one: it is a rule, not an arithmetic gap. The finding is
+which support ends and no rule on who receives it, so this is a change for states to make. The finding is
 [After a child turns 18](/findings/support-after-18/).
 
 ## And relief now
