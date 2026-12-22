@@ -81,7 +81,7 @@ afterward.
 
 <p class="confidence-tag">Verified against the form's own calculation scripts</p>
 
-**Taking the children half the nights instead of a third of them is worth 6.9% off the order. At
+**Going from minority custody to half the time is worth 6.9% off the order. At
 the same two incomes, the states that give the largest reductions give more than half.**
 
 Line 6g nets the two parents' Line 6e amounts, which reduce to the gap between their income shares

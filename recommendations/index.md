@@ -27,7 +27,7 @@ The full proposed wording, line by line, is on the page
 
 Eighteen states and the District of Columbia already use the cross-credit formula. Each parent's
 share of the time sets the amount, so no single night decides it. The Massachusetts Worksheet has
-no line that measures time. At this site's worked example, going from a third of the time to half
+no line that measures time. At this site's worked example, going from minority custody to half the time
 lowers the order by 6.9%. Until a state adopts the formula, no joint custody order should take more
 than 30% of ability to pay.
 

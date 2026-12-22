@@ -41,7 +41,7 @@ sections:
 
 # When one parent earns most of the money, equal parenting time barely lowers the order in Massachusetts
 
-<p class="lede">With the children about a third of the time, the paying parent's order at the worked
+<p class="lede">With minority custody, about a third of the time, the paying parent's order at the worked
 example is $1,087.90 a week. With them half the time, it is $1,012.73. The difference is $75.17 a
 week, or 6.9 percent. The form has no line for parenting time, so the discount comes from the income
 gap alone.</p>
