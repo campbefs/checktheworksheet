@@ -44,7 +44,7 @@ contact_form_endpoint: "https://formspree.io/f/REPLACE_WITH_YOUR_FORM_ID"
 petition_endpoint: "https://ctw-petition.fly.dev/sign"
 
 plugins:
-  - jekyll-seo-tag     # {% seo %} in _layouts/default.html: meta/OG tags from front matter + this file
+  - jekyll-seo-tag     # not called since 2026-12-27: _includes/head-seo.html writes the tags. Left installed.
   - jekyll-sitemap     # generates /sitemap.xml (machine-readable). The human-readable /sitemap/
                        # PAGE required by web-page-anatomy (WCAG 2.4.5, a second way to navigate
                        # distinct from the footer) is a separate content page — see CONVENTIONS.md.
@@ -66,6 +66,7 @@ exclude:
   - context/                      # session memory; already gitignored, listed for local-build parity
   - figures/exhibits/README.md    # was going live at /figures/exhibits/ via jekyll-readme-index
   - figures/working/README.md     # was going live at /figures/working/ via jekyll-readme-index
+  - assets/js/README.md           # was live at /assets/js/ and in the sitemap (2026-12-27)
   - Gemfile
   - Gemfile.lock
   - vendor/                       # local `bundle install` path (see .gitignore) — never on GH Pages,

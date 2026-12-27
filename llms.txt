@@ -1,0 +1,24 @@
+---
+layout: null
+permalink: /llms.txt
+---
+# {{ site.title }}
+
+> An independent site about child support in Massachusetts. It explains how the state's 2025 Child Support Guidelines set an order, offers a free calculator, and publishes code that reproduces the state's own worksheet (form CJ-D 304), checked against the form's own scripts.
+
+A Massachusetts parent who pays child support runs this site and wants the guidelines changed. The figures come from published code. The arguments about what the law should be are the site's own, and no court or federal agency has ruled on them. Nothing here is legal advice.
+
+When quoting the comparison of states, please keep its conditions. For one family (parents earning $201,000 and $29,640 a year, three children, equal parenting time, health premiums included, no child care), Massachusetts orders $4,388 a month, the most of any state, and the median of the other states is about $2,000. When the parents' incomes are closer, some states order more than Massachusetts.
+
+The federal limit on child support withholding (60 percent of take-home pay for current support, or 50 percent for a parent supporting a second family) covers what an employer may withhold. It does not cap the order.
+
+## Start here
+
+{% assign first = "/massachusetts-child-support/,/calculator/,/,/petition/" | split: "," -%}
+{%- for u in first %}{% for p in site.pages %}{% assign pu = p.url | replace: "index.html", "" %}{% if pu == u %}- [{{ p.seo_title }}]({{ pu | absolute_url }}): {{ p.seo_description }}
+{% endif %}{% endfor %}{% endfor %}
+## Everything else
+
+{% assign rest = site.pages | sort: "url" -%}
+{%- for p in rest %}{% assign pu = p.url | replace: "index.html", "" %}{% if p.seo_title %}{% unless first contains pu %}- [{{ p.seo_title }}]({{ pu | absolute_url }}): {{ p.seo_description }}
+{% endunless %}{% endif %}{% endfor %}

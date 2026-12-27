@@ -33,6 +33,9 @@ sections:
     label: "Limits"
   - id: check
     label: "Check it yourself"
+seo_title: "The Massachusetts Child Support Hardship Test"
+seo_description: "The 2025 guidelines presume hardship at 40 percent of income before tax. In our example that is about 57 percent of take-home pay. How the test works."
+last_modified_at: 2026-12-27
 ---
 
 <section class="hero" markdown="1">

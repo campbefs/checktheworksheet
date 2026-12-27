@@ -2,6 +2,9 @@
 layout: page
 title: The data
 description: What each dataset behind the model contains and how confident each row is.
+seo_title: "Child Support Data for All 50 States"
+seo_description: "The datasets behind this site, including one family's child support order in every state and D.C., with what each one contains and how sure we are of it."
+last_modified_at: 2026-12-27
 ---
 
 # Six datasets, traced to a source and rated for confidence

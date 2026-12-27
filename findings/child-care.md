@@ -34,6 +34,9 @@ sections:
     label: "Limits"
   - id: check
     label: "Check it yourself"
+seo_title: "How Massachusetts Child Support Splits Child Care"
+seo_description: "Massachusetts splits child care by each parent's share of income before support is paid. How that works, and what changes if it is split afterward."
+last_modified_at: 2026-12-27
 ---
 
 <section class="hero" markdown="1">

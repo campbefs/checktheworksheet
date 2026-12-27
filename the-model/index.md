@@ -4,6 +4,9 @@ title: The model
 description: >-
   A Python reproduction of the Massachusetts worksheet, a tax model, five extension models,
   six test suites, and a harness that runs the official form's own scripts against the model.
+seo_title: "The Massachusetts Child Support Worksheet in Python"
+seo_description: "Python code that reproduces the 2025 Massachusetts child support worksheet, checked against the official form's own scripts, with a tax model and tests."
+last_modified_at: 2026-12-27
 ---
 
 # A model of the worksheet, checked against the form's own scripts as well as against itself

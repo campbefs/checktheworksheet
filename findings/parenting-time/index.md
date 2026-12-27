@@ -34,6 +34,9 @@ sections:
     label: "Limits"
   - id: check
     label: "Check it yourself"
+seo_title: "50/50 Custody and Child Support in Massachusetts"
+seo_description: "Equal parenting time barely lowers a Massachusetts child support order when one parent earns most of the money. The formula, an example and other states."
+last_modified_at: 2026-12-27
 ---
 
 <section class="hero" markdown="1">

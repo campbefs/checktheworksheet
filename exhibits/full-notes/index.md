@@ -6,6 +6,9 @@ description: >-
   Twenty-seven figures behind the paper's findings, one chart each, every one traced to the model
   script or the fifty-jurisdiction dataset that produced it, with the plotted values in a CSV or
   dataset beside every chart.
+seo_title: "Notes and Data for Every Child Support Chart"
+seo_description: "Notes for each chart on Massachusetts child support: what it plots, what it assumes, the code or dataset behind it, and a file of the plotted values."
+last_modified_at: 2026-12-27
 ---
 
 # Every exhibit here is a single chart, drawn from a committed script, with its plotted values linked beside it

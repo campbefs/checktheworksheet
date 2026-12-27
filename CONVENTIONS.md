@@ -144,7 +144,7 @@ old folder-with-`index.md` pattern; do not build both a flat file and a folder f
 
 | Layout | File | For | Adds over `default` |
 |---|---|---|---|
-| `default` | `_layouts/default.html` | Never set directly on a content page | `<head>` (`{% seo %}`, stylesheet, viewport), skip link, reading-progress bar, header include, `<main id="main">`, footer include, the `site.js` script tag (always) and a `page.scripts` loop (opt-in, per page) |
+| `default` | `_layouts/default.html` | Never set directly on a content page | `<head>` (`_includes/head-seo.html`, stylesheet, viewport), skip link, reading-progress bar, header include, `<main id="main">`, footer include, the `site.js` script tag (always) and a `page.scripts` loop (opt-in, per page) |
 | `home` | `_layouts/home.html` | `index.html` only | A `.home` wrapper `<div>` for CSS scoping. No persistent sidebar (brief §3.3) — the hero, disclosure, calculator, finding cards, and fifty-jurisdiction table are all written directly in `index.html`'s own body |
 | `finding` | `_layouts/finding.html` | The four finding pages | An `<article class="finding">` wrapper. The page's own body supplies, in order, the disclosure → eyebrow/headline/numeral-pair → mechanism paragraph → interactive exhibit → static exhibit → two standing caveats → check-it-yourself (brief §3.6) |
 | `page` | `_layouts/page.html` | `findings/index.html`, `findings/fifty-jurisdictions.html`, `exhibits.html`, `documents.html`, `about.html`, and every not-yet-migrated old page | An `<article class="page">` wrapper. No chapter rail by default — opt in with the same `.page-shell` markup a finding page uses (§5) if the page is long enough to want one |
@@ -161,8 +161,12 @@ A layout that also prints `page.title` as a heading duplicates it.
 | Key | Used by | Notes |
 |---|---|---|
 | `layout` | every page | `home` \| `finding` \| `page` |
-| `title` | every page | `<title>` tag and OG/meta via jekyll-seo-tag |
-| `description` | every page | Meta description via jekyll-seo-tag. One or two sentences |
+| `title` | every page | The page's own headline; what a shared link shows (`og:title`) |
+| `seo_title` | every page | The `<title>` tag: what people search for, 60 characters at most, unique, no site name |
+| `seo_description` | every page | Meta and share description, 70 to 160 characters, unique |
+| `last_modified_at` | every page | YYYY-MM-DD. Change it whenever the page changes; it is the sitemap's `<lastmod>` |
+| `schema_type` | some | `calculator`, `dataset` or `article`; finding pages are articles without it. See `_includes/head-seo.html` |
+| `description` | every page | The longer summary, one or two sentences. Fallback for `seo_description` |
 | `permalink` | optional | Only if the flat-filename URL isn't already what you want |
 | `disclosure` | home + finding pages | Array of paragraph strings (may contain inline HTML) — see §6 |
 | `rail_label`, `rail_aria_label`, `sections` | finding pages, optionally other long pages | Drives `_includes/chapter-rail.html` — see §5 |

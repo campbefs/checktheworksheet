@@ -28,6 +28,9 @@ sections:
     label: "Limits"
   - id: check
     label: "Check it yourself"
+seo_title: "How Much of a Paycheck Can Child Support Take?"
+seo_description: "Federal law limits child support withholding to 50 to 65 percent of take-home pay. It does not limit the order, and a Massachusetts order can be higher."
+last_modified_at: 2026-12-27
 ---
 
 <section class="hero" markdown="1">

@@ -15,6 +15,9 @@ disclosure:
     <a href="/model/worksheet.py"><code>model/worksheet.py</code></a>, checked against the
     official form's own scripts on <a href="/the-model/">the model page</a>. Run it on any
     numbers you choose.
+seo_title: "About Check the Worksheet"
+seo_description: "Who runs Check the Worksheet and why: a Massachusetts parent who pays child support, says so, and publishes the code behind every number on the site."
+last_modified_at: 2026-12-27
 ---
 
 # Mission

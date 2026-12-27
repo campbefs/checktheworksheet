@@ -5,6 +5,9 @@ permalink: /credits/
 description: >-
   Four refundable tax credits are worth $15,328 a year at the worked example. The model leaves
   them out by default, and this page shows why, one income, one row per credit.
+seo_title: "Tax Credits Left Out of the Child Support Model"
+seo_description: "Four refundable tax credits are worth $15,328 a year in our example. What each one is worth, and why the child support model leaves them out by default."
+last_modified_at: 2026-12-27
 ---
 
 # Four refundable tax credits are worth $15,328 a year here, and the model leaves them out by default

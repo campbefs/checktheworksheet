@@ -5,6 +5,9 @@ permalink: /documents/proposed-language/
 description: >-
   What federal law should require of every state, and twelve changes to the Massachusetts
   Worksheet that would follow from it. The long form of the short page "The fix."
+seo_title: "Proposed Changes to Child Support Guidelines, in Full"
+seo_description: "What federal law should require of every state's child support guidelines, and twelve changes to the Massachusetts worksheet that would follow from it."
+last_modified_at: 2026-12-27
 ---
 
 <p class="caveat">The fifty-state figures on this page predate the 2026-11-29 re-base of the engine. The median of the other 50 is now $2,000 at equal time. The short version is on <a href="/recommendations/">The fix</a>.</p>

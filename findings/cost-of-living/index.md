@@ -28,6 +28,9 @@ sections:
     label: "Limits"
   - id: check
     label: "Check it yourself"
+seo_title: "Child Support and Cost of Living, State by State"
+seo_description: "Does Massachusetts order more child support because it costs more to live there? The same family's order, compared with the states that cost more."
+last_modified_at: 2026-12-27
 ---
 
 <section class="hero" markdown="1">

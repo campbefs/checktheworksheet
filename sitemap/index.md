@@ -2,6 +2,9 @@
 layout: page
 title: Sitemap
 description: Every page here, with a one-line purpose for each.
+seo_title: "Every Page on This Site"
+seo_description: "Every page on Check the Worksheet in one list: the Massachusetts child support guide, the calculator, the findings, the charts, the data and the petition."
+last_modified_at: 2026-12-27
 ---
 
 # Every page on this site, listed once
@@ -9,6 +12,8 @@ description: Every page here, with a one-line purpose for each.
 <ul class="doc-list">
   <li class="doc-item"><span class="doc-title"><a href="/">Home</a></span>
     <span class="doc-context">What an ordinary family has left after an order, the federal limit it passes, and a calculator for any two incomes.</span></li>
+  <li class="doc-item"><span class="doc-title"><a href="/massachusetts-child-support/">How child support is calculated in Massachusetts</a></span>
+    <span class="doc-context">The steps the worksheet follows, with weekly amounts by income for one, two and three children.</span></li>
   <li class="doc-item"><span class="doc-title"><a href="/petition/">Sign the petition</a></span>
     <span class="doc-context">Ask the Chief Justice, the Governor and the U.S. Department of
       Health and Human Services to correct the guidelines now.</span></li>

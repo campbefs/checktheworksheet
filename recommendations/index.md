@@ -5,6 +5,9 @@ permalink: /recommendations/
 description: >-
   Three changes to how child support is set, and one way to get relief now, with the charts that
   show the problem each one fixes.
+seo_title: "How to Fix the Massachusetts Child Support Guidelines"
+seo_description: "Three changes to Massachusetts child support: credit each parent's time, use take-home pay, and split child care by what each parent has after the order."
+last_modified_at: 2026-12-27
 ---
 
 # The fix: three changes, and relief now for parents whose orders exceed the caps

@@ -1,0 +1,117 @@
+{% comment %}
+  The one place that writes the title, description, canonical, share tags and structured data
+  (2026-12-27). It replaced a hand-written og:/twitter: block plus jekyll-seo-tag's tag, which
+  together printed two conflicting sets on every page.
+
+  Front matter it reads:
+    seo_title         what people search for, 60 characters at most, no site name (added here)
+    seo_description   70 to 160 characters
+    last_modified_at  YYYY-MM-DD; also read by jekyll-sitemap for <lastmod>
+    schema_type       calculator | dataset | article (finding pages are Article without setting it)
+    noindex           true on the 404 page only
+  A page without the first two falls back to title/description; the private repo's
+  tools/check_site_seo.py then names it. `title` stays the page's own headline and is what a
+  shared link shows.
+{% endcomment %}
+{%- assign brand = site.title -%}
+{%- assign core = page.seo_title | default: page.title | default: site.title | strip_newlines | strip -%}
+{%- assign headline = page.title | default: site.title | remove: 'checktheworksheet.org: ' | strip_newlines | strip -%}
+{%- assign desc = page.seo_description | default: page.description | default: site.description | strip_newlines | strip -%}
+{%- assign canonical = page.url | replace: 'index.html', '' | absolute_url -%}
+{%- assign org_id = '/#organization' | absolute_url -%}
+  <title>{{ core | escape }} | {{ brand | escape }}</title>
+  <meta name="description" content="{{ desc | escape }}">
+  {% if page.noindex %}<meta name="robots" content="noindex">{% else %}<link rel="canonical" href="{{ canonical }}">{% endif %}
+  <meta property="og:type" content="{% if page.layout == 'finding' %}article{% else %}website{% endif %}">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="{{ brand | escape }}">
+  <meta property="og:title" content="{{ headline | escape }}">
+  <meta property="og:description" content="{{ desc | escape }}">
+  <meta property="og:url" content="{{ canonical }}">
+  {% comment %} absolute_url, not relative_url: crawlers do not resolve relative image paths. {% endcomment %}
+  <meta property="og:image" content="{{ '/assets/social-card.png' | absolute_url }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="checktheworksheet.org: Massachusetts can order more child support than federal law lets the state take from a paycheck.">
+  <meta name="twitter:card" content="summary_large_image">
+  {% unless page.noindex %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": {{ org_id | jsonify }},
+        "name": {{ brand | jsonify }},
+        "url": {{ '/' | absolute_url | jsonify }},
+        "logo": {{ '/assets/apple-touch-icon.png' | absolute_url | jsonify }}
+      },
+      {
+        "@type": "WebSite",
+        "@id": {{ '/#website' | absolute_url | jsonify }},
+        "name": {{ brand | jsonify }},
+        "url": {{ '/' | absolute_url | jsonify }},
+        "inLanguage": "en",
+        "publisher": { "@id": {{ org_id | jsonify }} }
+      }
+      {%- if page.url != '/' and page.url != '/index.html' -%},
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": {{ '/' | absolute_url | jsonify }} }
+          {%- assign parts = page.url | split: '/' -%}
+          {%- assign last_pos = 2 -%}
+          {%- if parts.size > 2 -%}
+            {%- assign last_pos = 3 -%}
+            {%- assign section_url = '/' | append: parts[1] | append: '/' -%},
+          { "@type": "ListItem", "position": 2, "name": {{ parts[1] | capitalize | jsonify }}, "item": {{ section_url | absolute_url | jsonify }} }
+          {%- endif -%},
+          { "@type": "ListItem", "position": {{ last_pos }}, "name": {{ core | jsonify }}, "item": {{ canonical | jsonify }} }
+        ]
+      }
+      {%- endif -%}
+      {%- if page.layout == 'finding' or page.schema_type == 'article' -%},
+      {
+        "@type": "Article",
+        "headline": {{ headline | jsonify }},
+        "description": {{ desc | jsonify }},
+        "url": {{ canonical | jsonify }},
+        "image": {{ '/assets/social-card.png' | absolute_url | jsonify }},
+        {% if page.last_modified_at %}"dateModified": {{ page.last_modified_at | date: '%Y-%m-%d' | jsonify }},{% endif %}
+        "author": { "@id": {{ org_id | jsonify }} },
+        "publisher": { "@id": {{ org_id | jsonify }} }
+      }
+      {%- endif -%}
+      {%- if page.schema_type == 'calculator' -%},
+      {
+        "@type": "WebApplication",
+        "name": {{ core | jsonify }},
+        "description": {{ desc | jsonify }},
+        "url": {{ canonical | jsonify }},
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "publisher": { "@id": {{ org_id | jsonify }} }
+      }
+      {%- endif -%}
+      {%- if page.schema_type == 'dataset' -%},
+      {
+        "@type": "Dataset",
+        "name": "One family's child support order under every state's guidelines",
+        "description": "The monthly child support order for the same family under the guidelines of all fifty states and the District of Columbia: two incomes of $201,000 and $29,640 a year, three children, health premiums included, no child care, at equal parenting time and at primary custody.",
+        "url": {{ canonical | jsonify }},
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "isAccessibleForFree": true,
+        "creator": { "@id": {{ org_id | jsonify }} },
+        "distribution": [
+          { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": {{ '/figures/working/fig5_states.csv' | absolute_url | jsonify }} },
+          { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": {{ '/data/fifty-state/engine-51-2026-11-29.json' | absolute_url | jsonify }} }
+        ]
+      }
+      {%- endif %}
+    ]
+  }
+  </script>
+  {% endunless %}

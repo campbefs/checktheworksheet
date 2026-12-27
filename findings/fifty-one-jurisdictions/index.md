@@ -38,6 +38,10 @@ sections:
     label: "Limits"
   - id: check
     label: "Check it yourself"
+seo_title: "Child Support by State: One Family in All 50 States"
+seo_description: "The monthly child support order for the same family under every state's guidelines, at equal parenting time and primary custody, with data to download."
+last_modified_at: 2026-12-27
+schema_type: dataset
 ---
 
 <section class="hero" markdown="1">

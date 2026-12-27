@@ -22,6 +22,7 @@
     lazy          optional, "false" to omit `loading="lazy"` — do this for the first figure on a
                   page (never lazy-load an above-the-fold image); every subsequent figure on the
                   page should leave this unset (defaults to lazy).
+    width, height optional. The PNG's own pixel size, so the page does not jump as it loads.
     confidence    optional. A short confidence-tag string ("Verified against the form's own
                   scripts", "Tiered — see method") — rendered next to the title when set, per
                   web-page-anatomy's "mark confidence at the point of listing."
@@ -39,6 +40,7 @@
      data-caption="{{ include.title | escape }}"
      {% if include.csv_href %}data-csv-href="{{ include.csv_href | relative_url }}" data-csv-label="Data (CSV)"{% endif %}>
     <img src="{{ include.img | relative_url }}"
+         {% if include.width %}width="{{ include.width }}" height="{{ include.height }}"{% endif %}
          {% unless include.lazy == "false" %}loading="lazy"{% endunless %}
          alt="{{ include.alt }}">
   </a>

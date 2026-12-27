@@ -33,11 +33,11 @@ MARK_PX = 96
 
 # The site's own <h1>, verbatim. Not a slogan invented for the card.
 HEADLINE = (
-    "Massachusetts charges the most child support of any state "
-    "when the parents split time equally."
+    "Massachusetts can order more child support than "
+    "federal law lets the state take from a paycheck."
 )
 WORDMARK = "checktheworksheet.org"
-FOOTLINE = "The same two incomes and three children, run through fifty states."
+FOOTLINE = "The state's own worksheet, checked line by line."
 
 # Georgia stands in for Charter, the site's first-choice serif, which is not a
 # system font. Same genre: a transitional serif with a large x-height.

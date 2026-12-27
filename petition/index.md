@@ -5,6 +5,9 @@ description: >-
   Sign the petition asking Massachusetts and the federal government to correct the child support
   guidelines now.
 permalink: /petition/
+seo_title: "Petition to Fix Massachusetts Child Support"
+seo_description: "Sign the petition asking Massachusetts and the federal government to correct the child support guidelines, with relief for parents already under an order."
+last_modified_at: 2026-12-27
 ---
 
 # Sign the petition to fix the Massachusetts child support guidelines

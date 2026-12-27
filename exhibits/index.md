@@ -4,6 +4,9 @@ title: Exhibits
 description: >-
   Massachusetts can order more child support than federal law lets the state take from a paycheck. The charts behind the
   findings, one chart each, with a one-sentence caption and a link to the finding it supports.
+seo_title: "Child Support Charts: Massachusetts and Other States"
+seo_description: "Every chart on the site: Massachusetts child support by income, custody and child care, and against other states, each with its data to download."
+last_modified_at: 2026-12-27
 ---
 
 # Massachusetts can order more child support than federal law lets the state take from a paycheck

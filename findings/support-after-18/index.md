@@ -28,6 +28,9 @@ sections:
     label: "The fix"
   - id: limits
     label: "Limits"
+seo_title: "When Does Child Support End in Massachusetts?"
+seo_description: "A Massachusetts court can order child support to age 21, or to 23 for a child in an undergraduate program. What the law says, and what happens at college."
+last_modified_at: 2026-12-27
 ---
 
 <section class="hero" markdown="1">

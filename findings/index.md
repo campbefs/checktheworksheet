@@ -15,6 +15,9 @@ disclosure:
     Every number traces to <a href="/model/worksheet.py"><code>model/worksheet.py</code></a>,
     checked by <a href="/model/test_worksheet.py"><code>model/test_worksheet.py</code></a>
     against the form's own calculation scripts. More on <a href="/about/">About</a>.
+seo_title: "Problems in the Massachusetts Child Support Guidelines"
+seo_description: "Where the Massachusetts child support worksheet goes wrong: pay before tax, the hardship test, child care, 50/50 custody and support after 18."
+last_modified_at: 2026-12-27
 ---
 
 # Nine problems with the Massachusetts child support guidelines, and the first is federal law's ability-to-pay rule

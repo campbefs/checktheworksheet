@@ -30,6 +30,9 @@ sections:
     label: "The ask"
   - id: limits
     label: "Limits"
+seo_title: "The Cross-Credit Formula for Joint Custody, by State"
+seo_description: "Eighteen states and D.C. use the cross-credit formula for joint custody. How it works, a worked example, and what it would order in Massachusetts."
+last_modified_at: 2026-12-27
 ---
 
 <section class="hero" markdown="1">
