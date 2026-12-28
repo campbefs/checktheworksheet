@@ -85,3 +85,11 @@ keep_files:
   - figures
   - model
   - paper
+
+# Google Search Console ownership file (2026-12-28). It must stay in place or the site loses its
+# verified status; it is not a page, so it is kept out of sitemap.xml.
+defaults:
+  - scope:
+      path: "google2ab14d816b48101d.html"
+    values:
+      sitemap: false
