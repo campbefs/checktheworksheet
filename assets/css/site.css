@@ -1503,3 +1503,39 @@ body:has(> .petition-card:not([hidden])) { padding-bottom: var(--petition-bar-h,
   text-underline-offset: 2px; cursor: pointer;
 }
 [data-petition-signagain]:hover { color: var(--text-primary); }
+
+/* ---- Home page state map (2026-12-31) --------------------------------------
+   One square per state. The shades and amounts are generated into _includes/state-map.html.
+   On a phone the squares hold the two letters only; the line above shows the amount on tap. */
+.hero-visual .state-map { margin-bottom: var(--space-5); }
+.state-map-body { padding: var(--space-5); }
+.state-map-readout { margin: 0 0 var(--space-4); font-size: 1.125rem; font-variant-numeric: tabular-nums; }
+.state-map-grid {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); gap: 3px;
+}
+.state-map-grid li {
+  position: relative; aspect-ratio: 1; margin: 0; border-radius: 3px;
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  font-family: var(--font-sans); line-height: 1.15;
+}
+.state-map-grid b { display: block; font-size: 0.9375rem; font-weight: 600; }
+.state-map-grid i { display: block; font-size: 0.75rem; font-style: normal; font-variant-numeric: tabular-nums; }
+.state-map-grid .is-ma { outline: 3px solid var(--text-primary); outline-offset: 1px; z-index: 1; }
+.state-map-grid .is-on { outline: 2px solid var(--hue-recipient); outline-offset: 1px; z-index: 2; }
+.state-map-key {
+  display: flex; align-items: center; gap: var(--space-3); margin-top: var(--space-5);
+  font-size: 0.875rem; color: var(--text-secondary);
+}
+.state-map-key > span { white-space: nowrap; }
+.state-map-ramp { display: flex; flex: 0 1 240px; height: 14px; }
+.state-map-ramp span { flex: 1; }
+@media (max-width: 700px) {
+  .state-map-body { padding: var(--space-4) var(--space-3); }
+  .state-map-readout { white-space: nowrap; }
+  .state-map-readout strong { display: block; } /* name and amount on their own lines, so the map never moves */
+  .state-map-grid { gap: 2px; }
+  .state-map-grid b { font-size: 0.75rem; }
+  .state-map-grid i { display: none; }
+}
+@media print { .state-map-grid li, .state-map-ramp span { print-color-adjust: exact; -webkit-print-color-adjust: exact; } }
